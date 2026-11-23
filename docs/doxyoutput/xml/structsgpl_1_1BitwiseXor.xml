@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1BitwiseXor" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::BitwiseXor</compoundname>
+    <includes refid="BitwiseXor_8hpp" local="no">BitwiseXor.hpp</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structsgpl_1_1BitwiseXor_1a5253b087fd4612d9c168b5cde5216a5f" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void sgpl::BitwiseXor::run</definition>
+        <argsstring>(sgpl::Core&lt; Spec &gt; &amp;core, const sgpl::Instruction&lt; Spec &gt; &amp;inst, const sgpl::Program&lt; Spec &gt; &amp;, typename Spec::peripheral_t &amp;) noexcept</argsstring>
+        <name>run</name>
+        <qualifiedname>sgpl::BitwiseXor::run</qualifiedname>
+        <param>
+          <type><ref refid="classsgpl_1_1Core" kindref="compound">sgpl::Core</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>core</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <param>
+          <type>typename Spec::peripheral_t &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseXor.hpp" line="26" column="15" bodyfile="include/sgpl/operations/bitwise/BitwiseXor.hpp" bodystart="26" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseXor_1a9f87f7847f2a569db5678481193bae77" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::BitwiseXor::name</definition>
+        <argsstring>()</argsstring>
+        <name>name</name>
+        <qualifiedname>sgpl::BitwiseXor::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseXor.hpp" line="44" column="22" bodyfile="include/sgpl/operations/bitwise/BitwiseXor.hpp" bodystart="44" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseXor_1a93c1a4e3afb204ff3174503b7b9212d1" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::BitwiseXor::prevalence</definition>
+        <argsstring>()</argsstring>
+        <name>prevalence</name>
+        <qualifiedname>sgpl::BitwiseXor::prevalence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseXor.hpp" line="46" column="17" bodyfile="include/sgpl/operations/bitwise/BitwiseXor.hpp" bodystart="46" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseXor_1aaefd52557dbecc0ae9f5eca257ed29cb" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::BitwiseXor::descriptors</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;inst)</argsstring>
+        <name>descriptors</name>
+        <qualifiedname>sgpl::BitwiseXor::descriptors</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseXor.hpp" line="49" column="15" bodyfile="include/sgpl/operations/bitwise/BitwiseXor.hpp" bodystart="49" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseXor_1a584ae590596682a44c27f760a7e0cccd" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>std::set&lt; std::string &gt;</type>
+        <definition>static std::set&lt; std::string &gt; sgpl::BitwiseXor::categories</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;)</argsstring>
+        <name>categories</name>
+        <qualifiedname>sgpl::BitwiseXor::categories</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseXor.hpp" line="60" column="19" bodyfile="include/sgpl/operations/bitwise/BitwiseXor.hpp" bodystart="60" bodyend="67"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Performs a bitwise XOR of <computeroutput>reg[arg_1]</computeroutput> and <computeroutput>reg[arg_2]</computeroutput> then stores the result in <computeroutput>reg[arg_0]</computeroutput>. </para>
+    </detaileddescription>
+    <location file="include/sgpl/operations/bitwise/BitwiseXor.hpp" line="23" column="1" bodyfile="include/sgpl/operations/bitwise/BitwiseXor.hpp" bodystart="23" bodyend="69"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1BitwiseXor_1a584ae590596682a44c27f760a7e0cccd" prot="public" virt="non-virtual"><scope>sgpl::BitwiseXor</scope><name>categories</name></member>
+      <member refid="structsgpl_1_1BitwiseXor_1aaefd52557dbecc0ae9f5eca257ed29cb" prot="public" virt="non-virtual"><scope>sgpl::BitwiseXor</scope><name>descriptors</name></member>
+      <member refid="structsgpl_1_1BitwiseXor_1a9f87f7847f2a569db5678481193bae77" prot="public" virt="non-virtual"><scope>sgpl::BitwiseXor</scope><name>name</name></member>
+      <member refid="structsgpl_1_1BitwiseXor_1a93c1a4e3afb204ff3174503b7b9212d1" prot="public" virt="non-virtual"><scope>sgpl::BitwiseXor</scope><name>prevalence</name></member>
+      <member refid="structsgpl_1_1BitwiseXor_1a5253b087fd4612d9c168b5cde5216a5f" prot="public" virt="non-virtual"><scope>sgpl::BitwiseXor</scope><name>run</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

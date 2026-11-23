@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1local_1_1RegulatorDecay" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::local::RegulatorDecay</compoundname>
+    <includes refid="flow__local_2RegulatorDecay_8hpp" local="no">RegulatorDecay.hpp</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structsgpl_1_1local_1_1RegulatorDecay_1a6ad56480816be5b689e3ee84d6073b7a" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void sgpl::local::RegulatorDecay::run</definition>
+        <argsstring>(sgpl::Core&lt; Spec &gt; &amp;core, const sgpl::Instruction&lt; Spec &gt; &amp;inst, const sgpl::Program&lt; Spec &gt; &amp;, typename Spec::peripheral_t &amp;) noexcept</argsstring>
+        <name>run</name>
+        <qualifiedname>sgpl::local::RegulatorDecay::run</qualifiedname>
+        <param>
+          <type><ref refid="classsgpl_1_1Core" kindref="compound">sgpl::Core</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>core</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <param>
+          <type>typename Spec::peripheral_t &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/flow_local/RegulatorDecay.hpp" line="30" column="15" bodyfile="include/sgpl/operations/flow_local/RegulatorDecay.hpp" bodystart="30" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1local_1_1RegulatorDecay_1a462fc277b6006212488a8670d1fbfffa" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::local::RegulatorDecay::name</definition>
+        <argsstring>()</argsstring>
+        <name>name</name>
+        <qualifiedname>sgpl::local::RegulatorDecay::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/flow_local/RegulatorDecay.hpp" line="46" column="22" bodyfile="include/sgpl/operations/flow_local/RegulatorDecay.hpp" bodystart="46" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1local_1_1RegulatorDecay_1a804706b694159c6d0b037e76afbce6c4" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::local::RegulatorDecay::prevalence</definition>
+        <argsstring>()</argsstring>
+        <name>prevalence</name>
+        <qualifiedname>sgpl::local::RegulatorDecay::prevalence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/flow_local/RegulatorDecay.hpp" line="48" column="17" bodyfile="include/sgpl/operations/flow_local/RegulatorDecay.hpp" bodystart="48" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1local_1_1RegulatorDecay_1a4d384cb23ce09b8d8a2a172f38a4684b" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::local::RegulatorDecay::descriptors</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;inst)</argsstring>
+        <name>descriptors</name>
+        <qualifiedname>sgpl::local::RegulatorDecay::descriptors</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/flow_local/RegulatorDecay.hpp" line="51" column="15" bodyfile="include/sgpl/operations/flow_local/RegulatorDecay.hpp" bodystart="51" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1local_1_1RegulatorDecay_1ac3ae089fa5cc2bfa5c46cbdc2bad1bc7" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>std::set&lt; std::string &gt;</type>
+        <definition>static std::set&lt; std::string &gt; sgpl::local::RegulatorDecay::categories</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;)</argsstring>
+        <name>categories</name>
+        <qualifiedname>sgpl::local::RegulatorDecay::categories</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/flow_local/RegulatorDecay.hpp" line="64" column="19" bodyfile="include/sgpl/operations/flow_local/RegulatorDecay.hpp" bodystart="64" bodyend="71"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Ages the regulator decay countdown of local jump table tags matching this instruction&apos;s tag by the amount <computeroutput>reg[arg_0]</computeroutput>.</para>
+<para>When a regulator ages past a threshold, it is reset to default. If <computeroutput>reg[arg_0]</computeroutput> is negative, this operation can forestall decay. </para>
+    </detaileddescription>
+    <location file="include/sgpl/operations/flow_local/RegulatorDecay.hpp" line="27" column="1" bodyfile="include/sgpl/operations/flow_local/RegulatorDecay.hpp" bodystart="27" bodyend="73"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1local_1_1RegulatorDecay_1ac3ae089fa5cc2bfa5c46cbdc2bad1bc7" prot="public" virt="non-virtual"><scope>sgpl::local::RegulatorDecay</scope><name>categories</name></member>
+      <member refid="structsgpl_1_1local_1_1RegulatorDecay_1a4d384cb23ce09b8d8a2a172f38a4684b" prot="public" virt="non-virtual"><scope>sgpl::local::RegulatorDecay</scope><name>descriptors</name></member>
+      <member refid="structsgpl_1_1local_1_1RegulatorDecay_1a462fc277b6006212488a8670d1fbfffa" prot="public" virt="non-virtual"><scope>sgpl::local::RegulatorDecay</scope><name>name</name></member>
+      <member refid="structsgpl_1_1local_1_1RegulatorDecay_1a804706b694159c6d0b037e76afbce6c4" prot="public" virt="non-virtual"><scope>sgpl::local::RegulatorDecay</scope><name>prevalence</name></member>
+      <member refid="structsgpl_1_1local_1_1RegulatorDecay_1a6ad56480816be5b689e3ee84d6073b7a" prot="public" virt="non-virtual"><scope>sgpl::local::RegulatorDecay</scope><name>run</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

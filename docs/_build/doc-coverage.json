@@ -1,0 +1,54 @@
+{
+  "total": {
+    "documented_symbol_count": 74,
+    "symbol_count": 1035,
+    "coverage_rate": 0.07149758454106281
+  },
+  "kinds": {
+    "function": {
+      "documented_symbol_count": 25,
+      "symbol_count": 540,
+      "coverage_rate": 0.046296296296296294
+    },
+    "struct": {
+      "documented_symbol_count": 39,
+      "symbol_count": 50,
+      "coverage_rate": 0.78
+    },
+    "typedef": {
+      "documented_symbol_count": 2,
+      "symbol_count": 66,
+      "coverage_rate": 0.030303030303030304
+    },
+    "variable": {
+      "documented_symbol_count": 4,
+      "symbol_count": 49,
+      "coverage_rate": 0.08163265306122448
+    },
+    "class": {
+      "documented_symbol_count": 3,
+      "symbol_count": 21,
+      "coverage_rate": 0.14285714285714285
+    },
+    "namespace": {
+      "documented_symbol_count": 0,
+      "symbol_count": 9,
+      "coverage_rate": 0.0
+    },
+    "define": {
+      "documented_symbol_count": 0,
+      "symbol_count": 157,
+      "coverage_rate": 0.0
+    },
+    "file": {
+      "documented_symbol_count": 0,
+      "symbol_count": 142,
+      "coverage_rate": 0.0
+    },
+    "page": {
+      "documented_symbol_count": 1,
+      "symbol_count": 1,
+      "coverage_rate": 1.0
+    }
+  }
+}

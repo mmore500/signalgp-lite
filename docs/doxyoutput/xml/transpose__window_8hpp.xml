@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="transpose__window_8hpp" kind="file" language="C++">
+    <compoundname>transpose_window.hpp</compoundname>
+    <includes local="no">algorithm</includes>
+    <includes local="no">cassert</includes>
+    <includes local="no">iterator</includes>
+    <includes local="no">tuple</includes>
+    <includes local="no">utility</includes>
+    <includes refid="next_8hpp" local="yes">../algorithm/next.hpp</includes>
+    <includes refid="prev_8hpp" local="yes">../algorithm/prev.hpp</includes>
+    <includes refid="TransposeWindowDisplacementGenerator__Default_8hpp" local="yes">../spec/TransposeWindowDisplacementGenerator_Default.hpp</includes>
+    <includes refid="TransposeWindowSizeGenerator__Default_8hpp" local="yes">../spec/TransposeWindowSizeGenerator_Default.hpp</includes>
+    <includes refid="random__between_8hpp" local="yes">../utility/random_between.hpp</includes>
+    <includes refid="ThreadLocalRandom_8hpp" local="yes">../utility/ThreadLocalRandom.hpp</includes>
+    <includes refid="slide__n_8hpp" local="yes">slide_n.hpp</includes>
+    <includedby refid="transpose__invert__mutate_8hpp" local="yes">include/sgpl/mutate/transpose_invert_mutate.hpp</includedby>
+    <incdepgraph>
+      <node id="16">
+        <label>../../../third-party/conduit/include/uit_emp/config/config.hpp</label>
+      </node>
+      <node id="14">
+        <label>../../../third-party/conduit/include/uit_emp/math/Random.hpp</label>
+      </node>
+      <node id="18">
+        <label>../../../third-party/conduit/include/uit_emp/vendorization/pop_macros.hh</label>
+      </node>
+      <node id="17">
+        <label>../../../third-party/conduit/include/uit_emp/vendorization/push_macros.hh</label>
+      </node>
+      <node id="7">
+        <label>../algorithm/next.hpp</label>
+        <link refid="next_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>../algorithm/prev.hpp</label>
+        <link refid="prev_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>slide_n.hpp</label>
+        <link refid="slide__n_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>slide_to.hpp</label>
+        <link refid="slide__to_8hpp_source"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/algorithm/transpose_window.hpp</label>
+        <link refid="transpose__window_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>StarterConfig.hpp</label>
+        <link refid="StarterConfig_8hpp_source"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>../spec/TransposeWindowDisplacementGenerator_Default.hpp</label>
+        <link refid="TransposeWindowDisplacementGenerator__Default_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>TransposeWindowDisplacementGenerator_Pareto.hpp</label>
+        <link refid="TransposeWindowDisplacementGenerator__Pareto_8hpp_source"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>../spec/TransposeWindowSizeGenerator_Default.hpp</label>
+        <link refid="TransposeWindowSizeGenerator__Default_8hpp_source"/>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>TransposeWindowSizeGenerator_Pareto.hpp</label>
+        <link refid="TransposeWindowSizeGenerator__Pareto_8hpp_source"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>../utility/ThreadLocalRandom.hpp</label>
+        <link refid="ThreadLocalRandom_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>../utility/random_between.hpp</label>
+        <link refid="random__between_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>algorithm</label>
+      </node>
+      <node id="3">
+        <label>cassert</label>
+      </node>
+      <node id="13">
+        <label>cstddef</label>
+      </node>
+      <node id="4">
+        <label>iterator</label>
+      </node>
+      <node id="11">
+        <label>numeric</label>
+      </node>
+      <node id="5">
+        <label>tuple</label>
+      </node>
+      <node id="6">
+        <label>utility</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="1">
+        <label>include/sgpl/algorithm/transpose_window.hpp</label>
+        <link refid="transpose__window_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>include/sgpl/mutate/mutate_copy.hpp</label>
+        <link refid="mutate__copy_8hpp_source"/>
+      </node>
+      <node id="2">
+        <label>include/sgpl/mutate/transpose_invert_mutate.hpp</label>
+        <link refid="transpose__invert__mutate_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innernamespace refid="namespacesgpl">sgpl</innernamespace>
+    <innernamespace refid="namespacesgpl_1_1impl">sgpl::impl</innernamespace>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="transpose__window_8hpp_1acbe34c79af524a1399393ac058bc503f" prot="public" static="no">
+        <name>SGPL_ALGORITHM_TRANSPOSE_WINDOW_HPP_INCLUDE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/algorithm/transpose_window.hpp" line="3" column="9" bodyfile="include/sgpl/algorithm/transpose_window.hpp" bodystart="3" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SGPL_ALGORITHM_TRANSPOSE_WINDOW_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SGPL_ALGORITHM_TRANSPOSE_WINDOW_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;algorithm&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cassert&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;iterator&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;tuple&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;utility&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../algorithm/next.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../algorithm/prev.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../spec/TransposeWindowDisplacementGenerator_Default.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../spec/TransposeWindowSizeGenerator_Default.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../utility/random_between.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../utility/ThreadLocalRandom.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;slide_n.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">sgpl<sp/>{</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">impl<sp/>{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>RandomIt,</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>WindowDisplacementGenerator</highlight></codeline>
+<codeline lineno="27"><highlight class="normal">&gt;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal">std::tuple&lt;RandomIt,<sp/>RandomIt,<sp/>RandomIt&gt;<sp/>transpose_window(</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>genome_first,</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>genome_last,</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>window_first,</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>window_last,</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>WindowDisplacementGenerator&amp;<sp/>window_displacement_generator</highlight></codeline>
+<codeline lineno="34"><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/>assert(genome_first<sp/>&lt;=<sp/>window_first);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/>assert(window_first<sp/>&lt;=<sp/>window_last);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/>assert(window_last<sp/>&lt;=<sp/>genome_last);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>num_sites_before_window</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>=<sp/>std::distance(genome_first,<sp/>window_first);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>num_sites_after_window</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>=<sp/>std::distance(window_last,<sp/>genome_last);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>displacement<sp/>=<sp/>window_displacement_generator(</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>num_sites_before_window,</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>num_sites_after_window</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>transposed_window_first<sp/>=<sp/>sgpl::slide_n(</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>window_first,<sp/>window_last,</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>displacement</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>window_width<sp/>=<sp/>std::distance(window_first,<sp/>window_last);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>transposed_window_last<sp/>=<sp/>std::next(</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>transposed_window_first,<sp/>window_width</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>{window_first,<sp/>transposed_window_first,<sp/>transposed_window_last};</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>impl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>RandomIt,</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>WindowDisplacementGenerator,</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>WindowSizeGenerator</highlight></codeline>
+<codeline lineno="70"><highlight class="normal">&gt;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal">std::tuple&lt;RandomIt,<sp/>RandomIt,<sp/>RandomIt&gt;<sp/>transpose_window(</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>genome_first,</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>genome_last,</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>target_site,</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>WindowDisplacementGenerator&amp;<sp/>window_displacement_generator,</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>WindowSizeGenerator&amp;<sp/>window_size_generator</highlight></codeline>
+<codeline lineno="77"><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/>assert(genome_first<sp/>&lt;=<sp/>target_site);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/>assert(target_site<sp/>&lt;=<sp/>genome_last);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>num_genome_sites<sp/>=<sp/>std::distance(</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>genome_first,</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>genome_last</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>window_size<sp/>=<sp/>window_size_generator(num_genome_sites);</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>window<sp/>must<sp/>contain<sp/>target<sp/>site</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>leftmost_legal_window_first<sp/>=<sp/>sgpl::prev(</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>target_site,<sp/>genome_first,<sp/>window_size</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>rightmost_legal_window_first<sp/>=<sp/>std::min(</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>std::prev(genome_last,<sp/>window_size),</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>sgpl::next(target_site,<sp/>genome_last,<sp/>window_size)</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>window_first<sp/>=<sp/>sgpl::random_between(</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/>leftmost_legal_window_first,</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>rightmost_legal_window_first</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>window_last<sp/>=<sp/>std::next(window_first,<sp/>window_size);</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>sgpl::impl::transpose_window&lt;RandomIt,<sp/>WindowDisplacementGenerator&gt;(</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>genome_first,</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>genome_last,</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>window_first,</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>window_last,</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>window_displacement_generator</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>RandomIt,</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>WindowDisplacementGenerator</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>=sgpl::TransposeWindowDisplacementGenerator_Default,</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>WindowSizeGenerator</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>=sgpl::TransposeWindowSizeGenerator_Default</highlight></codeline>
+<codeline lineno="125"><highlight class="normal">&gt;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal">std::tuple&lt;RandomIt,<sp/>RandomIt,<sp/>RandomIt&gt;<sp/>transpose_window(</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>genome_first,</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>genome_last,</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>WindowDisplacementGenerator<sp/>window_displacement_generator={},</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>WindowSizeGenerator<sp/>window_size_generator={}</highlight></codeline>
+<codeline lineno="131"><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>RandomIt<sp/>target_site<sp/>=<sp/>sgpl::random_between(</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/>genome_first,</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>genome_last</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>sgpl::transpose_window&lt;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>RandomIt,<sp/>WindowDisplacementGenerator,<sp/>WindowSizeGenerator</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/>&gt;(</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>genome_first,</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/>genome_last,</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>target_site,</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>window_displacement_generator,</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>window_size_generator</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>sgpl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>SGPL_ALGORITHM_TRANSPOSE_WINDOW_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="include/sgpl/algorithm/transpose_window.hpp"/>
+  </compounddef>
+</doxygen>

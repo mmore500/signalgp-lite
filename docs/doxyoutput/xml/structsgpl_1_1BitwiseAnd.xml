@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1BitwiseAnd" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::BitwiseAnd</compoundname>
+    <includes refid="BitwiseAnd_8hpp" local="no">BitwiseAnd.hpp</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structsgpl_1_1BitwiseAnd_1a4ddd67bab2b02bdb4464d3e1aae9049c" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void sgpl::BitwiseAnd::run</definition>
+        <argsstring>(sgpl::Core&lt; Spec &gt; &amp;core, const sgpl::Instruction&lt; Spec &gt; &amp;inst, const sgpl::Program&lt; Spec &gt; &amp;, typename Spec::peripheral_t &amp;) noexcept</argsstring>
+        <name>run</name>
+        <qualifiedname>sgpl::BitwiseAnd::run</qualifiedname>
+        <param>
+          <type><ref refid="classsgpl_1_1Core" kindref="compound">sgpl::Core</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>core</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <param>
+          <type>typename Spec::peripheral_t &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseAnd.hpp" line="26" column="15" bodyfile="include/sgpl/operations/bitwise/BitwiseAnd.hpp" bodystart="26" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseAnd_1aad54a4b8c3245572d60f2f568638837c" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::BitwiseAnd::name</definition>
+        <argsstring>()</argsstring>
+        <name>name</name>
+        <qualifiedname>sgpl::BitwiseAnd::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseAnd.hpp" line="44" column="22" bodyfile="include/sgpl/operations/bitwise/BitwiseAnd.hpp" bodystart="44" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseAnd_1adb1074b93d8580ba0fa2a6f01d0a9b07" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::BitwiseAnd::prevalence</definition>
+        <argsstring>()</argsstring>
+        <name>prevalence</name>
+        <qualifiedname>sgpl::BitwiseAnd::prevalence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseAnd.hpp" line="46" column="17" bodyfile="include/sgpl/operations/bitwise/BitwiseAnd.hpp" bodystart="46" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseAnd_1ace8b1959d9df702f2777ba4f099eb7c0" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::BitwiseAnd::descriptors</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;inst)</argsstring>
+        <name>descriptors</name>
+        <qualifiedname>sgpl::BitwiseAnd::descriptors</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseAnd.hpp" line="49" column="15" bodyfile="include/sgpl/operations/bitwise/BitwiseAnd.hpp" bodystart="49" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseAnd_1acfba6a24ce1a7ffbd716fd76be84ef99" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>std::set&lt; std::string &gt;</type>
+        <definition>static std::set&lt; std::string &gt; sgpl::BitwiseAnd::categories</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;)</argsstring>
+        <name>categories</name>
+        <qualifiedname>sgpl::BitwiseAnd::categories</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseAnd.hpp" line="60" column="19" bodyfile="include/sgpl/operations/bitwise/BitwiseAnd.hpp" bodystart="60" bodyend="67"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Performs a bitwise AND of <computeroutput>reg[arg_1]</computeroutput> and <computeroutput>reg[arg_2]</computeroutput> then stores the result in <computeroutput>reg[arg_0]</computeroutput>. </para>
+    </detaileddescription>
+    <location file="include/sgpl/operations/bitwise/BitwiseAnd.hpp" line="23" column="1" bodyfile="include/sgpl/operations/bitwise/BitwiseAnd.hpp" bodystart="23" bodyend="69"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1BitwiseAnd_1acfba6a24ce1a7ffbd716fd76be84ef99" prot="public" virt="non-virtual"><scope>sgpl::BitwiseAnd</scope><name>categories</name></member>
+      <member refid="structsgpl_1_1BitwiseAnd_1ace8b1959d9df702f2777ba4f099eb7c0" prot="public" virt="non-virtual"><scope>sgpl::BitwiseAnd</scope><name>descriptors</name></member>
+      <member refid="structsgpl_1_1BitwiseAnd_1aad54a4b8c3245572d60f2f568638837c" prot="public" virt="non-virtual"><scope>sgpl::BitwiseAnd</scope><name>name</name></member>
+      <member refid="structsgpl_1_1BitwiseAnd_1adb1074b93d8580ba0fa2a6f01d0a9b07" prot="public" virt="non-virtual"><scope>sgpl::BitwiseAnd</scope><name>prevalence</name></member>
+      <member refid="structsgpl_1_1BitwiseAnd_1a4ddd67bab2b02bdb4464d3e1aae9049c" prot="public" virt="non-virtual"><scope>sgpl::BitwiseAnd</scope><name>run</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

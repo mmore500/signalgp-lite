@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1OpLookup" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::OpLookup</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename Library</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classsgpl_1_1OpLookup_1aca69a53b3a449d8a9786427061db7f48" prot="private" static="no">
+        <type>typename Library::parent_t</type>
+        <definition>using sgpl::OpLookup&lt; Library &gt;::library_parent_t = typename Library::parent_t</definition>
+        <argsstring></argsstring>
+        <name>library_parent_t</name>
+        <qualifiedname>sgpl::OpLookup::library_parent_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="26" column="3" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="26" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1OpLookup_1a1350945f8ec5e6caa010c868ed69ec9a" prot="private" static="no" mutable="no">
+        <type>std::unordered_map&lt; std::string, unsigned char &gt;</type>
+        <definition>std::unordered_map&lt;std::string, unsigned char&gt; sgpl::OpLookup&lt; Library &gt;::table</definition>
+        <argsstring></argsstring>
+        <name>table</name>
+        <qualifiedname>sgpl::OpLookup::table</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="24" column="22" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="24" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1OpLookup_1ad133c7ef163e64e7ba56c7bca73cc112" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::OpLookup&lt; Library &gt;::OpLookup</definition>
+        <argsstring>()</argsstring>
+        <name>OpLookup</name>
+        <qualifiedname>sgpl::OpLookup::OpLookup</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="30" column="3" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="30" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1OpLookup_1a7f1f105e1461a58870e7592b33f77bd1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>unsigned char</type>
+        <definition>unsigned char sgpl::OpLookup&lt; Library &gt;::GetOpCode</definition>
+        <argsstring>(const std::string op_name) const</argsstring>
+        <name>GetOpCode</name>
+        <qualifiedname>sgpl::OpLookup::GetOpCode</qualifiedname>
+        <param>
+          <type>const std::string</type>
+          <declname>op_name</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="49" column="17" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="49" bodyend="51"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classsgpl_1_1OpLookup_1a8d3a13d7dfd86818eb54c357db7fe615" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::OpLookup&lt; Library &gt;::GetOpName</definition>
+        <argsstring>(const size_t op_code)</argsstring>
+        <name>GetOpName</name>
+        <qualifiedname>sgpl::OpLookup::GetOpName</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="53" column="22" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="53" bodyend="82"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1OpLookup_1a19f7feb73e841941c2a70ae6c7c3e498" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>size_t</type>
+        <definition>static size_t sgpl::OpLookup&lt; Library &gt;::GetOpNumRngTouches</definition>
+        <argsstring>(const size_t op_code)</argsstring>
+        <name>GetOpNumRngTouches</name>
+        <qualifiedname>sgpl::OpLookup::GetOpNumRngTouches</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="85" column="17" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="85" bodyend="113"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1OpLookup_1a318e9e51593dc33fcf637b8c24ee23cb" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::OpLookup&lt; Library &gt;::GetNopOpCode</definition>
+        <argsstring>(const size_t num_rng_touches)</argsstring>
+        <name>GetNopOpCode</name>
+        <qualifiedname>sgpl::OpLookup::GetNopOpCode</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>num_rng_touches</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="115" column="17" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="115" bodyend="146"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1OpLookup_1a533bcff8e58e1f1fb962ef94ebbc3d44" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::OpLookup&lt; Library &gt;::GetOpPrevalence</definition>
+        <argsstring>(const size_t op_code)</argsstring>
+        <name>GetOpPrevalence</name>
+        <qualifiedname>sgpl::OpLookup::GetOpPrevalence</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="148" column="17" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="148" bodyend="176"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1OpLookup_1a5bc851427ec4ab465792d3206709af8a" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Instruction" kindref="compound">Instruction</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::OpLookup&lt; Library &gt;::GetOpDescriptors</definition>
+        <argsstring>(const size_t op_code, const Instruction &amp;instruction)</argsstring>
+        <name>GetOpDescriptors</name>
+        <qualifiedname>sgpl::OpLookup::GetOpDescriptors</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">Instruction</ref> &amp;</type>
+          <declname>instruction</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="179" column="15" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="179" bodyend="211"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1OpLookup_1a69c4fded4f481d81467bb99f9626ea25" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Instruction" kindref="compound">Instruction</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::OpLookup&lt; Library &gt;::GetOpCategories</definition>
+        <argsstring>(const size_t op_code, const Instruction &amp;instruction)</argsstring>
+        <name>GetOpCategories</name>
+        <qualifiedname>sgpl::OpLookup::GetOpCategories</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">Instruction</ref> &amp;</type>
+          <declname>instruction</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLookup.hpp" line="214" column="15" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="214" bodyend="247"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/library/OpLookup.hpp" line="22" column="1" bodyfile="include/sgpl/library/OpLookup.hpp" bodystart="22" bodyend="249"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1OpLookup_1a318e9e51593dc33fcf637b8c24ee23cb" prot="public" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>GetNopOpCode</name></member>
+      <member refid="classsgpl_1_1OpLookup_1a69c4fded4f481d81467bb99f9626ea25" prot="public" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>GetOpCategories</name></member>
+      <member refid="classsgpl_1_1OpLookup_1a7f1f105e1461a58870e7592b33f77bd1" prot="public" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>GetOpCode</name></member>
+      <member refid="classsgpl_1_1OpLookup_1a5bc851427ec4ab465792d3206709af8a" prot="public" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>GetOpDescriptors</name></member>
+      <member refid="classsgpl_1_1OpLookup_1a8d3a13d7dfd86818eb54c357db7fe615" prot="public" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>GetOpName</name></member>
+      <member refid="classsgpl_1_1OpLookup_1a19f7feb73e841941c2a70ae6c7c3e498" prot="public" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>GetOpNumRngTouches</name></member>
+      <member refid="classsgpl_1_1OpLookup_1a533bcff8e58e1f1fb962ef94ebbc3d44" prot="public" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>GetOpPrevalence</name></member>
+      <member refid="classsgpl_1_1OpLookup_1aca69a53b3a449d8a9786427061db7f48" prot="private" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>library_parent_t</name></member>
+      <member refid="classsgpl_1_1OpLookup_1ad133c7ef163e64e7ba56c7bca73cc112" prot="public" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>OpLookup</name></member>
+      <member refid="classsgpl_1_1OpLookup_1a1350945f8ec5e6caa010c868ed69ec9a" prot="private" virt="non-virtual"><scope>sgpl::OpLookup</scope><name>table</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

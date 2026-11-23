@@ -1,0 +1,569 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1Core" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::Core</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classsgpl_1_1Core_1a073d7bdd8b2a4c7238189f2b6eb53123" prot="private" static="no">
+        <type><ref refid="structsgpl_1_1JumpTable" kindref="compound">sgpl::JumpTable</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref>, typename <ref refid="structsgpl_1_1Spec_1a09fd4c86a6d79e4206e2c490195370c8" kindref="member">Spec::global_matching_t</ref> &gt;</type>
+        <definition>using sgpl::Core&lt; Spec &gt;::global_jump_table_t = sgpl::JumpTable&lt;Spec, typename Spec::global_matching_t&gt;</definition>
+        <argsstring></argsstring>
+        <name>global_jump_table_t</name>
+        <qualifiedname>sgpl::Core::global_jump_table_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="23" column="3" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1Core_1ab5ef67abeff62572678eaba9081f97b4" prot="private" static="no">
+        <type>std::array&lt; global_jump_table_t, Spec::num_global_jump_tables &gt;</type>
+        <definition>using sgpl::Core&lt; Spec &gt;::global_jump_table_array_t = std::array&lt;global_jump_table_t, Spec::num_global_jump_tables&gt;</definition>
+        <argsstring></argsstring>
+        <name>global_jump_table_array_t</name>
+        <qualifiedname>sgpl::Core::global_jump_table_array_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="24" column="3" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1Core_1a136e0bd95085db81c6c12b19a7189bdb" prot="private" static="no">
+        <type>typename Spec::tag_t</type>
+        <definition>using sgpl::Core&lt; Spec &gt;::tag_t = typename Spec::tag_t</definition>
+        <argsstring></argsstring>
+        <name>tag_t</name>
+        <qualifiedname>sgpl::Core::tag_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="27" column="3" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="27" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classsgpl_1_1Core_1a0ebc798aa0882d0d4f11afcd498b86f1" prot="public" static="no">
+        <type>std::array&lt; float, <ref refid="structsgpl_1_1Spec_1a33ed65b7dfcea3d680eefa1bfb4c0050" kindref="member">Spec::num_registers</ref> &gt;</type>
+        <definition>using sgpl::Core&lt; Spec &gt;::registers_t = std::array&lt;float, Spec::num_registers&gt;</definition>
+        <argsstring></argsstring>
+        <name>registers_t</name>
+        <qualifiedname>sgpl::Core::registers_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="31" column="3" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="31" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1Core_1a4521dfbec8cbdc730d745ba196a05280" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::Core&lt; Spec &gt;::program_counter</definition>
+        <argsstring></argsstring>
+        <name>program_counter</name>
+        <qualifiedname>sgpl::Core::program_counter</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="19" column="10" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="19" bodyend="19"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1Core_1a05e919698326efa3dc3b985c1accad34" prot="private" static="no" mutable="no">
+        <type><ref refid="structsgpl_1_1JumpTable" kindref="compound">sgpl::JumpTable</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref>, typename <ref refid="structsgpl_1_1Spec_1a90364a24277be0ba298d51370ada3633" kindref="member">Spec::local_matching_t</ref> &gt;</type>
+        <definition>sgpl::JumpTable&lt;Spec, typename Spec::local_matching_t&gt; sgpl::Core&lt; Spec &gt;::local_jump_table</definition>
+        <argsstring></argsstring>
+        <name>local_jump_table</name>
+        <qualifiedname>sgpl::Core::local_jump_table</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="21" column="19" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1Core_1acb6a259db5f1fe74fb5ba7cb67c17456" prot="private" static="no" mutable="no">
+        <type>global_jump_table_array_t *</type>
+        <definition>global_jump_table_array_t* sgpl::Core&lt; Spec &gt;::global_jump_tables</definition>
+        <argsstring></argsstring>
+        <name>global_jump_tables</name>
+        <qualifiedname>sgpl::Core::global_jump_tables</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="25" column="29" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="25" bodyend="25"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1Core_1a9ff1dc9d669250860a5c96c22cb76d69" prot="public" static="no" mutable="no">
+        <type>registers_t</type>
+        <definition>registers_t sgpl::Core&lt; Spec &gt;::registers</definition>
+        <argsstring></argsstring>
+        <name>registers</name>
+        <qualifiedname>sgpl::Core::registers</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="32" column="15" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="32" bodyend="32"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1Core_1af4ec282bd41767a9c6bfef56fa1bbf5e" prot="public" static="no" mutable="no">
+        <type><ref refid="classsgpl_1_1CappedSet" kindref="compound">sgpl::CappedSet</ref>&lt; tag_t, <ref refid="structsgpl_1_1Spec_1aaf76e62fa71cc8ea5d2db2652477bc9b" kindref="member">Spec::num_fork_requests</ref> &gt;</type>
+        <definition>sgpl::CappedSet&lt;tag_t, Spec::num_fork_requests&gt; sgpl::Core&lt; Spec &gt;::fork_requests</definition>
+        <argsstring></argsstring>
+        <name>fork_requests</name>
+        <qualifiedname>sgpl::Core::fork_requests</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="34" column="19" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="34" bodyend="34"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1Core_1af08419aad8f1319c3e8543c64e8882a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::Core&lt; Spec &gt;::Core</definition>
+        <argsstring>()=default</argsstring>
+        <name>Core</name>
+        <qualifiedname>sgpl::Core::Core</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="36" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a42bc6be56249dcc41e52462a602b2cc4" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::Core&lt; Spec &gt;::Core</definition>
+        <argsstring>(global_jump_table_array_t &amp;global_jump_tables_)</argsstring>
+        <name>Core</name>
+        <qualifiedname>sgpl::Core::Core</qualifiedname>
+        <param>
+          <type>global_jump_table_array_t &amp;</type>
+          <declname>global_jump_tables_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="38" column="12" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="38" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1ab91bdaa2e1a976ba62b7ebda9f838fe6" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::Core&lt; Spec &gt;::Core</definition>
+        <argsstring>(const registers_t &amp;registers_)</argsstring>
+        <name>Core</name>
+        <qualifiedname>sgpl::Core::Core</qualifiedname>
+        <param>
+          <type>const registers_t &amp;</type>
+          <declname>registers_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="43" column="12" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="43" bodyend="43"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a259d01da0ca77befb835947718b7af6c" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::Terminate</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>Terminate</name>
+        <qualifiedname>sgpl::Core::Terminate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="45" column="15" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="45" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a25979659a11923c7975eeed8badf5bfa" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::Core&lt; Spec &gt;::__attribute__</definition>
+        <argsstring>((hot)) inline bool HasTerminated() const noexcept</argsstring>
+        <name>__attribute__</name>
+        <qualifiedname>sgpl::Core::__attribute__</qualifiedname>
+        <param>
+          <type>(hot)</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="49" column="3" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="49" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a396bc489b1671732ebf024e06bddb1e0" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::Core&lt; Spec &gt;::__attribute__</definition>
+        <argsstring>((hot)) inline size_t GetProgramCounter() const noexcept</argsstring>
+        <name>__attribute__</name>
+        <qualifiedname>sgpl::Core::__attribute__</qualifiedname>
+        <param>
+          <type>(hot)</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="54" column="3" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="54" bodyend="55"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a54d040870315267628ff52266f01f864" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::Core&lt; Spec &gt;::__attribute__</definition>
+        <argsstring>((hot)) void AdvanceProgramCounter(const size_t program_length) noexcept</argsstring>
+        <name>__attribute__</name>
+        <qualifiedname>sgpl::Core::__attribute__</qualifiedname>
+        <param>
+          <type>(hot)</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="57" column="3" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="57" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1ad4ec390dea233add97e8e6a462741d5b" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::Core&lt; Spec &gt;::HasLocalAnchors</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>HasLocalAnchors</name>
+        <qualifiedname>sgpl::Core::HasLocalAnchors</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="72" column="15" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="72" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1ae403cee712b1bb23f1cc24fba8330845" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::LoadLocalAnchors</definition>
+        <argsstring>(const sgpl::Program&lt; Spec &gt; &amp;program) noexcept</argsstring>
+        <name>LoadLocalAnchors</name>
+        <qualifiedname>sgpl::Core::LoadLocalAnchors</qualifiedname>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>program</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="76" column="15" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="76" bodyend="79"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a1d8ffd8db62640bdc2ad8a5f54e63937" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::JumpToGlobalAnchorMatch</definition>
+        <argsstring>(const tag_t &amp;query, const size_t jt_idx=0) noexcept</argsstring>
+        <name>JumpToGlobalAnchorMatch</name>
+        <qualifiedname>sgpl::Core::JumpToGlobalAnchorMatch</qualifiedname>
+        <param>
+          <type>const tag_t &amp;</type>
+          <declname>query</declname>
+        </param>
+        <param>
+          <type>const size_t</type>
+          <declname>jt_idx</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="81" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="81" bodyend="89"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1adaabb27de4f028a7facfff58f64fa51d" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::JumpToLocalAnchorMatch</definition>
+        <argsstring>(const tag_t &amp;query) noexcept</argsstring>
+        <name>JumpToLocalAnchorMatch</name>
+        <qualifiedname>sgpl::Core::JumpToLocalAnchorMatch</qualifiedname>
+        <param>
+          <type>const tag_t &amp;</type>
+          <declname>query</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="91" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="91" bodyend="94"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a855d914209221686f0bba324913646a7" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::JumpToIndex</definition>
+        <argsstring>(const size_t idx) noexcept</argsstring>
+        <name>JumpToIndex</name>
+        <qualifiedname>sgpl::Core::JumpToIndex</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>idx</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="96" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="96" bodyend="96"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1acfcb62fefb702ac27a0e398fa2cf29a1" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>auto &amp;</type>
+        <definition>auto &amp; sgpl::Core&lt; Spec &gt;::GetLocalJumpTable</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>GetLocalJumpTable</name>
+        <qualifiedname>sgpl::Core::GetLocalJumpTable</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="98" column="15" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="98" bodyend="98"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1ae566e8b2ea5510958411a66cf0501aa9" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>auto &amp;</type>
+        <definition>auto &amp; sgpl::Core&lt; Spec &gt;::GetGlobalJumpTable</definition>
+        <argsstring>(const size_t jt_idx=0) noexcept</argsstring>
+        <name>GetGlobalJumpTable</name>
+        <qualifiedname>sgpl::Core::GetGlobalJumpTable</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>jt_idx</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="100" column="15" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="100" bodyend="102"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1addd204773d0e13f2c74b2b6f15cd0c8c" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::Core&lt; Spec &gt;::RequestFork</definition>
+        <argsstring>(const tag_t &amp;tag) noexcept</argsstring>
+        <name>RequestFork</name>
+        <qualifiedname>sgpl::Core::RequestFork</qualifiedname>
+        <param>
+          <type>const tag_t &amp;</type>
+          <declname>tag</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="104" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="104" bodyend="106"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a6bbb5341e8c9964736740860c7fd7c92" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::ResetRegisters</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>ResetRegisters</name>
+        <qualifiedname>sgpl::Core::ResetRegisters</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="108" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="108" bodyend="108"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a962151f7538ac366bf5cb2b4a01f63b5" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::SetRegisters</definition>
+        <argsstring>(const registers_t &amp;set) noexcept</argsstring>
+        <name>SetRegisters</name>
+        <qualifiedname>sgpl::Core::SetRegisters</qualifiedname>
+        <param>
+          <type>const registers_t &amp;</type>
+          <declname>set</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="110" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="110" bodyend="110"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a17486c4ac17d1ecc72924d9920fe955e" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>const registers_t &amp;</type>
+        <definition>const registers_t &amp; sgpl::Core&lt; Spec &gt;::GetRegisters</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>GetRegisters</name>
+        <qualifiedname>sgpl::Core::GetRegisters</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="112" column="21" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="112" bodyend="112"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a6e354bec1716da3e1884c43d8a965c08" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::Reset</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>Reset</name>
+        <qualifiedname>sgpl::Core::Reset</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="114" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="114" bodyend="119"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a0f401957c38305dfc9d626e8ba266a15" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::SetGlobalJumpTables</definition>
+        <argsstring>(global_jump_table_array_t &amp;j_tables) noexcept</argsstring>
+        <name>SetGlobalJumpTables</name>
+        <qualifiedname>sgpl::Core::SetGlobalJumpTables</qualifiedname>
+        <param>
+          <type>global_jump_table_array_t &amp;</type>
+          <declname>j_tables</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="121" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="121" bodyend="123"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1aa10ab6c3a106e04d7abd61d432c61076" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::Core&lt; Spec &gt;::DecayRegulators</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>DecayRegulators</name>
+        <qualifiedname>sgpl::Core::DecayRegulators</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="125" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="125" bodyend="125"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1Core_1a1772b25e3e918530141211ee9921275b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::Core&lt; Spec &gt;::operator==</definition>
+        <argsstring>(const Core &amp;other) const</argsstring>
+        <name>operator==</name>
+        <qualifiedname>sgpl::Core::operator==</qualifiedname>
+        <param>
+          <type>const Core &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Core.hpp" line="127" column="8" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="127" bodyend="141"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>sgpl::CappedSet&lt; tag_t, Spec::num_fork_requests &gt;</label>
+        <link refid="classsgpl_1_1CappedSet"/>
+      </node>
+      <node id="1">
+        <label>sgpl::Core&lt; Spec &gt;</label>
+        <link refid="classsgpl_1_1Core"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>fork_requests</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="include/sgpl/hardware/Core.hpp" line="17" column="1" bodyfile="include/sgpl/hardware/Core.hpp" bodystart="17" bodyend="145"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1Core_1a25979659a11923c7975eeed8badf5bfa" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>__attribute__</name></member>
+      <member refid="classsgpl_1_1Core_1a396bc489b1671732ebf024e06bddb1e0" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>__attribute__</name></member>
+      <member refid="classsgpl_1_1Core_1a54d040870315267628ff52266f01f864" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>__attribute__</name></member>
+      <member refid="classsgpl_1_1Core_1af08419aad8f1319c3e8543c64e8882a4" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>Core</name></member>
+      <member refid="classsgpl_1_1Core_1a42bc6be56249dcc41e52462a602b2cc4" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>Core</name></member>
+      <member refid="classsgpl_1_1Core_1ab91bdaa2e1a976ba62b7ebda9f838fe6" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>Core</name></member>
+      <member refid="classsgpl_1_1Core_1aa10ab6c3a106e04d7abd61d432c61076" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>DecayRegulators</name></member>
+      <member refid="classsgpl_1_1Core_1af4ec282bd41767a9c6bfef56fa1bbf5e" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>fork_requests</name></member>
+      <member refid="classsgpl_1_1Core_1ae566e8b2ea5510958411a66cf0501aa9" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>GetGlobalJumpTable</name></member>
+      <member refid="classsgpl_1_1Core_1acfcb62fefb702ac27a0e398fa2cf29a1" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>GetLocalJumpTable</name></member>
+      <member refid="classsgpl_1_1Core_1a17486c4ac17d1ecc72924d9920fe955e" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>GetRegisters</name></member>
+      <member refid="classsgpl_1_1Core_1ab5ef67abeff62572678eaba9081f97b4" prot="private" virt="non-virtual"><scope>sgpl::Core</scope><name>global_jump_table_array_t</name></member>
+      <member refid="classsgpl_1_1Core_1a073d7bdd8b2a4c7238189f2b6eb53123" prot="private" virt="non-virtual"><scope>sgpl::Core</scope><name>global_jump_table_t</name></member>
+      <member refid="classsgpl_1_1Core_1acb6a259db5f1fe74fb5ba7cb67c17456" prot="private" virt="non-virtual"><scope>sgpl::Core</scope><name>global_jump_tables</name></member>
+      <member refid="classsgpl_1_1Core_1ad4ec390dea233add97e8e6a462741d5b" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>HasLocalAnchors</name></member>
+      <member refid="classsgpl_1_1Core_1a1d8ffd8db62640bdc2ad8a5f54e63937" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>JumpToGlobalAnchorMatch</name></member>
+      <member refid="classsgpl_1_1Core_1a855d914209221686f0bba324913646a7" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>JumpToIndex</name></member>
+      <member refid="classsgpl_1_1Core_1adaabb27de4f028a7facfff58f64fa51d" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>JumpToLocalAnchorMatch</name></member>
+      <member refid="classsgpl_1_1Core_1ae403cee712b1bb23f1cc24fba8330845" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>LoadLocalAnchors</name></member>
+      <member refid="classsgpl_1_1Core_1a05e919698326efa3dc3b985c1accad34" prot="private" virt="non-virtual"><scope>sgpl::Core</scope><name>local_jump_table</name></member>
+      <member refid="classsgpl_1_1Core_1a1772b25e3e918530141211ee9921275b" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>operator==</name></member>
+      <member refid="classsgpl_1_1Core_1a4521dfbec8cbdc730d745ba196a05280" prot="private" virt="non-virtual"><scope>sgpl::Core</scope><name>program_counter</name></member>
+      <member refid="classsgpl_1_1Core_1a9ff1dc9d669250860a5c96c22cb76d69" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>registers</name></member>
+      <member refid="classsgpl_1_1Core_1a0ebc798aa0882d0d4f11afcd498b86f1" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>registers_t</name></member>
+      <member refid="classsgpl_1_1Core_1addd204773d0e13f2c74b2b6f15cd0c8c" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>RequestFork</name></member>
+      <member refid="classsgpl_1_1Core_1a6e354bec1716da3e1884c43d8a965c08" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>Reset</name></member>
+      <member refid="classsgpl_1_1Core_1a6bbb5341e8c9964736740860c7fd7c92" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>ResetRegisters</name></member>
+      <member refid="classsgpl_1_1Core_1a0f401957c38305dfc9d626e8ba266a15" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>SetGlobalJumpTables</name></member>
+      <member refid="classsgpl_1_1Core_1a962151f7538ac366bf5cb2b4a01f63b5" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>SetRegisters</name></member>
+      <member refid="classsgpl_1_1Core_1a136e0bd95085db81c6c12b19a7189bdb" prot="private" virt="non-virtual"><scope>sgpl::Core</scope><name>tag_t</name></member>
+      <member refid="classsgpl_1_1Core_1a259d01da0ca77befb835947718b7af6c" prot="public" virt="non-virtual"><scope>sgpl::Core</scope><name>Terminate</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

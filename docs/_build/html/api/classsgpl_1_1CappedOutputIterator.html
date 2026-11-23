@@ -1,0 +1,293 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Template Class CappedOutputIterator &mdash; SignalGP Lite 0.2.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=938c9ccc"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Template Class CappedSet" href="classsgpl_1_1CappedSet.html" />
+    <link rel="prev" title="Template Struct hash&lt; sgpl::Program&lt; Spec &gt; &gt;" href="structstd_1_1hash_3_01sgpl_1_1Program_3_01Spec_01_4_01_4.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            SignalGP Lite
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../index.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../usage.html">Usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../citing.html">Citing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../publications.html">Publications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../publications.html#projects-using-signalgp-lite">Projects using SignalGP-Lite</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="library_root.html">Library API</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="library_root.html#page-hierarchy">Page Hierarchy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="library_root.html#class-hierarchy">Class Hierarchy</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="library_root.html#full-api">Full API</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#namespaces">Namespaces</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="library_root.html#classes-and-structs">Classes and Structs</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Add.html">Struct Add</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1BitwiseAnd.html">Struct BitwiseAnd</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1BitwiseNot.html">Struct BitwiseNot</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1BitwiseOr.html">Struct BitwiseOr</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1BitwiseShift.html">Struct BitwiseShift</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1BitwiseXor.html">Struct BitwiseXor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1CountOnes.html">Struct CountOnes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Cpu_1_1impl__.html">Struct Cpu::impl_</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Decrement.html">Struct Decrement</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Divide.html">Struct Divide</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Equal.html">Struct Equal</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1ForkIf.html">Struct ForkIf</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1global_1_1Anchor.html">Struct Anchor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1global_1_1JumpIf.html">Struct JumpIf</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1global_1_1JumpIfNot.html">Struct JumpIfNot</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1global_1_1RegulatorAdj.html">Template Struct RegulatorAdj</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1global_1_1RegulatorDecay.html">Template Struct RegulatorDecay</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1global_1_1RegulatorGet.html">Template Struct RegulatorGet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1global_1_1RegulatorSet.html">Template Struct RegulatorSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1GreaterThan.html">Struct GreaterThan</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Increment.html">Struct Increment</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1InstRangeCopier__Indel.html">Struct InstRangeCopier_Indel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1InstRangeCopier__Perfect.html">Struct InstRangeCopier_Perfect</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Instruction.html">Template Struct Instruction</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1internal_1_1LibraryInstantiator.html">Template Struct LibraryInstantiator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1internal_1_1LibraryInstantiator_3_01std_1_1tuple_3_01T_8_8_8_01_4_01_4.html">Template Struct LibraryInstantiator&lt; std::tuple&lt; T… &gt; &gt;</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1JumpTable.html">Template Struct JumpTable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1LessThan.html">Struct LessThan</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1local_1_1Anchor.html">Struct Anchor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1local_1_1JumpIf.html">Struct JumpIf</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1local_1_1JumpIfNot.html">Struct JumpIfNot</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1local_1_1RegulatorAdj.html">Struct RegulatorAdj</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1local_1_1RegulatorDecay.html">Struct RegulatorDecay</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1local_1_1RegulatorGet.html">Struct RegulatorGet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1local_1_1RegulatorSet.html">Struct RegulatorSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1LogicalAnd.html">Struct LogicalAnd</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1LogicalOr.html">Struct LogicalOr</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Modulo.html">Struct Modulo</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Multiply.html">Struct Multiply</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Negate.html">Struct Negate</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Nop.html">Template Struct Nop</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Not.html">Struct Not</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1NotEqual.html">Struct NotEqual</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1OpCodeRectifier.html">Template Struct OpCodeRectifier</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1OpLibrary.html">Template Struct OpLibrary</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1RandomFill.html">Struct RandomFill</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Spec.html">Template Struct Spec</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1Subtract.html">Struct Subtract</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structsgpl_1_1TerminateIf.html">Struct TerminateIf</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structstd_1_1hash_3_01sgpl_1_1Program_3_01Spec_01_4_01_4.html">Template Struct hash&lt; sgpl::Program&lt; Spec &gt; &gt;</a></li>
+<li class="toctree-l4 current"><a class="current reference internal" href="#">Template Class CappedOutputIterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1CappedSet.html">Template Class CappedSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1Core.html">Template Class Core</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1CountingIterator.html">Template Class CountingIterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1Cpu.html">Template Class Cpu</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1EmptyType.html">Class EmptyType</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1GarbledOutputIterator.html">Template Class GarbledOutputIterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1GlobalAnchorIterator.html">Template Class GlobalAnchorIterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1internal_1_1ThreadLocalRandom.html">Class ThreadLocalRandom</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1MemoizeCtor.html">Template Class MemoizeCtor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1OpLibraryCoupler.html">Template Class OpLibraryCoupler</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1OpLookup.html">Template Class OpLookup</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1Program.html">Template Class Program</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1RandomBool.html">Class RandomBool</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1RandomDraw.html">Class RandomDraw</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1RepeatingNegativeBinomialCountdown.html">Class RepeatingNegativeBinomialCountdown</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1Resevoir.html">Template Class Resevoir</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1RingResevoir.html">Template Class RingResevoir</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1Terminal.html">Class Terminal</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto.html">Class TransposeWindowDisplacementGenerator_Pareto</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classsgpl_1_1TransposeWindowSizeGenerator__Pareto.html">Class TransposeWindowSizeGenerator_Pareto</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#functions">Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#variables">Variables</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#defines">Defines</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#typedefs">Typedefs</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../code_of_conduct.html">Code of Conduct</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../authors.html">Credits</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">SignalGP Lite</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="library_root.html">Library API</a></li>
+      <li class="breadcrumb-item active">Template Class CappedOutputIterator</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/api/classsgpl_1_1CappedOutputIterator.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="template-class-cappedoutputiterator">
+<span id="exhale-class-classsgpl-1-1cappedoutputiterator"></span><h1>Template Class CappedOutputIterator<a class="headerlink" href="#template-class-cappedoutputiterator" title="Link to this heading"></a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file_include_sgpl_utility_CappedOutputIterator.hpp.html#file-include-sgpl-utility-cappedoutputiterator-hpp"><span class="std std-ref">File CappedOutputIterator.hpp</span></a></p></li>
+</ul>
+<section id="inheritance-relationships">
+<h2>Inheritance Relationships<a class="headerlink" href="#inheritance-relationships" title="Link to this heading"></a></h2>
+<section id="base-type">
+<h3>Base Type<a class="headerlink" href="#base-type" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">protected</span> <span class="pre">OutputIterator</span></code></p></li>
+</ul>
+</section>
+</section>
+<section id="class-documentation">
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading"></a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4I0EN4sgpl20CappedOutputIteratorE">
+<span id="_CPPv3I0EN4sgpl20CappedOutputIteratorE"></span><span id="_CPPv2I0EN4sgpl20CappedOutputIteratorE"></span><span class="k"><span class="pre">template</span></span><span class="p"><span class="pre">&lt;</span></span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">OutputIterator</span></span></span><span class="p"><span class="pre">&gt;</span></span><br /><span class="target" id="classsgpl_1_1CappedOutputIterator"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">CappedOutputIterator</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">protected</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4sgpl20CappedOutputIteratorE" title="sgpl::CappedOutputIterator::OutputIterator"><span class="n"><span class="pre">OutputIterator</span></span></a><a class="headerlink" href="#_CPPv4I0EN4sgpl20CappedOutputIteratorE" title="Link to this definition"></a><br /></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-types">Public Types</p>
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIterator14container_typeE">
+<span id="_CPPv3N4sgpl20CappedOutputIterator14container_typeE"></span><span id="_CPPv2N4sgpl20CappedOutputIterator14container_typeE"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a91b7adcc10438fd08f566e0a66835e6f"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">container_type</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="n"><span class="pre">parent_t</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">container_type</span></span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIterator14container_typeE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIterator10value_typeE">
+<span id="_CPPv3N4sgpl20CappedOutputIterator10value_typeE"></span><span id="_CPPv2N4sgpl20CappedOutputIterator10value_typeE"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1aad40518f1ae44aa20834508c141a0f7a"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">value_type</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="n"><span class="pre">parent_t</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">value_type</span></span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIterator10value_typeE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIterator7pointerE">
+<span id="_CPPv3N4sgpl20CappedOutputIterator7pointerE"></span><span id="_CPPv2N4sgpl20CappedOutputIterator7pointerE"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a11467698673bb0d7554bd76d408e529d"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">pointer</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="n"><span class="pre">parent_t</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">pointer</span></span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIterator7pointerE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIterator9referenceE">
+<span id="_CPPv3N4sgpl20CappedOutputIterator9referenceE"></span><span id="_CPPv2N4sgpl20CappedOutputIterator9referenceE"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a378e5e0729ca769917067e7b9c7ba095"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reference</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="n"><span class="pre">parent_t</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">reference</span></span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIterator9referenceE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIterator17iterator_categoryE">
+<span id="_CPPv3N4sgpl20CappedOutputIterator17iterator_categoryE"></span><span id="_CPPv2N4sgpl20CappedOutputIterator17iterator_categoryE"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a9fb8ad0fed6ad9737d25ca582da65ea8"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">iterator_category</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">output_iterator_tag</span></span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIterator17iterator_categoryE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIterator15difference_typeE">
+<span id="_CPPv3N4sgpl20CappedOutputIterator15difference_typeE"></span><span id="_CPPv2N4sgpl20CappedOutputIterator15difference_typeE"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a9459bd2ee5f496ff13dfb01aa0a8b085"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">difference_type</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="n"><span class="pre">parent_t</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">difference_type</span></span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIterator15difference_typeE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIterator20CappedOutputIteratorERK14OutputIteratorK6size_t">
+<span id="_CPPv3N4sgpl20CappedOutputIterator20CappedOutputIteratorERK14OutputIteratorK6size_t"></span><span id="_CPPv2N4sgpl20CappedOutputIterator20CappedOutputIteratorERK14OutputIteratorK6size_t"></span><span id="sgpl::CappedOutputIterator::CappedOutputIterator__OutputIteratorCR.sC"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1aa856350eb72c51ff9b491350e0ce8afe"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">CappedOutputIterator</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4sgpl20CappedOutputIteratorE" title="sgpl::CappedOutputIterator::OutputIterator"><span class="n"><span class="pre">OutputIterator</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">out</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">cap</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIterator20CappedOutputIteratorERK14OutputIteratorK6size_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIteratormlEv">
+<span id="_CPPv3N4sgpl20CappedOutputIteratormlEv"></span><span id="_CPPv2N4sgpl20CappedOutputIteratormlEv"></span><span id="sgpl::CappedOutputIterator::mul-operator"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a110e555857852d21640aae2cc278d74e"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4sgpl20CappedOutputIteratorE" title="sgpl::CappedOutputIterator"><span class="n"><span class="pre">CappedOutputIterator</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">*</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIteratormlEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIteratorptEv">
+<span id="_CPPv3N4sgpl20CappedOutputIteratorptEv"></span><span id="_CPPv2N4sgpl20CappedOutputIteratorptEv"></span><span id="sgpl::CappedOutputIterator::pointer-operator"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a327112e615cdec7f6f54c583ef10c829"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4sgpl20CappedOutputIteratorE" title="sgpl::CappedOutputIterator"><span class="n"><span class="pre">CappedOutputIterator</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">-&gt;</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIteratorptEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIteratorppEv">
+<span id="_CPPv3N4sgpl20CappedOutputIteratorppEv"></span><span id="_CPPv2N4sgpl20CappedOutputIteratorppEv"></span><span id="sgpl::CappedOutputIterator::inc-operator"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a092fdde03bd5ca16427e3a65adbd8585"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4sgpl20CappedOutputIteratorE" title="sgpl::CappedOutputIterator"><span class="n"><span class="pre">CappedOutputIterator</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">++</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIteratorppEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIteratorppEi">
+<span id="_CPPv3N4sgpl20CappedOutputIteratorppEi"></span><span id="_CPPv2N4sgpl20CappedOutputIteratorppEi"></span><span id="sgpl::CappedOutputIterator::inc-operator__i"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a7bfd84e6c6c021fb7997859372e7208d"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4sgpl20CappedOutputIteratorE" title="sgpl::CappedOutputIterator"><span class="n"><span class="pre">CappedOutputIterator</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">++</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">int</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIteratorppEi" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl20CappedOutputIteratoraSERK20container_value_type">
+<span id="_CPPv3N4sgpl20CappedOutputIteratoraSERK20container_value_type"></span><span id="_CPPv2N4sgpl20CappedOutputIteratoraSERK20container_value_type"></span><span id="sgpl::CappedOutputIterator::assign-operator__container_value_typeCR"></span><span class="target" id="classsgpl_1_1CappedOutputIterator_1a13589c5bfa3c393802c62b635b1c979e"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4sgpl20CappedOutputIteratorE" title="sgpl::CappedOutputIterator"><span class="n"><span class="pre">CappedOutputIterator</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">=</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">container_value_type</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4sgpl20CappedOutputIteratoraSERK20container_value_type" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="structstd_1_1hash_3_01sgpl_1_1Program_3_01Spec_01_4_01_4.html" class="btn btn-neutral float-left" title="Template Struct hash&lt; sgpl::Program&lt; Spec &gt; &gt;" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="classsgpl_1_1CappedSet.html" class="btn btn-neutral float-right" title="Template Class CappedSet" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2020, Matthew Andres Moreno.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

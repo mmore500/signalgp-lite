@@ -1,0 +1,326 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program Listing for File Program.hpp &mdash; SignalGP Lite 0.2.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=938c9ccc"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            SignalGP Lite
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../usage.html">Usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../citing.html">Citing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../publications.html">Publications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../publications.html#projects-using-signalgp-lite">Projects using SignalGP-Lite</a></li>
+<li class="toctree-l1"><a class="reference internal" href="library_root.html">Library API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../code_of_conduct.html">Code of Conduct</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../authors.html">Credits</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">SignalGP Lite</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Program Listing for File Program.hpp</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/api/program_listing_file_include_sgpl_program_Program.hpp.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="program-listing-for-file-program-hpp">
+<span id="program-listing-file-include-sgpl-program-program-hpp"></span><h1>Program Listing for File Program.hpp<a class="headerlink" href="#program-listing-for-file-program-hpp" title="Link to this heading"></a></h1>
+<p>↰ <a class="reference internal" href="file_include_sgpl_program_Program.hpp.html#file-include-sgpl-program-program-hpp"><span class="std std-ref">Return to documentation for file</span></a> (<code class="docutils literal notranslate"><span class="pre">include/sgpl/program/Program.hpp</span></code>)</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#pragma once</span>
+<span class="cp">#ifndef SGPL_PROGRAM_PROGRAM_HPP_INCLUDE</span>
+<span class="cp">#define SGPL_PROGRAM_PROGRAM_HPP_INCLUDE</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;algorithm&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;cstddef&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;fstream&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;sstream&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;string&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../../../third-party/cereal/include/cereal/archives/binary.hpp"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../../../third-party/cereal/include/cereal/archives/json.hpp"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../../../third-party/cereal/include/cereal/types/vector.hpp"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../../../third-party/conduit/include/uit_emp/datastructs/hash_utils.hpp"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../../../third-party/conduit/include/uit_emp/polyfill/span.hpp"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../../../third-party/conduit/include/uitsl/polyfill/filesystem.hpp"</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../algorithm/mutate_bits.hpp"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../debug/sgpl_error.hpp"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"../utility/ThreadLocalRandom.hpp"</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"Instruction.hpp"</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"OpCodeRectifier.hpp"</span>
+
+<span class="k">namespace</span><span class="w"> </span><span class="nn">sgpl</span><span class="w"> </span><span class="p">{</span>
+
+<span class="k">template</span><span class="o">&lt;</span><span class="k">typename</span><span class="w"> </span><span class="nc">Spec</span><span class="o">&gt;</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Program</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">sgpl</span><span class="o">::</span><span class="n">Instruction</span><span class="o">&lt;</span><span class="n">Spec</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">  </span><span class="k">using</span><span class="w"> </span><span class="n">parent_t</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">sgpl</span><span class="o">::</span><span class="n">Instruction</span><span class="o">&lt;</span><span class="n">Spec</span><span class="o">&gt;&gt;</span><span class="p">;</span>
+<span class="w">  </span><span class="k">using</span><span class="w"> </span><span class="n">library_t</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">typename</span><span class="w"> </span><span class="nc">Spec</span><span class="o">::</span><span class="n">library_t</span><span class="p">;</span>
+<span class="w">  </span><span class="k">using</span><span class="w"> </span><span class="n">rectifier_t</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sgpl</span><span class="o">::</span><span class="n">OpCodeRectifier</span><span class="o">&lt;</span><span class="n">library_t</span><span class="o">&gt;</span><span class="p">;</span>
+
+<span class="w">  </span><span class="kt">size_t</span><span class="w"> </span><span class="nf">size_bytes</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="w"> </span><span class="k">typename</span><span class="w"> </span><span class="nc">parent_t</span><span class="o">::</span><span class="n">value_type</span><span class="w"> </span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="k">public</span><span class="o">:</span>
+
+<span class="w">  </span><span class="n">Program</span><span class="p">()</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">default</span><span class="p">;</span>
+
+<span class="w">  </span><span class="k">explicit</span><span class="w"> </span><span class="n">Program</span><span class="p">(</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">size_t</span><span class="w"> </span><span class="n">n</span><span class="p">,</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">rectifier_t</span><span class="o">&amp;</span><span class="w"> </span><span class="n">rectifier</span><span class="o">=</span><span class="n">rectifier_t</span><span class="p">{}</span>
+<span class="w">  </span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">parent_t</span><span class="p">(</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">sgpl</span><span class="o">::</span><span class="n">tlrand</span><span class="p">.</span><span class="n">Get</span><span class="p">().</span><span class="n">RandFill</span><span class="p">(</span>
+<span class="w">      </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="o">*&gt;</span><span class="p">(</span><span class="w"> </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">      </span><span class="n">size_bytes</span><span class="p">()</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">    </span><span class="n">Rectify</span><span class="p">(</span><span class="n">rectifier</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="k">explicit</span><span class="w"> </span><span class="n">Program</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="o">*</span><span class="w"> </span><span class="n">as_json</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">istringstream</span><span class="w"> </span><span class="nf">iss</span><span class="p">(</span><span class="n">as_json</span><span class="p">);</span>
+<span class="w">    </span><span class="n">cereal</span><span class="o">::</span><span class="n">JSONInputArchive</span><span class="w"> </span><span class="nf">archive</span><span class="p">(</span><span class="w"> </span><span class="n">iss</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="n">archive</span><span class="p">(</span><span class="w"> </span><span class="o">*</span><span class="k">this</span><span class="w"> </span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="k">explicit</span><span class="w"> </span><span class="n">Program</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">filesystem</span><span class="o">::</span><span class="n">path</span><span class="o">&amp;</span><span class="w"> </span><span class="n">path</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="n">path</span><span class="p">.</span><span class="n">extension</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">".json"</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="n">std</span><span class="o">::</span><span class="n">ifstream</span><span class="w"> </span><span class="nf">is</span><span class="p">(</span><span class="n">path</span><span class="p">);</span>
+<span class="w">      </span><span class="n">cereal</span><span class="o">::</span><span class="n">JSONInputArchive</span><span class="w"> </span><span class="nf">archive</span><span class="p">(</span><span class="w"> </span><span class="n">is</span><span class="w"> </span><span class="p">);</span>
+<span class="w">      </span><span class="n">archive</span><span class="p">(</span><span class="w"> </span><span class="o">*</span><span class="k">this</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="n">path</span><span class="p">.</span><span class="n">extension</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">".bin"</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="n">std</span><span class="o">::</span><span class="n">ifstream</span><span class="w"> </span><span class="nf">is</span><span class="p">(</span><span class="n">path</span><span class="p">);</span>
+<span class="w">      </span><span class="n">cereal</span><span class="o">::</span><span class="n">BinaryInputArchive</span><span class="w"> </span><span class="nf">archive</span><span class="p">(</span><span class="w"> </span><span class="n">is</span><span class="w"> </span><span class="p">);</span>
+<span class="w">      </span><span class="n">archive</span><span class="p">(</span><span class="w"> </span><span class="o">*</span><span class="k">this</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="n">sgpl_error</span><span class="p">(</span>
+<span class="w">      </span><span class="s">"unknown sgpl::Program file format"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">path</span><span class="p">.</span><span class="n">extension</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">path</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="n">Program</span><span class="p">(</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Program</span><span class="o">&amp;</span><span class="w"> </span><span class="n">other</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="c1">// copy all bytes, including padding bytes so that we can</span>
+<span class="w">    </span><span class="c1">// reliably perform a bytewise hash</span>
+<span class="w">    </span><span class="n">parent_t</span><span class="o">::</span><span class="n">resize</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">memcpy</span><span class="p">(</span>
+<span class="w">      </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">*</span><span class="w"> </span><span class="o">&gt;</span><span class="p">(</span><span class="w"> </span><span class="n">parent_t</span><span class="o">::</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">      </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">*</span><span class="w"> </span><span class="o">&gt;</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">      </span><span class="n">parent_t</span><span class="o">::</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">front</span><span class="p">()</span><span class="w"> </span><span class="p">)</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="n">Program</span><span class="p">(</span><span class="w"> </span><span class="n">Program</span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">other</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">parent_t</span><span class="p">(</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">move</span><span class="p">(</span><span class="n">other</span><span class="p">)</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{}</span>
+
+<span class="w">  </span><span class="n">Program</span><span class="p">(</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">parent_t</span><span class="o">&amp;</span><span class="w"> </span><span class="n">other</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="c1">// copy all bytes, including padding bytes so that we can</span>
+<span class="w">    </span><span class="c1">// reliably perform a bytewise hash</span>
+<span class="w">    </span><span class="n">parent_t</span><span class="o">::</span><span class="n">resize</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">memcpy</span><span class="p">(</span>
+<span class="w">      </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">*</span><span class="w"> </span><span class="o">&gt;</span><span class="p">(</span><span class="w"> </span><span class="n">parent_t</span><span class="o">::</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">      </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">*</span><span class="w"> </span><span class="o">&gt;</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">      </span><span class="n">parent_t</span><span class="o">::</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">front</span><span class="p">()</span><span class="w"> </span><span class="p">)</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="n">Program</span><span class="p">(</span><span class="w"> </span><span class="n">parent_t</span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">other</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">parent_t</span><span class="p">(</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">move</span><span class="p">(</span><span class="n">other</span><span class="p">)</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{}</span>
+
+<span class="w">  </span><span class="n">Program</span><span class="o">&amp;</span><span class="w"> </span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Program</span><span class="o">&amp;</span><span class="w"> </span><span class="n">other</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="c1">// copy all bytes, including padding bytes so that we can</span>
+<span class="w">    </span><span class="c1">// reliably perform a bytewise hash</span>
+<span class="w">    </span><span class="n">parent_t</span><span class="o">::</span><span class="n">resize</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">memcpy</span><span class="p">(</span>
+<span class="w">      </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">*</span><span class="w"> </span><span class="o">&gt;</span><span class="p">(</span><span class="w"> </span><span class="n">parent_t</span><span class="o">::</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">      </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">*</span><span class="w"> </span><span class="o">&gt;</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">      </span><span class="n">parent_t</span><span class="o">::</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="w"> </span><span class="n">other</span><span class="p">.</span><span class="n">front</span><span class="p">()</span><span class="w"> </span><span class="p">)</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="o">*</span><span class="k">this</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="n">Program</span><span class="o">&amp;</span><span class="w"> </span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="n">Program</span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">other</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">parent_t</span><span class="o">::</span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">move</span><span class="p">(</span><span class="n">other</span><span class="p">)</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="o">*</span><span class="k">this</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="n">Program</span><span class="o">&amp;</span><span class="w"> </span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="n">parent_t</span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">other</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">parent_t</span><span class="o">::</span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">move</span><span class="p">(</span><span class="n">other</span><span class="p">)</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="o">*</span><span class="k">this</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="kt">size_t</span><span class="w"> </span><span class="n">ApplyPointMutations</span><span class="p">(</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">p_bit_toggle</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">rectifier_t</span><span class="o">&amp;</span><span class="w"> </span><span class="n">rectifier</span><span class="o">=</span><span class="n">rectifier_t</span><span class="p">{}</span>
+<span class="w">  </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="c1">// bail early for p_bit_toggle == 0</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="n">p_bit_toggle</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="w">    </span><span class="c1">// ideally, we would draw from the binomial distn,</span>
+<span class="w">    </span><span class="c1">// but that's expensive with varying n...</span>
+<span class="w">    </span><span class="c1">// so approximate with the poisson distribution instead</span>
+<span class="w">    </span><span class="c1">// they're similar-ish, e.g., https://www.researchgate.net/figure/Poisson-versus-binomial-distribution-from-number-of-heads-in-a-coin-toss-The-Poisson_fig3_255717571</span>
+<span class="w">    </span><span class="c1">// (they become more similar for large n)</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">size_t</span><span class="w"> </span><span class="n">n_muts</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sgpl</span><span class="o">::</span><span class="n">tlrand</span><span class="p">.</span><span class="n">Get</span><span class="p">().</span><span class="n">GetRandPoisson</span><span class="p">(</span>
+<span class="w">      </span><span class="n">size_bytes</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">CHAR_BIT</span><span class="p">,</span>
+<span class="w">      </span><span class="n">p_bit_toggle</span>
+<span class="w">    </span><span class="p">);</span>
+
+<span class="w">    </span><span class="n">sgpl</span><span class="o">::</span><span class="n">mutate_bits</span><span class="p">(</span>
+<span class="w">      </span><span class="n">std</span><span class="o">::</span><span class="n">span</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">&gt;</span><span class="p">(</span>
+<span class="w">        </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">*&gt;</span><span class="p">(</span><span class="w"> </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">        </span><span class="n">size_bytes</span><span class="p">()</span>
+<span class="w">      </span><span class="p">),</span>
+<span class="w">      </span><span class="n">n_muts</span>
+<span class="w">    </span><span class="p">);</span>
+
+<span class="w">    </span><span class="n">Rectify</span><span class="p">(</span><span class="n">rectifier</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">n_muts</span><span class="p">;</span>
+
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">RotateGlobalAnchorToFront</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="w"> </span><span class="n">first_anchor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">find_if</span><span class="p">(</span>
+<span class="w">      </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">begin</span><span class="p">(),</span>
+<span class="w">      </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">end</span><span class="p">(),</span>
+<span class="w">      </span><span class="p">[](</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">instruction</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">library_t</span><span class="o">::</span><span class="n">IsAnchorGlobalOpCode</span><span class="p">(</span><span class="w"> </span><span class="n">instruction</span><span class="p">.</span><span class="n">op_code</span><span class="w"> </span><span class="p">);</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="n">first_anchor</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">end</span><span class="p">()</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">rotate</span><span class="p">(</span>
+<span class="w">      </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">begin</span><span class="p">(),</span>
+<span class="w">      </span><span class="n">first_anchor</span><span class="p">,</span>
+<span class="w">      </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">end</span><span class="p">()</span>
+<span class="w">    </span><span class="p">);</span>
+
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="n">Rectify</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">rectifier_t</span><span class="o">&amp;</span><span class="w"> </span><span class="n">rectifier</span><span class="o">=</span><span class="n">rectifier_t</span><span class="p">{})</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">inst</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="o">*</span><span class="k">this</span><span class="p">)</span><span class="w"> </span><span class="n">inst</span><span class="p">.</span><span class="n">Rectify</span><span class="p">(</span><span class="n">rectifier</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="kt">bool</span><span class="w"> </span><span class="n">HasGlobalAnchor</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="w"> </span><span class="n">first_anchor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">find_if</span><span class="p">(</span>
+<span class="w">      </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">begin</span><span class="p">(),</span>
+<span class="w">      </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">end</span><span class="p">(),</span>
+<span class="w">      </span><span class="p">[](</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">auto</span><span class="o">&amp;</span><span class="w"> </span><span class="n">instruction</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">library_t</span><span class="o">::</span><span class="n">IsAnchorGlobalOpCode</span><span class="p">(</span><span class="w"> </span><span class="n">instruction</span><span class="p">.</span><span class="n">op_code</span><span class="w"> </span><span class="p">);</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">first_anchor</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">end</span><span class="p">();</span>
+<span class="w">  </span><span class="p">}</span>
+
+
+<span class="p">};</span>
+
+<span class="p">}</span><span class="w"> </span><span class="c1">// namespace sgpl</span>
+
+<span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="w"> </span><span class="p">{</span>
+
+<span class="k">template</span><span class="w"> </span><span class="o">&lt;</span><span class="k">typename</span><span class="w"> </span><span class="nc">Spec</span><span class="o">&gt;</span>
+<span class="k">struct</span><span class="w"> </span><span class="nc">hash</span><span class="o">&lt;</span><span class="n">sgpl</span><span class="o">::</span><span class="n">Program</span><span class="o">&lt;</span><span class="n">Spec</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">  </span><span class="kt">size_t</span><span class="w"> </span><span class="nf">operator</span><span class="p">()(</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">sgpl</span><span class="o">::</span><span class="n">Program</span><span class="o">&lt;</span><span class="n">Spec</span><span class="o">&gt;&amp;</span><span class="w"> </span><span class="n">program</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">uit_emp</span><span class="o">::</span><span class="n">murmur_hash</span><span class="p">(</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">span</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">&gt;</span><span class="p">(</span>
+<span class="w">      </span><span class="k">reinterpret_cast</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="kt">byte</span><span class="o">*&gt;</span><span class="p">(</span><span class="w"> </span><span class="n">program</span><span class="p">.</span><span class="n">data</span><span class="p">()</span><span class="w"> </span><span class="p">),</span>
+<span class="w">      </span><span class="n">program</span><span class="p">.</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="w"> </span><span class="n">program</span><span class="p">.</span><span class="n">front</span><span class="p">()</span><span class="w"> </span><span class="p">)</span>
+<span class="w">    </span><span class="p">)</span><span class="w"> </span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="p">};</span>
+
+<span class="p">}</span><span class="w"> </span><span class="c1">// namespace std</span>
+
+<span class="cp">#endif </span><span class="c1">// #ifndef SGPL_PROGRAM_PROGRAM_HPP_INCLUDE</span>
+</pre></div>
+</div>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2020, Matthew Andres Moreno.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

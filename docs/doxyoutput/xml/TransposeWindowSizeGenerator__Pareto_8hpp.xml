@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="TransposeWindowSizeGenerator__Pareto_8hpp" kind="file" language="C++">
+    <compoundname>TransposeWindowSizeGenerator_Pareto.hpp</compoundname>
+    <includes local="no">numeric</includes>
+    <includes refid="ThreadLocalRandom_8hpp" local="yes">../utility/ThreadLocalRandom.hpp</includes>
+    <includes refid="StarterConfig_8hpp" local="yes">StarterConfig.hpp</includes>
+    <includedby refid="TransposeWindowSizeGenerator__Default_8hpp" local="yes">include/sgpl/spec/TransposeWindowSizeGenerator_Default.hpp</includedby>
+    <incdepgraph>
+      <node id="8">
+        <label>../../../third-party/conduit/include/uit_emp/config/config.hpp</label>
+      </node>
+      <node id="6">
+        <label>../../../third-party/conduit/include/uit_emp/math/Random.hpp</label>
+      </node>
+      <node id="10">
+        <label>../../../third-party/conduit/include/uit_emp/vendorization/pop_macros.hh</label>
+      </node>
+      <node id="9">
+        <label>../../../third-party/conduit/include/uit_emp/vendorization/push_macros.hh</label>
+      </node>
+      <node id="7">
+        <label>StarterConfig.hpp</label>
+        <link refid="StarterConfig_8hpp_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp</label>
+        <link refid="TransposeWindowSizeGenerator__Pareto_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>../utility/ThreadLocalRandom.hpp</label>
+        <link refid="ThreadLocalRandom_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>cassert</label>
+      </node>
+      <node id="5">
+        <label>cstddef</label>
+      </node>
+      <node id="2">
+        <label>numeric</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>include/sgpl/algorithm/transpose_window.hpp</label>
+        <link refid="transpose__window_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>include/sgpl/mutate/mutate_copy.hpp</label>
+        <link refid="mutate__copy_8hpp_source"/>
+      </node>
+      <node id="4">
+        <label>include/sgpl/mutate/transpose_invert_mutate.hpp</label>
+        <link refid="transpose__invert__mutate_8hpp_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>include/sgpl/spec/TransposeWindowSizeGenerator_Default.hpp</label>
+        <link refid="TransposeWindowSizeGenerator__Default_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp</label>
+        <link refid="TransposeWindowSizeGenerator__Pareto_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto" prot="public">sgpl::TransposeWindowSizeGenerator_Pareto</innerclass>
+    <innernamespace refid="namespacesgpl">sgpl</innernamespace>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="TransposeWindowSizeGenerator__Pareto_8hpp_1ab794d052662932b154e3503f942dc2cb" prot="public" static="no">
+        <name>SGPL_SPEC_TRANSPOSEWINDOWSIZEGENERATOR_PARETO_HPP_INCLUDE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" line="3" column="9" bodyfile="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" bodystart="3" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SGPL_SPEC_TRANSPOSEWINDOWSIZEGENERATOR_PARETO_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SGPL_SPEC_TRANSPOSEWINDOWSIZEGENERATOR_PARETO_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;numeric&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../utility/ThreadLocalRandom.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;StarterConfig.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">sgpl<sp/>{</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">TransposeWindowSizeGenerator_Pareto<sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>pareto_shape;<sp/></highlight><highlight class="comment">//<sp/>&quot;alpha&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>pareto_scale;<sp/></highlight><highlight class="comment">//<sp/>&quot;lambda&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/>TransposeWindowSizeGenerator_Pareto(</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>pareto_shape_,</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>pareto_scale_</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/>)<sp/>:<sp/>pareto_shape(pareto_shape_)</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/>,<sp/>pareto_scale(pareto_scale_)</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/>{<sp/>}</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">template</highlight><highlight class="normal">&lt;</highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>Config=sgpl::StarterConfig&gt;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">explicit</highlight><highlight class="normal"><sp/>TransposeWindowSizeGenerator_Pareto(</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>Config&amp;<sp/>cfg={}</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/>)<sp/>:<sp/>pareto_shape(</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>cfg.SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_DISP_PARETO_SHAPE_PARAM()</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/>),<sp/>pareto_scale<sp/>(</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>cfg.SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_DISP_PARETO_SCALE_PARAM()</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/>){<sp/>}</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/>TransposeWindowSizeGenerator_Pareto()</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/>:<sp/>TransposeWindowSizeGenerator_Pareto(<sp/>sgpl::StarterConfig{}<sp/>)</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/>{<sp/>}</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>operator()(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>genome_length)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>is<sp/>this<sp/>the<sp/>best<sp/>way<sp/>to<sp/>discretize?</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>std::round(<sp/>sgpl::tlrand.Get().GetRandLomax(</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>pareto_shape,</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>pareto_scale,</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>genome_length</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>)<sp/>);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>sgpl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>SGPL_SPEC_TRANSPOSEWINDOWSIZEGENERATOR_PARETO_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp"/>
+  </compounddef>
+</doxygen>

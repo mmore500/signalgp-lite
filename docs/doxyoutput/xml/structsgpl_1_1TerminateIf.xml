@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1TerminateIf" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::TerminateIf</compoundname>
+    <includes refid="TerminateIf_8hpp" local="no">TerminateIf.hpp</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structsgpl_1_1TerminateIf_1aada0c6e7eeaa2033f09763690da1f86f" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void sgpl::TerminateIf::run</definition>
+        <argsstring>(sgpl::Core&lt; Spec &gt; &amp;core, const sgpl::Instruction&lt; Spec &gt; &amp;inst, const sgpl::Program&lt; Spec &gt; &amp;, typename Spec::peripheral_t &amp;) noexcept</argsstring>
+        <name>run</name>
+        <qualifiedname>sgpl::TerminateIf::run</qualifiedname>
+        <param>
+          <type><ref refid="classsgpl_1_1Core" kindref="compound">sgpl::Core</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>core</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <param>
+          <type>typename Spec::peripheral_t &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/actions/TerminateIf.hpp" line="23" column="15" bodyfile="include/sgpl/operations/actions/TerminateIf.hpp" bodystart="23" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1TerminateIf_1a130895296f4f0c6e5f0a7bbac78c64a6" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::TerminateIf::name</definition>
+        <argsstring>()</argsstring>
+        <name>name</name>
+        <qualifiedname>sgpl::TerminateIf::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/actions/TerminateIf.hpp" line="32" column="22" bodyfile="include/sgpl/operations/actions/TerminateIf.hpp" bodystart="32" bodyend="32"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1TerminateIf_1a89916e858e9d9285525f42212d2ed55b" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::TerminateIf::prevalence</definition>
+        <argsstring>()</argsstring>
+        <name>prevalence</name>
+        <qualifiedname>sgpl::TerminateIf::prevalence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/actions/TerminateIf.hpp" line="34" column="17" bodyfile="include/sgpl/operations/actions/TerminateIf.hpp" bodystart="34" bodyend="34"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1TerminateIf_1a7a00fd1679f946566ba56f667cf9dcec" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::TerminateIf::descriptors</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;inst)</argsstring>
+        <name>descriptors</name>
+        <qualifiedname>sgpl::TerminateIf::descriptors</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/actions/TerminateIf.hpp" line="37" column="15" bodyfile="include/sgpl/operations/actions/TerminateIf.hpp" bodystart="37" bodyend="43"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1TerminateIf_1a4860515ab5a7166b08b7294b88f720e7" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>std::set&lt; std::string &gt;</type>
+        <definition>static std::set&lt; std::string &gt; sgpl::TerminateIf::categories</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;)</argsstring>
+        <name>categories</name>
+        <qualifiedname>sgpl::TerminateIf::categories</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/actions/TerminateIf.hpp" line="46" column="19" bodyfile="include/sgpl/operations/actions/TerminateIf.hpp" bodystart="46" bodyend="52"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Terminates current core if <computeroutput>reg[arg_0]</computeroutput> is nonzero. </para>
+    </detaileddescription>
+    <location file="include/sgpl/operations/actions/TerminateIf.hpp" line="20" column="1" bodyfile="include/sgpl/operations/actions/TerminateIf.hpp" bodystart="20" bodyend="54"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1TerminateIf_1a4860515ab5a7166b08b7294b88f720e7" prot="public" virt="non-virtual"><scope>sgpl::TerminateIf</scope><name>categories</name></member>
+      <member refid="structsgpl_1_1TerminateIf_1a7a00fd1679f946566ba56f667cf9dcec" prot="public" virt="non-virtual"><scope>sgpl::TerminateIf</scope><name>descriptors</name></member>
+      <member refid="structsgpl_1_1TerminateIf_1a130895296f4f0c6e5f0a7bbac78c64a6" prot="public" virt="non-virtual"><scope>sgpl::TerminateIf</scope><name>name</name></member>
+      <member refid="structsgpl_1_1TerminateIf_1a89916e858e9d9285525f42212d2ed55b" prot="public" virt="non-virtual"><scope>sgpl::TerminateIf</scope><name>prevalence</name></member>
+      <member refid="structsgpl_1_1TerminateIf_1aada0c6e7eeaa2033f09763690da1f86f" prot="public" virt="non-virtual"><scope>sgpl::TerminateIf</scope><name>run</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

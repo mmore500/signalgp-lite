@@ -1,0 +1,1303 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.18.0" xml:lang="en-US">
+  <compound refid="structsgpl_1_1Add" kind="struct"><name>sgpl::Add</name>
+    <member refid="structsgpl_1_1Add_1abb257ab31d9092ee25664a40ff8f9060" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Add_1a859bbb0ab7ec51cb5348baa6a013a9f1" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Add_1a57b35409ead2818ad0f855261e1566a6" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Add_1ac936785370079c71d57c74f206bae32d" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Add_1ab730c07ed0128497510ca610ba1e1866" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1global_1_1Anchor" kind="struct"><name>sgpl::global::Anchor</name>
+    <member refid="structsgpl_1_1global_1_1Anchor_1ab2defadb8d42e89611981c87718ba897" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1global_1_1Anchor_1ab1198e83666982374a4e0f84d28a8461" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1global_1_1Anchor_1aa60a32fff4ca0a7fdff7dfd3d7f33661" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1global_1_1Anchor_1a2aaab46f67feb5274fe193530b948fac" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1global_1_1Anchor_1abf6ca28d7ee8f829b19ae3d4fb318722" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1local_1_1Anchor" kind="struct"><name>sgpl::local::Anchor</name>
+    <member refid="structsgpl_1_1local_1_1Anchor_1a90feb6816a03989f722080b86b4d6bf7" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1local_1_1Anchor_1a298d27ff00bc91ecd90a3f516dfeaa36" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1local_1_1Anchor_1a101a78becd3861054901ebb88e25dac8" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1local_1_1Anchor_1a443a7b28f71fcdc7b09b36f705e60e25" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1local_1_1Anchor_1a2a8a24ed4b328db0664e2147e910ecbe" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1BitwiseAnd" kind="struct"><name>sgpl::BitwiseAnd</name>
+    <member refid="structsgpl_1_1BitwiseAnd_1a4ddd67bab2b02bdb4464d3e1aae9049c" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1BitwiseAnd_1aad54a4b8c3245572d60f2f568638837c" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1BitwiseAnd_1adb1074b93d8580ba0fa2a6f01d0a9b07" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1BitwiseAnd_1ace8b1959d9df702f2777ba4f099eb7c0" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1BitwiseAnd_1acfba6a24ce1a7ffbd716fd76be84ef99" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1BitwiseNot" kind="struct"><name>sgpl::BitwiseNot</name>
+    <member refid="structsgpl_1_1BitwiseNot_1a34bf95caf1621b686e26b0a87d33df13" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1BitwiseNot_1aa424f2137d699b9a73901ad9477d4f61" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1BitwiseNot_1a7c6a1dd92d25c651e205cefd068deb34" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1BitwiseNot_1ab52a0658fc81ee748f409e20a84e3336" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1BitwiseNot_1abf21958e002db4ff0de4ee16ec972f64" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1BitwiseOr" kind="struct"><name>sgpl::BitwiseOr</name>
+    <member refid="structsgpl_1_1BitwiseOr_1ab8a15833015e961063ccb45a36c6c098" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1BitwiseOr_1a29c7ca43c0e54858ce742dc90e701d55" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1BitwiseOr_1ad056ece9625dfb636a3924c419cb5b55" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1BitwiseOr_1a7530180e913a21ca74f6c1fcae78ffda" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1BitwiseOr_1ad364de7979c97d52bea7c740d2a1be30" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1BitwiseShift" kind="struct"><name>sgpl::BitwiseShift</name>
+    <member refid="structsgpl_1_1BitwiseShift_1a0c4c4db7d1ba43f004c93b6c9600fddf" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1BitwiseShift_1a7592267d04669a412f8a39152f7deaf6" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1BitwiseShift_1a354652f14ba170ef8092986b0cc1388a" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1BitwiseShift_1ab01e7fac4f58a5194fda7af05d8b4e05" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1BitwiseShift_1a14352ea02c64d56fb3f3e8bb41c3b6b8" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1BitwiseXor" kind="struct"><name>sgpl::BitwiseXor</name>
+    <member refid="structsgpl_1_1BitwiseXor_1a5253b087fd4612d9c168b5cde5216a5f" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1BitwiseXor_1a9f87f7847f2a569db5678481193bae77" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1BitwiseXor_1a93c1a4e3afb204ff3174503b7b9212d1" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1BitwiseXor_1aaefd52557dbecc0ae9f5eca257ed29cb" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1BitwiseXor_1a584ae590596682a44c27f760a7e0cccd" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1CappedOutputIterator" kind="class"><name>sgpl::CappedOutputIterator</name>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a155b88388a9e44f97992c516a7eca79a" kind="typedef"><name>parent_t</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1afd8fdae719ba9ed3b42ddce6176e8651" kind="typedef"><name>container_value_type</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a91b7adcc10438fd08f566e0a66835e6f" kind="typedef"><name>container_type</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1aad40518f1ae44aa20834508c141a0f7a" kind="typedef"><name>value_type</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a11467698673bb0d7554bd76d408e529d" kind="typedef"><name>pointer</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a378e5e0729ca769917067e7b9c7ba095" kind="typedef"><name>reference</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a9fb8ad0fed6ad9737d25ca582da65ea8" kind="typedef"><name>iterator_category</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a9459bd2ee5f496ff13dfb01aa0a8b085" kind="typedef"><name>difference_type</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1ad1377a60ddac85a2a48beeeb4f284207" kind="variable"><name>remaining_capacity</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1aa856350eb72c51ff9b491350e0ce8afe" kind="function"><name>CappedOutputIterator</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a110e555857852d21640aae2cc278d74e" kind="function"><name>operator*</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a327112e615cdec7f6f54c583ef10c829" kind="function"><name>operator-&gt;</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a092fdde03bd5ca16427e3a65adbd8585" kind="function"><name>operator++</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a7bfd84e6c6c021fb7997859372e7208d" kind="function"><name>operator++</name></member>
+    <member refid="classsgpl_1_1CappedOutputIterator_1a13589c5bfa3c393802c62b635b1c979e" kind="function"><name>operator=</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1CappedSet" kind="class"><name>sgpl::CappedSet</name>
+    <member refid="classsgpl_1_1CappedSet_1a9e6fea05752cd8afded1c90679f77839" kind="variable"><name>buffer</name></member>
+    <member refid="classsgpl_1_1CappedSet_1abff43aa39022ef16b054616d938b8459" kind="variable"><name>size_</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a4bc07b7eb4d0ca1a2fbc939f65838a54" kind="function"><name>operator[]</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a28f30cf5ce683d4227ea883fbe75d0f8" kind="function"><name>operator[]</name></member>
+    <member refid="classsgpl_1_1CappedSet_1acbe0766892f781e9129ea61ce2618aa1" kind="function"><name>try_push_back</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a35151dad4fc812621d3b41e3af5a2577" kind="function"><name>try_push_back</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a3287e44d3fb33b9001d024d95ed860c1" kind="function"><name>push_back</name></member>
+    <member refid="classsgpl_1_1CappedSet_1ade507c6d7437444a564589afdfdc56a9" kind="function"><name>push_back</name></member>
+    <member refid="classsgpl_1_1CappedSet_1ad8b22806df4e152661eaeb638670403d" kind="function"><name>push_back</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a7bc9bf1d02211abf60df7c9af76055b6" kind="function"><name>clear</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a597526822576b3a2f21723d547f97649" kind="function"><name>size</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a1f643b097f5c046d78644706430947e7" kind="function"><name>max_size</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a0164e2e097be60775421513129e555f8" kind="function"><name>empty</name></member>
+    <member refid="classsgpl_1_1CappedSet_1ad9c84f4ffd6b57900675f70951923d14" kind="function"><name>full</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a455d85d7574d6064ba1963ad82e058b2" kind="function"><name>pop_back</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a6c0d3aa5d9723cdbca54fa62148aaf24" kind="function"><name>back</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a676e2699344336d91cc18f5cb59a976b" kind="function"><name>back</name></member>
+    <member refid="classsgpl_1_1CappedSet_1af01821849f6d8558ef0a57ca26fc706d" kind="function"><name>front</name></member>
+    <member refid="classsgpl_1_1CappedSet_1aca0e40ea385c01188198e283b2f21cb5" kind="function"><name>front</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a1b59b156d7a8bfe29fa4eb5e9c9709ec" kind="function"><name>erase</name></member>
+    <member refid="classsgpl_1_1CappedSet_1a7ef1a36a7dbe4436afbdeb66b267e1ca" kind="function"><name>begin</name></member>
+    <member refid="classsgpl_1_1CappedSet_1af020fafd7b77e362b5b2090dc642cdbd" kind="function"><name>begin</name></member>
+    <member refid="classsgpl_1_1CappedSet_1af08f89c486babaf70178c2a1356236f6" kind="function"><name>end</name></member>
+    <member refid="classsgpl_1_1CappedSet_1acde34fc215bbe1b97b134462b738a9a7" kind="function"><name>end</name></member>
+    <member refid="classsgpl_1_1CappedSet_1afcaf3163555090af04ddeffff4e3090b" kind="function"><name>operator==</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1Core" kind="class"><name>sgpl::Core</name>
+    <member refid="classsgpl_1_1Core_1a073d7bdd8b2a4c7238189f2b6eb53123" kind="typedef"><name>global_jump_table_t</name></member>
+    <member refid="classsgpl_1_1Core_1ab5ef67abeff62572678eaba9081f97b4" kind="typedef"><name>global_jump_table_array_t</name></member>
+    <member refid="classsgpl_1_1Core_1a136e0bd95085db81c6c12b19a7189bdb" kind="typedef"><name>tag_t</name></member>
+    <member refid="classsgpl_1_1Core_1a0ebc798aa0882d0d4f11afcd498b86f1" kind="typedef"><name>registers_t</name></member>
+    <member refid="classsgpl_1_1Core_1a4521dfbec8cbdc730d745ba196a05280" kind="variable"><name>program_counter</name></member>
+    <member refid="classsgpl_1_1Core_1a05e919698326efa3dc3b985c1accad34" kind="variable"><name>local_jump_table</name></member>
+    <member refid="classsgpl_1_1Core_1acb6a259db5f1fe74fb5ba7cb67c17456" kind="variable"><name>global_jump_tables</name></member>
+    <member refid="classsgpl_1_1Core_1a9ff1dc9d669250860a5c96c22cb76d69" kind="variable"><name>registers</name></member>
+    <member refid="classsgpl_1_1Core_1af4ec282bd41767a9c6bfef56fa1bbf5e" kind="variable"><name>fork_requests</name></member>
+    <member refid="classsgpl_1_1Core_1af08419aad8f1319c3e8543c64e8882a4" kind="function"><name>Core</name></member>
+    <member refid="classsgpl_1_1Core_1a42bc6be56249dcc41e52462a602b2cc4" kind="function"><name>Core</name></member>
+    <member refid="classsgpl_1_1Core_1ab91bdaa2e1a976ba62b7ebda9f838fe6" kind="function"><name>Core</name></member>
+    <member refid="classsgpl_1_1Core_1a259d01da0ca77befb835947718b7af6c" kind="function"><name>Terminate</name></member>
+    <member refid="classsgpl_1_1Core_1a25979659a11923c7975eeed8badf5bfa" kind="function"><name>__attribute__</name></member>
+    <member refid="classsgpl_1_1Core_1a396bc489b1671732ebf024e06bddb1e0" kind="function"><name>__attribute__</name></member>
+    <member refid="classsgpl_1_1Core_1a54d040870315267628ff52266f01f864" kind="function"><name>__attribute__</name></member>
+    <member refid="classsgpl_1_1Core_1ad4ec390dea233add97e8e6a462741d5b" kind="function"><name>HasLocalAnchors</name></member>
+    <member refid="classsgpl_1_1Core_1ae403cee712b1bb23f1cc24fba8330845" kind="function"><name>LoadLocalAnchors</name></member>
+    <member refid="classsgpl_1_1Core_1a1d8ffd8db62640bdc2ad8a5f54e63937" kind="function"><name>JumpToGlobalAnchorMatch</name></member>
+    <member refid="classsgpl_1_1Core_1adaabb27de4f028a7facfff58f64fa51d" kind="function"><name>JumpToLocalAnchorMatch</name></member>
+    <member refid="classsgpl_1_1Core_1a855d914209221686f0bba324913646a7" kind="function"><name>JumpToIndex</name></member>
+    <member refid="classsgpl_1_1Core_1acfcb62fefb702ac27a0e398fa2cf29a1" kind="function"><name>GetLocalJumpTable</name></member>
+    <member refid="classsgpl_1_1Core_1ae566e8b2ea5510958411a66cf0501aa9" kind="function"><name>GetGlobalJumpTable</name></member>
+    <member refid="classsgpl_1_1Core_1addd204773d0e13f2c74b2b6f15cd0c8c" kind="function"><name>RequestFork</name></member>
+    <member refid="classsgpl_1_1Core_1a6bbb5341e8c9964736740860c7fd7c92" kind="function"><name>ResetRegisters</name></member>
+    <member refid="classsgpl_1_1Core_1a962151f7538ac366bf5cb2b4a01f63b5" kind="function"><name>SetRegisters</name></member>
+    <member refid="classsgpl_1_1Core_1a17486c4ac17d1ecc72924d9920fe955e" kind="function"><name>GetRegisters</name></member>
+    <member refid="classsgpl_1_1Core_1a6e354bec1716da3e1884c43d8a965c08" kind="function"><name>Reset</name></member>
+    <member refid="classsgpl_1_1Core_1a0f401957c38305dfc9d626e8ba266a15" kind="function"><name>SetGlobalJumpTables</name></member>
+    <member refid="classsgpl_1_1Core_1aa10ab6c3a106e04d7abd61d432c61076" kind="function"><name>DecayRegulators</name></member>
+    <member refid="classsgpl_1_1Core_1a1772b25e3e918530141211ee9921275b" kind="function"><name>operator==</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1CountingIterator" kind="class"><name>sgpl::CountingIterator</name>
+    <member refid="classsgpl_1_1CountingIterator_1a29e7efd26476c2bd0ae1480e9c7b928b" kind="typedef"><name>value_type</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1ac1d8ca098949e907432e130aa7bd6c79" kind="typedef"><name>pointer</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a46222c8214f67fb658c2b37fa2c6e239" kind="typedef"><name>reference</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a420ae856db5dc64e8e800e6271553567" kind="typedef"><name>iterator_category</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a7ce6d8487e41bd3f14a94a4eb8f00774" kind="typedef"><name>difference_type</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a4649bfe0f72095bf98ce39ba8997f6d2" kind="variable"><name>idx</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1acca5928e585a78550c61643b031d84ef" kind="function"><name>CountingIterator</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1ac3482b58fb20dc21e8aa1a0e343163ae" kind="function"><name>CountingIterator</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a8f7ab2374cf66d3971ade621f7ff0d09" kind="function"><name>operator*</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a505fc036ef264c5a769fc3be1ffc53bf" kind="function"><name>operator++</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a77842f7ea1d202e6c286524ec2e6cdbb" kind="function"><name>operator++</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a3adeb8e307df3389fef1e9b63fd3bbc8" kind="function"><name>operator+</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1a97ad7047dc8ebc7f88bf1af97c830f3c" kind="function"><name>operator==</name></member>
+    <member refid="classsgpl_1_1CountingIterator_1aaf2ebf4710ffbf0e4e4374fbf36e80f3" kind="function"><name>operator!=</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1CountOnes" kind="struct"><name>sgpl::CountOnes</name>
+    <member refid="structsgpl_1_1CountOnes_1a090339994814f92055ddbc4b91725cb4" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1CountOnes_1a5ac2f6354b0fb0cd92d27d49422f24f5" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1CountOnes_1a2965bdb5d6ac3ac4871327128719f98d" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1CountOnes_1a27995bfb117c660dfbd05ca75200bab3" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1CountOnes_1aa6c251b00ef473a935fae2fae7a52b26" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1Cpu" kind="class"><name>sgpl::Cpu</name>
+    <member refid="classsgpl_1_1Cpu_1a5ab898bbd61ef0b97769b2838fe7ed62" kind="typedef"><name>core_t</name></member>
+    <member refid="classsgpl_1_1Cpu_1a7b5dc63b5c6d723a9b77ae15d53bab80" kind="typedef"><name>global_jump_table_t</name></member>
+    <member refid="classsgpl_1_1Cpu_1a535161df50e6ab611366e4af6de50f94" kind="typedef"><name>tag_t</name></member>
+    <member refid="classsgpl_1_1Cpu_1a431bd19ae2e7da27f210c256aaaf06f6" kind="variable"><name>data</name></member>
+    <member refid="classsgpl_1_1Cpu_1a006920bd1b7d9a81efa6a25513ed1929" kind="function"><name>RefreshCoreGlobalJumpTablePtrs</name></member>
+    <member refid="classsgpl_1_1Cpu_1ab20a2d9dec7e8d61e2f1481a1d4c8786" kind="function"><name>Cpu</name></member>
+    <member refid="classsgpl_1_1Cpu_1adeac4624ea40681f789eea1d54c022a4" kind="function"><name>Cpu</name></member>
+    <member refid="classsgpl_1_1Cpu_1aaef2c0500b996ed636ad9f118f22cf30" kind="function"><name>Cpu</name></member>
+    <member refid="classsgpl_1_1Cpu_1a535053185799b5fc52ff0fd74ee1ffc1" kind="function"><name>operator=</name></member>
+    <member refid="classsgpl_1_1Cpu_1a61fccb2251bffe60d5aaaf8105cfcde9" kind="function"><name>operator=</name></member>
+    <member refid="classsgpl_1_1Cpu_1a8d13d226b1c5f3dfeed6b1e4b286905f" kind="function"><name>ActivateNextCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1ad60775c2ea520b13ccfb92e90ce070e5" kind="function"><name>TryActivateNextCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1a6e8b2b71b308a791f0d33d9b4180721e" kind="function"><name>ActivatePrevCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1a15466029a828b20498b12a199e3d234f" kind="function"><name>TryActivatePrevCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1ac798e8ffb07644198a26412a47feceb9" kind="function"><name>__attribute__</name></member>
+    <member refid="classsgpl_1_1Cpu_1a8831d38ef821bddadcfabc6882c95950" kind="function"><name>GetFreshestCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1a24602eff0d8f0d278cb70fc719c6e1fa" kind="function"><name>KillActiveCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1a86d558c01553a9ef43119d8eadd0c379" kind="function"><name>KillStaleCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1a4b6d6c6bcccb9194fa1d5edd5937c2ee" kind="function"><name>DoLaunchCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1ab9d6e2c525ea3b2f7d31a11cf7e5110e" kind="function"><name>TryLaunchCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1ac449dd860a5aff8b2def2dac2f9927ff" kind="function"><name>ForceLaunchCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1a51096f43bf33f3bdd242ab47cfc7da61" kind="function"><name>DoLaunchCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1ad3a6ca4966119dcae508969b0031e103" kind="function"><name>TryLaunchCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1aa8c4d57971129e85eb5102631ee9ebd8" kind="function"><name>ForceLaunchCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1afb56fe4468349a6b817ac0fbf529f54e" kind="function"><name>GetNumBusyCores</name></member>
+    <member refid="classsgpl_1_1Cpu_1a74a6ad43c2dd045f73de54a90b2926ea" kind="function"><name>GetNumFreeCores</name></member>
+    <member refid="classsgpl_1_1Cpu_1ae8977841a27b2360ea2e10c947c3ba31" kind="function"><name>GetMaxCores</name></member>
+    <member refid="classsgpl_1_1Cpu_1a5b0f4cef66470983c4859666aa5b8419" kind="function"><name>__attribute__</name></member>
+    <member refid="classsgpl_1_1Cpu_1a5a0f50e6317be09398189820e946747c" kind="function"><name>__attribute__</name></member>
+    <member refid="classsgpl_1_1Cpu_1a08a17f2c8a9b2819da91ba6d21c33d3c" kind="function"><name>Reset</name></member>
+    <member refid="classsgpl_1_1Cpu_1a996a32f09ceee93ac3b577377e3c43a7" kind="function"><name>InitializeAnchors</name></member>
+    <member refid="classsgpl_1_1Cpu_1a7768fd3867e6be120487ec22d10b1f8a" kind="function"><name>GetCore</name></member>
+    <member refid="classsgpl_1_1Cpu_1a062f4204a59a5e769ba1141368c0b382" kind="function"><name>GetGlobalJumpTable</name></member>
+    <member refid="classsgpl_1_1Cpu_1a93740539fab82a6e0f385dae98e885cc" kind="function"><name>DecayGlobalRegulators</name></member>
+    <member refid="classsgpl_1_1Cpu_1a6d2c622a917af7163d4e528e101e8ccb" kind="function"><name>AdvanceCycleClock</name></member>
+    <member refid="classsgpl_1_1Cpu_1a276a69f948ad730a65d9cd23930467f2" kind="function"><name>GetCyclesSinceConstruction</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Decrement" kind="struct"><name>sgpl::Decrement</name>
+    <member refid="structsgpl_1_1Decrement_1abf908ff97034c84f6afe3acd773a4d0f" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Decrement_1a21698940882055615825a3170a93407b" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Decrement_1a4e76e7430459c75f81360af13341af64" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Decrement_1a792cf8b91126d9299a2d39a9d551a8d4" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Decrement_1ae00651380f37709d0b6f1534461b3235" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Divide" kind="struct"><name>sgpl::Divide</name>
+    <member refid="structsgpl_1_1Divide_1afce591d775d5f444ae143f33b6d6227a" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Divide_1a5f4434fb745102cbb33a9478ff672394" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Divide_1a376ef29a6f0c1ef6b6fcc7e36975d0ca" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Divide_1a276779f71156703af283d46a6a12d874" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Divide_1a84126b9de4597ed5d9290425cb4057f0" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1EmptyType" kind="class"><name>sgpl::EmptyType</name>
+  </compound>
+  <compound refid="structsgpl_1_1Equal" kind="struct"><name>sgpl::Equal</name>
+    <member refid="structsgpl_1_1Equal_1a769c4d89b25f1cf5c091d99c8b15de99" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Equal_1a547e1afe15a8592fff8107f13473fef3" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Equal_1a244383f6ea60910f5067968d98852f19" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Equal_1a212b89dea2dadc8e15933dbe84eed542" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Equal_1ae65b9c5b7e90fc3ae3b6b37f4c81859c" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1ForkIf" kind="struct"><name>sgpl::ForkIf</name>
+    <member refid="structsgpl_1_1ForkIf_1ac143d4b6a31140e0138e795c8e7524e0" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1ForkIf_1a1f1a8617adb27a4e82fc42741dc934e1" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1ForkIf_1afb459a5669ea5e09683750c53e54d91a" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1ForkIf_1aae222df811af89b8a088c9ba52cd6b72" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1ForkIf_1a186bee2476f3e9ae79032ba05324ff18" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1GarbledOutputIterator" kind="class"><name>sgpl::GarbledOutputIterator</name>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1a69244bf00d00c5094decd1e2213201f4" kind="typedef"><name>parent_t</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1a54df08bb187fbda736892062b17df519" kind="typedef"><name>container_value_type</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1ac4f038caafb5fc9f67a6e7c580bc391e" kind="typedef"><name>container_type</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1a26c0422711a913d5c638bceb62385c11" kind="typedef"><name>value_type</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1ac8aebbda1c025b122c769868c9d03fb5" kind="typedef"><name>pointer</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1af0aef8677cc13216dded5f10b62a9524" kind="typedef"><name>reference</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1ad1e139c5d8dd66659e85b130009a8500" kind="typedef"><name>iterator_category</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1aa9ff12f6951848d9d27080560c96cf84" kind="typedef"><name>difference_type</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1a8400e37af723ebe4ec9010090e03650d" kind="variable"><name>remaining_garble</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1abb7dbcaf31230501673b4f8c0d3d6aff" kind="function"><name>GarbledOutputIterator</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1a4ea5b34b82bed7c8d8b83cee8a81e326" kind="function"><name>AddGarble</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1a053e1086565a74b544a1710c565f4710" kind="function"><name>operator*</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1a30c1b99f7d0dea71e6fc2d887536beb2" kind="function"><name>operator-&gt;</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1aadd192c1afd9bfcb64147eb390ef4ff5" kind="function"><name>operator++</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1aa17546160663ba87f8b44cb9ff4de652" kind="function"><name>operator++</name></member>
+    <member refid="classsgpl_1_1GarbledOutputIterator_1a19907f3b13e7a4c0a9823fda92210f3a" kind="function"><name>operator=</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1GlobalAnchorIterator" kind="class"><name>sgpl::GlobalAnchorIterator</name>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1ac215cb2f2e60ba87f592c7c2ce6d9117" kind="typedef"><name>inst_t</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a5ed9e0dd367afabf95dd5a9a3d81506c" kind="typedef"><name>library_t</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a96759851927391d31f6e156a401852d4" kind="typedef"><name>container_t</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1acecd9c8cc8ad6beb2ea1d264b1d21249" kind="typedef"><name>parent_t</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a4f0ce4e79c4b9a97076d9cf634e8bf39" kind="typedef"><name>value_type</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a80ba622d1e32e92b74c1e6f47968efb4" kind="typedef"><name>pointer</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1acd898c38ed6a01d3baef28f3de6fbb8d" kind="typedef"><name>reference</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1ab0c97985a43f8340e123ce7c25b9eba8" kind="typedef"><name>iterator_category</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1ab98c55f92e2340621f738f30937f4a59" kind="typedef"><name>difference_type</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1af45da3c39e3c86cb1c7f87acf68cf175" kind="variable"><name>end_iter</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a11229faa962d3ed2d086b1c7266304c5" kind="function"><name>GlobalAnchorIterator</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1aa55bf4a9512c7ea3dafaa393bc709885" kind="function"><name>make_begin</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1ae902737fad4d9e78fa4d87a9e8d442f7" kind="function"><name>make_end</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a21dde96747a032d3950076aff37933c7" kind="function"><name>operator*</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a5c5967a8c7080c3494a7b0b7ef6a7f53" kind="function"><name>operator-&gt;</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1ace1f6fd20b76690e1cc29d31956e5be5" kind="function"><name>begin</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a63e8a12aec84b02cef8f887c5cd425ea" kind="function"><name>end</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a38e67a1662f084016e8fa692940fd93f" kind="function"><name>operator++</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a566039c4d347e7f6a2c7f0335adf1b15" kind="function"><name>operator++</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1a825681cf35f15c3edb71fad52f529f93" kind="function"><name>operator==</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1aff2c609e34bacefe8cf2b848f73b2243" kind="function"><name>operator!=</name></member>
+    <member refid="classsgpl_1_1GlobalAnchorIterator_1aad2ca67da824ae6cb4ecc1c3efbc9513" kind="function"><name>CalcDistance</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1GreaterThan" kind="struct"><name>sgpl::GreaterThan</name>
+    <member refid="structsgpl_1_1GreaterThan_1a041bdb9642da43e19ed07dbf04e65e36" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1GreaterThan_1ab56ec7eb541736e7e6de8cfac6fe6cf6" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1GreaterThan_1a4c7e58e3d55b8542adeaee3eed27c498" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1GreaterThan_1a53b9787b0fb33cd62709ea39229cc873" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1GreaterThan_1add8952fcaecd062b8f5539f83e42def8" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structstd_1_1hash_3_01sgpl_1_1Program_3_01Spec_01_4_01_4" kind="struct"><name>std::hash&lt; sgpl::Program&lt; Spec &gt; &gt;</name>
+    <member refid="structstd_1_1hash_3_01sgpl_1_1Program_3_01Spec_01_4_01_4_1ab3d6be52ba167f71cdd5899262952894" kind="function"><name>operator()</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Cpu_1_1impl__" kind="struct"><name>sgpl::Cpu::impl_</name>
+    <member refid="structsgpl_1_1Cpu_1_1impl___1aec5c2ad568b37f3956a76184f1d562fd" kind="variable"><name>scheduler</name></member>
+    <member refid="structsgpl_1_1Cpu_1_1impl___1a9fde4237149bd687315b18043653e7bb" kind="variable"><name>active_core_idx</name></member>
+    <member refid="structsgpl_1_1Cpu_1_1impl___1a59bd8b0bcba6854cdeb71a9ff1f41186" kind="variable"><name>global_jump_tables</name></member>
+    <member refid="structsgpl_1_1Cpu_1_1impl___1a552149bf53500ed7f75e3459ad40bd16" kind="variable"><name>lifetime_cycle_clock</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Increment" kind="struct"><name>sgpl::Increment</name>
+    <member refid="structsgpl_1_1Increment_1a4acac872ec9b85fca62970212f938449" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Increment_1aa974182c02ce1a0ef397deeae73b8f6d" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Increment_1a35192195774db8fe052081b2995f61e6" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Increment_1a5a4bfb3ab999eb3b262f592545d528e3" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Increment_1ac89c63ceadd7024dd5dcd7368bf997d1" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1InstRangeCopier__Indel" kind="struct"><name>sgpl::InstRangeCopier_Indel</name>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1a5acc198381fa0a4dd9a314510ec4a2e2" kind="variable"><name>p_defect</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1a5fb03fa137e808fa3a5e543809cc7477" kind="variable"><name>p_defect_is_insertion</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1a2a8a63ed4750955e477a63c9c964626b" kind="variable"><name>p_garble</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1a99105e7b7db7fb72763b4c6a873d5fa5" kind="function"><name>InstRangeCopier_Indel</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1ad88793b07643c3a97db8e7dd775381a9" kind="function"><name>InstRangeCopier_Indel</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1adb0876e52172fc604e63c6c9762649b6" kind="function"><name>operator()</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1a6429a0bfc4d6f544b7c8bd02e6ad207d" kind="function"><name>SetPDefect</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1a17096608095a9a8ce0fbb19444254a40" kind="function"><name>SetPDefectIsInsertion</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1a9397ceb4d8b935ba8f0899d8c50ce253" kind="function"><name>SetPGarble</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1a3dee46b311b086aa1173b219f17454b9" kind="function"><name>KnockoutInsertionMutations</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Indel_1aa3b0c60f631ea5c5c491e21d72938bda" kind="function"><name>KnockoutDeletionMutations</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1InstRangeCopier__Perfect" kind="struct"><name>sgpl::InstRangeCopier_Perfect</name>
+    <member refid="structsgpl_1_1InstRangeCopier__Perfect_1adf6add6f02c525bde24f53fb7f520fbe" kind="function"><name>InstRangeCopier_Perfect</name></member>
+    <member refid="structsgpl_1_1InstRangeCopier__Perfect_1a742f1eaa0624f785bf837dbf25c425fc" kind="function"><name>operator()</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Instruction" kind="struct"><name>sgpl::Instruction</name>
+    <member refid="structsgpl_1_1Instruction_1aaccebee21d6f6aa05f3792283bd0148b" kind="typedef"><name>library_t</name></member>
+    <member refid="structsgpl_1_1Instruction_1ace4c5b04782891d074ac7e11e39c245c" kind="typedef"><name>rectifier_t</name></member>
+    <member refid="structsgpl_1_1Instruction_1a751e5dfb476fb4fc4aaa460246e0417c" kind="typedef"><name>tag_t</name></member>
+    <member refid="structsgpl_1_1Instruction_1afc59a8281357f0ed7d081da9a7e49e1c" kind="variable"><name>op_code</name></member>
+    <member refid="structsgpl_1_1Instruction_1a088109a5ebfcf100a37f3fb4d3967c05" kind="variable"><name>args</name></member>
+    <member refid="structsgpl_1_1Instruction_1a9393adcd13834abca53ad5399b04d9a7" kind="variable"><name>tag</name></member>
+    <member refid="structsgpl_1_1Instruction_1a49951d27451c434b1bfa6850b9321532" kind="function"><name>RectifyArgs</name></member>
+    <member refid="structsgpl_1_1Instruction_1ac9db65956a6fc3d6ab1b9eae1f45fb33" kind="function"><name>RectifyOpCode</name></member>
+    <member refid="structsgpl_1_1Instruction_1aaec0eb6bdc9edaa831e704a03996fcb0" kind="function"><name>Rectify</name></member>
+    <member refid="structsgpl_1_1Instruction_1a91edc54929d9cf1ac92e10e9154ae584" kind="function"><name>Instruction</name></member>
+    <member refid="structsgpl_1_1Instruction_1a3f6a6be0b40bba8a7d096417053e3806" kind="function"><name>Instruction</name></member>
+    <member refid="structsgpl_1_1Instruction_1a32d9d2b62dafb017a868dceaba23d3d1" kind="function"><name>NopOut</name></member>
+    <member refid="structsgpl_1_1Instruction_1a78ae042a7c092973b78d079b0a939283" kind="function"><name>NopOutIfNotAnchor</name></member>
+    <member refid="structsgpl_1_1Instruction_1a20235a4a535098e57e4d602fcfd8a27e" kind="function"><name>IsNop</name></member>
+    <member refid="structsgpl_1_1Instruction_1a68bfdbba924525a50c6de821df19eb56" kind="function"><name>IsOp</name></member>
+    <member refid="structsgpl_1_1Instruction_1af4910cc3f5e7d0df3877f37e13383615" kind="function"><name>operator==</name></member>
+    <member refid="structsgpl_1_1Instruction_1ac06b5f1640df97756777d8e153112d8f" kind="function"><name>operator!=</name></member>
+    <member refid="structsgpl_1_1Instruction_1ab9284ec84542d316dc98198c56364b37" kind="function"><name>operator&lt;</name></member>
+    <member refid="structsgpl_1_1Instruction_1a643b2a48b814be6d4d374d98e43e0be6" kind="function"><name>GetOpName</name></member>
+    <member refid="structsgpl_1_1Instruction_1ab9e80ca33d8fa8eb239097a956e7952e" kind="function"><name>GetTag</name></member>
+    <member refid="structsgpl_1_1Instruction_1a414b0c6c857d70afe79c881d738b8ea1" kind="function"><name>GetDescriptors</name></member>
+    <member refid="structsgpl_1_1Instruction_1af4d203d895e6b9ccd3b64121a8e35a05" kind="function"><name>GetCategories</name></member>
+    <member refid="structsgpl_1_1Instruction_1ab5b99b55681b9040ca4158b3250b4c13" kind="function"><name>save</name></member>
+    <member refid="structsgpl_1_1Instruction_1af984f4a8028e90dbf04d8921b1988bd6" kind="function"><name>load</name></member>
+    <member refid="structsgpl_1_1Instruction_1a63d24e0ba189e4d4265738c6f7a7b2a0" kind="function"><name>serialize</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1global_1_1JumpIf" kind="struct"><name>sgpl::global::JumpIf</name>
+    <member refid="structsgpl_1_1global_1_1JumpIf_1aa6138e27d58bc9b7962b9085af463d9c" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1global_1_1JumpIf_1a1db5b72503e506876c316d74ec9a79b3" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1global_1_1JumpIf_1adf4f4a9de851527f3f11197f17208a3a" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1global_1_1JumpIf_1a586f4ed05ed73d01163ae018bd53fe17" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1global_1_1JumpIf_1a61b7f3c12f1a75824b3470e5c3cb843d" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1local_1_1JumpIf" kind="struct"><name>sgpl::local::JumpIf</name>
+    <member refid="structsgpl_1_1local_1_1JumpIf_1a0b65f7f8346527bafab74a82d11007b7" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1local_1_1JumpIf_1ad1582ef24056574b3c0a59e9c53622c9" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1local_1_1JumpIf_1ac71f27bdc178faa32519cffc27542bf9" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1local_1_1JumpIf_1a4b741944332c93757ee800d68586b4f5" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1local_1_1JumpIf_1a16828b1757a584738939912d8f8fd6eb" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1global_1_1JumpIfNot" kind="struct"><name>sgpl::global::JumpIfNot</name>
+    <member refid="structsgpl_1_1global_1_1JumpIfNot_1a07eed081d301d0f3815ba1980c96e37d" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1global_1_1JumpIfNot_1a15a770855a2929fc94c908f3776867af" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1global_1_1JumpIfNot_1a801141a6589a77630d8c0a835f3b74f4" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1global_1_1JumpIfNot_1a63399f624e6870bfcbbbb5c4b2b903e8" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1global_1_1JumpIfNot_1a5d4e3a902c9ad1100a5e9aaaec82fe47" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1local_1_1JumpIfNot" kind="struct"><name>sgpl::local::JumpIfNot</name>
+    <member refid="structsgpl_1_1local_1_1JumpIfNot_1a59eb7ace4c02ef21b060c35c1ca98bd8" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1local_1_1JumpIfNot_1a850fef0c81fcfdd735869274c1f2336c" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1local_1_1JumpIfNot_1ae2c92e47fdf7f71b6a5f4c4fa790b8eb" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1local_1_1JumpIfNot_1aae8c31a95cc0436763ea3219bc1808e0" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1local_1_1JumpIfNot_1a4bdc45ee0aba3cd451d13a0c0ce465fe" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1JumpTable" kind="struct"><name>sgpl::JumpTable</name>
+    <member refid="structsgpl_1_1JumpTable_1a489d24bbb84bd789cd3c5341c46cb5b9" kind="typedef"><name>tag_t</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a722a844f62321cc1657d49852b19e37f" kind="typedef"><name>library_t</name></member>
+    <member refid="structsgpl_1_1JumpTable_1ae3288cb8b1b4b60ad62a3387ff615cdc" kind="typedef"><name>program_t</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a305c0a159128dca5bd074dd008cef1e4" kind="typedef"><name>uid_t</name></member>
+    <member refid="structsgpl_1_1JumpTable_1ae639dfd5d95362e623fc469e5a54ed48" kind="variable"><name>match_bin</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a943e09aa3b76bda7d47195e3aff1d728" kind="function"><name>MatchRaw</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a4eff2b5438ece994bc3b208c79f1fa29" kind="function"><name>MatchRegulated</name></member>
+    <member refid="structsgpl_1_1JumpTable_1ace6d45b974903c15b1855d513f010fe9" kind="function"><name>SetRegulator</name></member>
+    <member refid="structsgpl_1_1JumpTable_1ae28a441ee58dab18fff9417b746e6157" kind="function"><name>AdjRegulator</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a9f45606cb9b1e61ea19f29df5d594c87" kind="function"><name>DecayRegulator</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a81bca956bffe7a6f88f882aa3613afa3" kind="function"><name>ViewRegulator</name></member>
+    <member refid="structsgpl_1_1JumpTable_1afbdc42a944b533256ada8b57a8d3d8d9" kind="function"><name>DecayRegulators</name></member>
+    <member refid="structsgpl_1_1JumpTable_1afb7c2d02b8a0cfd7259a664116e339a3" kind="function"><name>GetUid</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a3d28d44b36cecd2578d9816ba604a4ac" kind="function"><name>GetUid</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a068b5792a5b55ea0cf79f1ce86d35acc" kind="function"><name>GetVal</name></member>
+    <member refid="structsgpl_1_1JumpTable_1af15378212315fa1fd4b2b169075ababf" kind="function"><name>HasVal</name></member>
+    <member refid="structsgpl_1_1JumpTable_1ab1c4f4cb32b67976b6d615f0c41c2cc6" kind="function"><name>Clear</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a33aa861c83910fa59398753fb06a47f6" kind="function"><name>GetSize</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a7e8b8e345be70d9c63d9ee7232ece363" kind="function"><name>InitializeLocalAnchors</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a848ea07dd6b4f54ed907aea900057174" kind="function"><name>InitializeGlobalAnchors</name></member>
+    <member refid="structsgpl_1_1JumpTable_1a1e0ce0f2011552db0d2c027aa475d750" kind="function"><name>operator==</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1LessThan" kind="struct"><name>sgpl::LessThan</name>
+    <member refid="structsgpl_1_1LessThan_1a61e60b21229f645150a85bf54d5b7342" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1LessThan_1acf8ec7be8aa7bcd1e0cbf2d7a9a0aa33" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1LessThan_1abc18c5cd0a6da3fc31f4c0f0f3dd7ec9" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1LessThan_1ab916d61dd46dd050c02a36d245a549a7" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1LessThan_1abfa4127df3891204801760dd863e850a" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1internal_1_1LibraryInstantiator" kind="struct"><name>sgpl::internal::LibraryInstantiator</name>
+  </compound>
+  <compound refid="structsgpl_1_1internal_1_1LibraryInstantiator_3_01std_1_1tuple_3_01T_8_8_8_01_4_01_4" kind="struct"><name>sgpl::internal::LibraryInstantiator&lt; std::tuple&lt; T... &gt; &gt;</name>
+    <member refid="structsgpl_1_1internal_1_1LibraryInstantiator_3_01std_1_1tuple_3_01T_8_8_8_01_4_01_4_1a052e1be66edf31a2fd821a52566ed4fd" kind="typedef"><name>type</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1LogicalAnd" kind="struct"><name>sgpl::LogicalAnd</name>
+    <member refid="structsgpl_1_1LogicalAnd_1a43ed10677dac702d7925bd39a555a152" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1LogicalAnd_1ad120d16de41c67587d373193014b8110" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1LogicalAnd_1ab9775dbdc9df63eff16664d6d10bfcc5" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1LogicalAnd_1a1da2a9580a9a60f5b710bca5ac378d14" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1LogicalAnd_1a1f99a23649acfe8f32d55c18645eec5b" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1LogicalOr" kind="struct"><name>sgpl::LogicalOr</name>
+    <member refid="structsgpl_1_1LogicalOr_1a0da47bf496c045000a0481695251fca2" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1LogicalOr_1a7ef416df6f7290efda2bfa075db52942" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1LogicalOr_1a75a76bbd6dd6c4904df2f110e576e222" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1LogicalOr_1a2f43cf1399f9cae2ac1bb5ae7885503d" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1LogicalOr_1aa41473a8bbf0d93252f4dc055a6bbc2b" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1MemoizeCtor" kind="class"><name>sgpl::MemoizeCtor</name>
+    <member refid="classsgpl_1_1MemoizeCtor_1ac1d7d1f674e929a2244f285ca7a3caaa" kind="function"><name>cache</name></member>
+    <member refid="classsgpl_1_1MemoizeCtor_1a383d8249029c98601f8c4b82a44455df" kind="function"><name>MemoizeCtor</name></member>
+    <member refid="classsgpl_1_1MemoizeCtor_1a73298cfa65dcf9ad64861ddce0b2ac38" kind="function"><name>MemoizeCtor</name></member>
+    <member refid="classsgpl_1_1MemoizeCtor_1a76a3c6d15a006694427a691f5a6e1c63" kind="function"><name>MemoizeCtor</name></member>
+    <member refid="classsgpl_1_1MemoizeCtor_1aec8fd1577bdf011e2675945172ca0de6" kind="function"><name>lookup</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Modulo" kind="struct"><name>sgpl::Modulo</name>
+    <member refid="structsgpl_1_1Modulo_1a582e0338797bc644df9f99758c3e8cee" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Modulo_1a3abceb1db5adfb5c7400740c0a438dca" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Modulo_1ae0d4bd9f6a96de0748fc5bb1f9ee9edc" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Modulo_1ae58c685a87c5c61fbdfae7d049007ba5" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Modulo_1a6ed1141a2aece69d622e5bdbe47c339f" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Multiply" kind="struct"><name>sgpl::Multiply</name>
+    <member refid="structsgpl_1_1Multiply_1ad68c61626506ce65a45b3dd4c48a2363" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Multiply_1a4a3aa43283d8fdff271555d93322df9f" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Multiply_1a2b739278deda9b314f35b36cdb7b9a6e" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Multiply_1af19102b7603b709dc3d007366dc15452" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Multiply_1a9e4d9c0a7aee7a9360b113082bdc5bf0" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Negate" kind="struct"><name>sgpl::Negate</name>
+    <member refid="structsgpl_1_1Negate_1a3f650642d2ca526996bd6a1e16d2467f" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Negate_1a81b52981cebcad2ce70d7a6807bd6ec7" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Negate_1ab99b0fb060c955c56c75c553e9dd0850" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Negate_1ae86e6d37e0be27b499cf205d89bf46dd" kind="function"><name>num_registers_to_print</name></member>
+    <member refid="structsgpl_1_1Negate_1a67b4931524d497d8e24ec4f30074a2e8" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Negate_1af42d0a9237df9ccdec659e4df4e17b8b" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Nop" kind="struct"><name>sgpl::Nop</name>
+    <member refid="structsgpl_1_1Nop_1a40ff01c66955e2ae16916a88e12b8ac7" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Nop_1af72e04b6016dd07aa47cc51f411a6709" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Nop_1ae921e10353d5c8dea5ce41365b2198a8" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Nop_1af95c259ccdda6ec5f4cae2c8af9e21f6" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Nop_1ae4dceec2a647c50f3f0a79ac8f074a03" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Not" kind="struct"><name>sgpl::Not</name>
+    <member refid="structsgpl_1_1Not_1a6a9dde957a99e785729342a2483f4de2" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Not_1a8502020bff2b11013ac626aa9b1b8c88" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Not_1a5b3b1d6bfa594437b4fa57c3302a2d9f" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Not_1a3d4a575e47bd8187c123fb1959682a9e" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Not_1a3b8e84069e202f0b902b8581c2bf80ef" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1NotEqual" kind="struct"><name>sgpl::NotEqual</name>
+    <member refid="structsgpl_1_1NotEqual_1a0415ecc6627ed82784a0388ffb5218f3" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1NotEqual_1aa0f540b7b76e9b5c80559c71c44152dc" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1NotEqual_1abb11184a1d29224aedc0e4514a7fcc77" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1NotEqual_1a5970e1f3d4b1d63654202c679cb79fd9" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1NotEqual_1a62188448fa5f4dec6fd5551668c5aea1" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1OpCodeRectifier" kind="struct"><name>sgpl::OpCodeRectifier</name>
+    <member refid="structsgpl_1_1OpCodeRectifier_1ada2b7a52be4d17a3dadeb79715f2dc23" kind="variable"><name>mapper</name></member>
+    <member refid="structsgpl_1_1OpCodeRectifier_1af37a0e6d21d551abfe6ef5e087e3e585" kind="function"><name>OpCodeRectifier</name></member>
+    <member refid="structsgpl_1_1OpCodeRectifier_1a569e432632eb184e29101bcc62dc7225" kind="function"><name>Rectify</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1OpLibrary" kind="struct"><name>sgpl::OpLibrary</name>
+    <member refid="structsgpl_1_1OpLibrary_1a3fecb314d0f0887225ea6c8dc49b2171" kind="typedef"><name>parent_t</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1ad153edc4b9e83b297cbbc1d41c2d6b49" kind="typedef"><name>this_t</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1a732b1d6bf1e6829ecc780240e6baec27" kind="typedef"><name>Operation</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1a53a4c0f77b60fc3c4383e6bc69930690" kind="variable"><name>lookup_table</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1af8a7317162f549f8d1671c09b4bb583b" kind="function"><name>IsAnchorLocalOpCode</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1a4ac53d756a82a91d0a724e774e016540" kind="function"><name>IsAnchorGlobalOpCode</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1aef33a1a321c2c36c437db113911278cc" kind="function"><name>IsNopOpCode</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1ac960099f2529bf035bd824ac457cbef9" kind="function"><name>IsAnchorOpCode</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1ac3ff7ee18b1e4da3758dd46105ed19a0" kind="function"><name>GetSize</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1acfa179c998219b9219c5d24c9b02388f" kind="function"><name>GetOpName</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1a6abcb74a2c58e2ba13353a3a9afd0c32" kind="function"><name>GetOpNumRngTouches</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1a17b958cc3176ccc42684ee1ac3a1c732" kind="function"><name>GetOpCode</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1a6d802f75a1d9f49ceca128800502135e" kind="function"><name>GetNopOpCode</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1ae595345b0f3620fc82ed1bd3dc3a4b31" kind="function"><name>GetOpPrevalence</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1a9f14e86efa18a1867cf3a467643c9619" kind="function"><name>GetOpDescriptors</name></member>
+    <member refid="structsgpl_1_1OpLibrary_1a07396032590b07be051e3db982ebf1b3" kind="function"><name>GetOpCategories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1OpLibraryCoupler" kind="class"><name>sgpl::OpLibraryCoupler</name>
+  </compound>
+  <compound refid="classsgpl_1_1OpLookup" kind="class"><name>sgpl::OpLookup</name>
+    <member refid="classsgpl_1_1OpLookup_1aca69a53b3a449d8a9786427061db7f48" kind="typedef"><name>library_parent_t</name></member>
+    <member refid="classsgpl_1_1OpLookup_1a1350945f8ec5e6caa010c868ed69ec9a" kind="variable"><name>table</name></member>
+    <member refid="classsgpl_1_1OpLookup_1ad133c7ef163e64e7ba56c7bca73cc112" kind="function"><name>OpLookup</name></member>
+    <member refid="classsgpl_1_1OpLookup_1a7f1f105e1461a58870e7592b33f77bd1" kind="function"><name>GetOpCode</name></member>
+    <member refid="classsgpl_1_1OpLookup_1a8d3a13d7dfd86818eb54c357db7fe615" kind="function"><name>GetOpName</name></member>
+    <member refid="classsgpl_1_1OpLookup_1a19f7feb73e841941c2a70ae6c7c3e498" kind="function"><name>GetOpNumRngTouches</name></member>
+    <member refid="classsgpl_1_1OpLookup_1a318e9e51593dc33fcf637b8c24ee23cb" kind="function"><name>GetNopOpCode</name></member>
+    <member refid="classsgpl_1_1OpLookup_1a533bcff8e58e1f1fb962ef94ebbc3d44" kind="function"><name>GetOpPrevalence</name></member>
+    <member refid="classsgpl_1_1OpLookup_1a5bc851427ec4ab465792d3206709af8a" kind="function"><name>GetOpDescriptors</name></member>
+    <member refid="classsgpl_1_1OpLookup_1a69c4fded4f481d81467bb99f9626ea25" kind="function"><name>GetOpCategories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1Program" kind="class"><name>sgpl::Program</name>
+    <member refid="classsgpl_1_1Program_1ab2a1a16916f3dfc0783613f675f676ae" kind="typedef"><name>parent_t</name></member>
+    <member refid="classsgpl_1_1Program_1aac7b281942535e739e6263d53ab897df" kind="typedef"><name>library_t</name></member>
+    <member refid="classsgpl_1_1Program_1a789bc6b3a52a18e61152cf0f131a6e54" kind="typedef"><name>rectifier_t</name></member>
+    <member refid="classsgpl_1_1Program_1a5774b133adb7603ee21eaae03383d4ad" kind="function"><name>size_bytes</name></member>
+    <member refid="classsgpl_1_1Program_1a658371c5204bae5dc0e23e9a7106b808" kind="function"><name>Program</name></member>
+    <member refid="classsgpl_1_1Program_1a52810d5851e732d6a1b313fbdb64bf58" kind="function"><name>Program</name></member>
+    <member refid="classsgpl_1_1Program_1a8737163009d22be0c2da8c1fb24a2019" kind="function"><name>Program</name></member>
+    <member refid="classsgpl_1_1Program_1a6e5bd54af317a11e7f2c047f6ebdee5b" kind="function"><name>Program</name></member>
+    <member refid="classsgpl_1_1Program_1a97242d2815864d8781ae306765a97dae" kind="function"><name>Program</name></member>
+    <member refid="classsgpl_1_1Program_1ab3ec72b79c6a015578c1fb01f4170393" kind="function"><name>Program</name></member>
+    <member refid="classsgpl_1_1Program_1ac921b77bcac290122a069364769df8c1" kind="function"><name>Program</name></member>
+    <member refid="classsgpl_1_1Program_1a8277f80ca26376d25d6fed092c802817" kind="function"><name>Program</name></member>
+    <member refid="classsgpl_1_1Program_1a92c589be4b6bb58a9232c16efe258b31" kind="function"><name>operator=</name></member>
+    <member refid="classsgpl_1_1Program_1a3f5183e5ce7c41216c069788aed93ca8" kind="function"><name>operator=</name></member>
+    <member refid="classsgpl_1_1Program_1a608cff41349bbddbb000b73c23bad0a3" kind="function"><name>operator=</name></member>
+    <member refid="classsgpl_1_1Program_1aca5cb7e5ebbcb51fd81bcaff8b39cdb9" kind="function"><name>ApplyPointMutations</name></member>
+    <member refid="classsgpl_1_1Program_1ac6af364373ec8cea9632c207dc95b8b7" kind="function"><name>RotateGlobalAnchorToFront</name></member>
+    <member refid="classsgpl_1_1Program_1ad9d112fb0aedabaa82880366a87b64b6" kind="function"><name>Rectify</name></member>
+    <member refid="classsgpl_1_1Program_1a95dfca97bf36b1c6ca4248102fe7887d" kind="function"><name>HasGlobalAnchor</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1RandomBool" kind="class"><name>sgpl::RandomBool</name>
+    <member refid="classsgpl_1_1RandomBool_1ac0dbd56eb120f54cfcc6dd25ece144ba" kind="function"><name>map_to_unit</name></member>
+    <member refid="classsgpl_1_1RandomBool_1a7073fec2159849bd21bf4b1ee4f0da84" kind="function"><name>run</name></member>
+    <member refid="classsgpl_1_1RandomBool_1ae56450f20345b3aaeefc135449d4daee" kind="function"><name>name</name></member>
+    <member refid="classsgpl_1_1RandomBool_1a4f69764f743241a8104056ba3277f6c7" kind="function"><name>prevalence</name></member>
+    <member refid="classsgpl_1_1RandomBool_1adbddc15e09bab01be83cb877f171d8ab" kind="function"><name>descriptors</name></member>
+    <member refid="classsgpl_1_1RandomBool_1a013ecd73ab8f939d7b740efd154f2d95" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1RandomDraw" kind="class"><name>sgpl::RandomDraw</name>
+    <member refid="classsgpl_1_1RandomDraw_1ae6051d3865244e45a6954c11b75b2555" kind="function"><name>map_between_plusminus_one</name></member>
+    <member refid="classsgpl_1_1RandomDraw_1a4082f008c5498af45a37356776e1252a" kind="function"><name>is_odd</name></member>
+    <member refid="classsgpl_1_1RandomDraw_1a3f3430b2a36f3bd64cfc1e710590a1c0" kind="function"><name>map_up</name></member>
+    <member refid="classsgpl_1_1RandomDraw_1a9193782b98937cd2d2f532b1964339d4" kind="function"><name>map_draw</name></member>
+    <member refid="classsgpl_1_1RandomDraw_1a3e9989e03a8095c9990f4eb97a7859bf" kind="function"><name>run</name></member>
+    <member refid="classsgpl_1_1RandomDraw_1ac00c76ada0ad457a85d02ee37ce662a3" kind="function"><name>name</name></member>
+    <member refid="classsgpl_1_1RandomDraw_1ab290644f6659f6468ebc186ace56c9a5" kind="function"><name>prevalence</name></member>
+    <member refid="classsgpl_1_1RandomDraw_1abf57dc41f4831852826dbed740d71865" kind="function"><name>descriptors</name></member>
+    <member refid="classsgpl_1_1RandomDraw_1a8066d183ee1c8ed7f97dd7f0541929e0" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1RandomFill" kind="struct"><name>sgpl::RandomFill</name>
+    <member refid="structsgpl_1_1RandomFill_1aaa550bd77b9a20a4252879ca12ef0ff2" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1RandomFill_1aeedaf05293162b43b5f85472f6b3b286" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1RandomFill_1ab2d3b6ab48b10219c0f69a754cb26ac4" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1RandomFill_1a1ba467ca998f1e1a772a7fb1799783e2" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1RandomFill_1a04683f5c1a41a446084c6ed09fb5354a" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1global_1_1RegulatorAdj" kind="struct"><name>sgpl::global::RegulatorAdj</name>
+    <member refid="structsgpl_1_1global_1_1RegulatorAdj_1af207fd7e54ae92dc7dfdcb41e4a47d39" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorAdj_1a901151d98245719304d2c8d326d2f6b1" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorAdj_1a8d92554e2c73ca35e1d274cd432d9526" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorAdj_1a1569830f2af85d81707a695909829951" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorAdj_1a48e9448861bbf9afc5507b122df6826f" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1local_1_1RegulatorAdj" kind="struct"><name>sgpl::local::RegulatorAdj</name>
+    <member refid="structsgpl_1_1local_1_1RegulatorAdj_1abc6084eca864042cead8e63ef7f6be7c" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorAdj_1a6805e744c1582b169d6d3b41b67d7d4d" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorAdj_1a4bcdde7aef1240881b5f183e53ddb1ba" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorAdj_1a7cc649761924609b51bcb9b19a2ef75b" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorAdj_1acf71db9643cc50f50a66aa1bfc1b29d6" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1global_1_1RegulatorDecay" kind="struct"><name>sgpl::global::RegulatorDecay</name>
+    <member refid="structsgpl_1_1global_1_1RegulatorDecay_1a91909da6e70e1a0f8cc6df806642270b" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorDecay_1ad8d08f6293db02f9b968964ca19d8b9e" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorDecay_1ace602f90fbea1ff4f48675b57d8a8a45" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorDecay_1a819e79f55b175f97ae81ee10891c9fd1" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorDecay_1aad266d09853d5b44c9b86cf446e56f5e" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1local_1_1RegulatorDecay" kind="struct"><name>sgpl::local::RegulatorDecay</name>
+    <member refid="structsgpl_1_1local_1_1RegulatorDecay_1a6ad56480816be5b689e3ee84d6073b7a" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorDecay_1a462fc277b6006212488a8670d1fbfffa" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorDecay_1a804706b694159c6d0b037e76afbce6c4" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorDecay_1a4d384cb23ce09b8d8a2a172f38a4684b" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorDecay_1ac3ae089fa5cc2bfa5c46cbdc2bad1bc7" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1global_1_1RegulatorGet" kind="struct"><name>sgpl::global::RegulatorGet</name>
+    <member refid="structsgpl_1_1global_1_1RegulatorGet_1a2ccfba0d52a0fb4d45d77cd6a91512f3" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorGet_1ab448054bdbae09cdd3c5a47dd8c867a9" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorGet_1a7942666e37ddd75c0b0fae1b445cda20" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorGet_1a75615edc9c7ba514223d31a825f4f2ac" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorGet_1aa3ba422d0a4f8c1763b8a5c48af36406" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1local_1_1RegulatorGet" kind="struct"><name>sgpl::local::RegulatorGet</name>
+    <member refid="structsgpl_1_1local_1_1RegulatorGet_1adeb7dda3d6d1c8c774f0c8f05524e1c3" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorGet_1a7e0c7d44a80403a1d923e43f2960ccf0" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorGet_1a9da372c128a01fd77754e6840dfeaf51" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorGet_1a0f49ad9119b500457bba5cdfeadb3cb9" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorGet_1ad02f7a56d5c56c3b85963a2bb1c00a95" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1global_1_1RegulatorSet" kind="struct"><name>sgpl::global::RegulatorSet</name>
+    <member refid="structsgpl_1_1global_1_1RegulatorSet_1a06851a5f5533b91a7999a80b57e4f33d" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorSet_1a0bab5ee4c8797616b692308833df65cd" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorSet_1a908a735f07be1c6256b9fcbe7a31ef0d" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorSet_1a3c61ddf85158a6cd0b393b9721028a93" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1global_1_1RegulatorSet_1a54d4d49e56aefed088f7a91ef00f9ae4" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1local_1_1RegulatorSet" kind="struct"><name>sgpl::local::RegulatorSet</name>
+    <member refid="structsgpl_1_1local_1_1RegulatorSet_1a64f516d426f0bf89e5c5abfcf694446f" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorSet_1a014977d22a8d057fd02b36ded0e7502c" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorSet_1a60774b3a77464b815ccd45691f2081dd" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorSet_1a3884054d62c1e75c38a2ca34181b7306" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1local_1_1RegulatorSet_1a2f029c528dd74cae4bca40bc7ae64edc" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1RepeatingNegativeBinomialCountdown" kind="class"><name>sgpl::RepeatingNegativeBinomialCountdown</name>
+    <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a81c373838649afdc6faccaaa15cb45e3" kind="variable"><name>remaining_count</name></member>
+    <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1af64b3b5e460aa581528ba165def8f6d0" kind="variable"><name>p</name></member>
+    <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1aa6d92a3e86438bc1ca673255d45b5c9c" kind="variable"><name>n</name></member>
+    <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a14a6c71cfdc974f4cc2e7ff65b15da0b" kind="function"><name>RepeatingNegativeBinomialCountdown</name></member>
+    <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a049142b3f737cd0d801919d0463b14f2" kind="function"><name>TestAndStep</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1Resevoir" kind="class"><name>sgpl::Resevoir</name>
+    <member refid="classsgpl_1_1Resevoir_1a1dedbdd81b2df86a4c09a58e287e6fb1" kind="variable"><name>buffer_</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a7bf0082ff5a0f3e8684831cf33e773a8" kind="variable"><name>size_</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a28e43ea12ca126618e82ae323a9d2054" kind="function"><name>operator[]</name></member>
+    <member refid="classsgpl_1_1Resevoir_1aa80b01bf34b743bca26b37470ade648b" kind="function"><name>operator[]</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a70fdf6d98a0716d81b6a3c12cdcdc86e" kind="function"><name>try_acquire</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a1e1a064b708eeb4dec927afabfc15d46" kind="function"><name>acquire</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a8097c6d7e67820964c850558a1a13a3b" kind="function"><name>clear</name></member>
+    <member refid="classsgpl_1_1Resevoir_1aa8018eea731082d8cd9a5e3f150b3cfe" kind="function"><name>size</name></member>
+    <member refid="classsgpl_1_1Resevoir_1acfc81629df2715fb22ec07574d35b6c0" kind="function"><name>max_size</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a9779adbd5b453b690bfc6a2ee62d9aa9" kind="function"><name>empty</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a30ee904866e5a20af95ed50da3ddec9b" kind="function"><name>full</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a825c0691c75573ef3127184237ad7fb6" kind="function"><name>release_back</name></member>
+    <member refid="classsgpl_1_1Resevoir_1ac3d8387dcacb7e1adc9d33e88d5b7533" kind="function"><name>back</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a0a1eeca8e9ddd1db67e025e70fba5998" kind="function"><name>back</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a577f543d8224f46f954bb92b4d543187" kind="function"><name>front</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a4c04d5d5382612ccaeda2fc6ae51592e" kind="function"><name>front</name></member>
+    <member refid="classsgpl_1_1Resevoir_1ad84be6de2fa5fb6c193d8854241712fe" kind="function"><name>release</name></member>
+    <member refid="classsgpl_1_1Resevoir_1aa5f8a2fc1e85cf21debb4bd2faa38dcc" kind="function"><name>begin</name></member>
+    <member refid="classsgpl_1_1Resevoir_1af0b2ccefc1f14d751d08ec78e0eff90a" kind="function"><name>begin</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a3dbca96b052ff8e25554186c48395f15" kind="function"><name>end</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a80f892106fe145b41ad97b42dd5d26e3" kind="function"><name>end</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a4675897cc161f3812c845bda43a7229b" kind="function"><name>buffer</name></member>
+    <member refid="classsgpl_1_1Resevoir_1a6f42395046dc523139c1fa5caeade63c" kind="function"><name>buffer</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1RingResevoir" kind="class"><name>sgpl::RingResevoir</name>
+    <member refid="classsgpl_1_1RingResevoir_1a5474aec30fdd8abd0f14f2477d7b5964" kind="variable"><name>buffer</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a17d69f3298f691de7ef60d7ef55680dd" kind="variable"><name>tail_index</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a8c68f9c0d4732adb42d52d3e37edda36" kind="variable"><name>num_items</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a80f7f725b108355b207249299fc4da89" kind="function"><name>AdvanceTail</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a667279aac2e3bc4cb1e754a28ae79127" kind="function"><name>GetBufferIndex</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1ae617b98e14f174099fb0fe3343f0d7a7" kind="function"><name>GetSize</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1accee361808722c59cc8854c2d5beea8a" kind="function"><name>GetCapacity</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a3c0166b7dd87ae72cd69699851574c73" kind="function"><name>GetAvailableCapacity</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a33d7ee281e6c5721d84536bce1d2285a" kind="function"><name>IsEmpty</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a2b355b03f36a6ff228905a61879ec2cb" kind="function"><name>IsFull</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a04835d9e1151d97efece78a38f353c48" kind="function"><name>Get</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1af209ea8097d51ca0be627f26f1a1afb7" kind="function"><name>Get</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1ae0f3c48d0eedd1d5db924caeeb606c82" kind="function"><name>GetTail</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1ad295d5d88698c173dbe529038947b538" kind="function"><name>GetHead</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a97e17c57569a1332bb8dc19b586caf76" kind="function"><name>Acquire</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a3e1fea9c22feeb627a0fcd255087a343" kind="function"><name>ReleaseHead</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a11427aeb9a2ce69eee2992bfdadd6efb" kind="function"><name>ReleaseTail</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a311872b25a90e1220582816042839841" kind="function"><name>IsTail</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a3fde0194491839bf6a1ae990e474949e" kind="function"><name>IsHead</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a151cb929f8a9fe61350eca491420bcbd" kind="function"><name>Release</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a14eb5af1e8b922a1aaf95ea71323cd5b" kind="function"><name>Fill</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a62e55b812a8319635eb4d199975cc24d" kind="function"><name>Reset</name></member>
+    <member refid="classsgpl_1_1RingResevoir_1a74174ed0dc92d815494cc1ba68de21a9" kind="function"><name>GetBuffer</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Spec" kind="struct"><name>sgpl::Spec</name>
+    <member refid="structsgpl_1_1Spec_1a58e05e7c414a4587b94e257dbd165fbd" kind="typedef"><name>library_t</name></member>
+    <member refid="structsgpl_1_1Spec_1ad25cb6349996a48f6b4da3c682875aa1" kind="typedef"><name>peripheral_t</name></member>
+    <member refid="structsgpl_1_1Spec_1a09fd4c86a6d79e4206e2c490195370c8" kind="typedef"><name>global_matching_t</name></member>
+    <member refid="structsgpl_1_1Spec_1a90364a24277be0ba298d51370ada3633" kind="typedef"><name>local_matching_t</name></member>
+    <member refid="structsgpl_1_1Spec_1ac40e8b91092bf0c3209800f7f971cf9a" kind="typedef"><name>tag_t</name></member>
+    <member refid="structsgpl_1_1Spec_1a45bea2da222f259330e068fc8c5b10fe" kind="variable"><name>num_cores</name></member>
+    <member refid="structsgpl_1_1Spec_1aaf76e62fa71cc8ea5d2db2652477bc9b" kind="variable"><name>num_fork_requests</name></member>
+    <member refid="structsgpl_1_1Spec_1a33ed65b7dfcea3d680eefa1bfb4c0050" kind="variable"><name>num_registers</name></member>
+    <member refid="structsgpl_1_1Spec_1a815203e4e0190116d3207425adc60ff9" kind="variable"><name>switch_steps</name></member>
+    <member refid="structsgpl_1_1Spec_1a2fd78ec587d2ed22a34d5874c1ba0de8" kind="variable"><name>global_jump_table_inclusion_mods</name></member>
+    <member refid="structsgpl_1_1Spec_1a6bc1e24b6f5a0cce39b49d7f5ac11cf4" kind="variable"><name>num_global_jump_tables</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1Subtract" kind="struct"><name>sgpl::Subtract</name>
+    <member refid="structsgpl_1_1Subtract_1a3974050641974fc2b1cebd140d9d31c0" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1Subtract_1abf788dcacb20a2b98b84ef6558feacce" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1Subtract_1aba981bb9c2d672f3ade19b02baada916" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1Subtract_1aae6e9337d534769e9f68391d98c3ae06" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1Subtract_1ac96e5d41567ab1dd19afbdf10925597f" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1Terminal" kind="class"><name>sgpl::Terminal</name>
+    <member refid="classsgpl_1_1Terminal_1a9acf732cbc83f4ccb8d6b466db3164b5" kind="function"><name>map_between_plusminus_one</name></member>
+    <member refid="classsgpl_1_1Terminal_1a60de35b0f09379140d6609800dbea372" kind="function"><name>is_odd</name></member>
+    <member refid="classsgpl_1_1Terminal_1a6f297a8fd3e93d0edc769091fc403472" kind="function"><name>map_up</name></member>
+    <member refid="classsgpl_1_1Terminal_1a6ceddb62e317863ef10e8b07538d5885" kind="function"><name>map_tag</name></member>
+    <member refid="classsgpl_1_1Terminal_1a04bb5219828ada580bcceffecd852f5f" kind="function"><name>run</name></member>
+    <member refid="classsgpl_1_1Terminal_1ae099ee71fa00699a50679271f33b73d2" kind="function"><name>name</name></member>
+    <member refid="classsgpl_1_1Terminal_1a2f15176e1468f562cef77ae9759a77c2" kind="function"><name>prevalence</name></member>
+    <member refid="classsgpl_1_1Terminal_1abe47052b28437fabae7748f9c8fcfd61" kind="function"><name>descriptors</name></member>
+    <member refid="classsgpl_1_1Terminal_1ae641b657cd0f9acf675b24f15d877a68" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="structsgpl_1_1TerminateIf" kind="struct"><name>sgpl::TerminateIf</name>
+    <member refid="structsgpl_1_1TerminateIf_1aada0c6e7eeaa2033f09763690da1f86f" kind="function"><name>run</name></member>
+    <member refid="structsgpl_1_1TerminateIf_1a130895296f4f0c6e5f0a7bbac78c64a6" kind="function"><name>name</name></member>
+    <member refid="structsgpl_1_1TerminateIf_1a89916e858e9d9285525f42212d2ed55b" kind="function"><name>prevalence</name></member>
+    <member refid="structsgpl_1_1TerminateIf_1a7a00fd1679f946566ba56f667cf9dcec" kind="function"><name>descriptors</name></member>
+    <member refid="structsgpl_1_1TerminateIf_1a4860515ab5a7166b08b7294b88f720e7" kind="function"><name>categories</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1internal_1_1ThreadLocalRandom" kind="class"><name>sgpl::internal::ThreadLocalRandom</name>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a1abf08f518c7a2fefc4e8220f872c715" kind="variable"><name>rand</name></member>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1ab3a7d5e2b228523a7665c1c6e0c536e4" kind="variable"><name>cache</name></member>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a04f24d9b361997f4a7e4285130a87a74" kind="variable"><name>cache_ptr</name></member>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1ac1d91949555c054bddf9ae8034eb4d58" kind="variable"><name>cache_pos</name></member>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a7b4dae476f26c39c0ecf4d265fedff82" kind="function"><name>Get</name></member>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a807d6448445b4338f9c7b6fa637c710b" kind="function"><name>GetByte</name></member>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a3862896993fe16ee1553f0f0740f316b" kind="function"><name>Reseed</name></member>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a4cfd25902967af2dcf91af6cb5c3a1de" kind="function"><name>Initialize</name></member>
+    <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1add5e7ec9fbf3701319e28e4f6569721a" kind="function"><name>SeedStochastically</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto" kind="class"><name>sgpl::TransposeWindowDisplacementGenerator_Pareto</name>
+    <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1ac8f1ca827f9edf168b55d0938c83fd3b" kind="variable"><name>pareto_shape</name></member>
+    <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1aa63d3022e6884f5501b283a028c8d04d" kind="variable"><name>pareto_scale</name></member>
+    <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a08fb6507cfe5edcd6ba3458792f21f7a" kind="function"><name>TransposeWindowDisplacementGenerator_Pareto</name></member>
+    <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a51f6e4721bec7747769749618db3ace3" kind="function"><name>TransposeWindowDisplacementGenerator_Pareto</name></member>
+    <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a4e4d5b5afee0103fa4587e2fe85674b3" kind="function"><name>TransposeWindowDisplacementGenerator_Pareto</name></member>
+    <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1abe2e1bacd2c5317016af39d8a2b63352" kind="function"><name>operator()</name></member>
+  </compound>
+  <compound refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto" kind="class"><name>sgpl::TransposeWindowSizeGenerator_Pareto</name>
+    <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1ad7012f0de1331dc0bb2cc763d7e39326" kind="variable"><name>pareto_shape</name></member>
+    <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a6012a1d0a2236b9e0f700cad98675a50" kind="variable"><name>pareto_scale</name></member>
+    <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1aeacf8cca3674b121354eb580f156bb93" kind="function"><name>TransposeWindowSizeGenerator_Pareto</name></member>
+    <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a8789502e28987da77a96d2a0f3579d4d" kind="function"><name>TransposeWindowSizeGenerator_Pareto</name></member>
+    <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a9ef1a021891216c5d57d8b4452545028" kind="function"><name>TransposeWindowSizeGenerator_Pareto</name></member>
+    <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1af3148657009577939ff0491f178da005" kind="function"><name>operator()</name></member>
+  </compound>
+  <compound refid="namespaceinternal" kind="namespace"><name>internal</name>
+  </compound>
+  <compound refid="namespaceinternal_1_1LibraryInstantiator" kind="namespace"><name>internal::LibraryInstantiator</name>
+  </compound>
+  <compound refid="namespacesgpl" kind="namespace"><name>sgpl</name>
+    <member refid="ArithmeticOpLibrary_8hpp_1a67e31f4035db724495a46558c44cac52" kind="typedef"><name>ArithmeticOpLibrary</name></member>
+    <member refid="CompleteOpLibrary_8hpp_1ae683df02b9f3dddffd93e75cbfdb16a7" kind="typedef"><name>CompleteOpLibrary</name></member>
+    <member refid="ControlFlowOpLibrary_8hpp_1a810548627246979390cc9d406605fcdf" kind="typedef"><name>ControlFlowOpLibrary</name></member>
+    <member refid="NopOpLibrary_8hpp_1a99c5b9e6638b7d1968b58d5d1a673f4e" kind="typedef"><name>NopOpLibrary</name></member>
+    <member refid="SansLocalRegulationOpLibrary_8hpp_1ac72659362868b028ffa4bcac26772509" kind="typedef"><name>SansLocalRegulationOpLibrary</name></member>
+    <member refid="SansRegulationOpLibrary_8hpp_1a9fdb483f857f863dc8c601310508c1be" kind="typedef"><name>SansRegulationOpLibrary</name></member>
+    <member refid="InstRangeCopier__Default_8hpp_1aeebdde8f0daa9b0a01a322b28af95f54" kind="typedef"><name>InstRangeCopier_Default</name></member>
+    <member refid="TransposeWindowDisplacementGenerator__Default_8hpp_1ac9c1f0c5da394f95e7f6dd4f175046e7" kind="typedef"><name>TransposeWindowDisplacementGenerator_Default</name></member>
+    <member refid="TransposeWindowSizeGenerator__Default_8hpp_1a1223345fdf9d981872764eed95f2d772" kind="typedef"><name>TransposeWindowSizeGenerator_Default</name></member>
+    <member refid="ThreadLocalRandom_8hpp_1ad13572c0a22615c1d0a61b087e8cbfd6" kind="variable"><name>tlrand</name></member>
+    <member refid="advance__core_8hpp_1a4cb657e1946511dbe0ab48d5f2253f33" kind="function"><name>__attribute__</name></member>
+    <member refid="advance__core_8hpp_1a00a842d01ee6c8489bab46c1dca3d6ef" kind="function"><name>advance_core</name></member>
+    <member refid="drag__to_8hpp_1a5be284680b068f76bdb36f2fe851a53f" kind="function"><name>drag_to</name></member>
+    <member refid="execute__core_8hpp_1a18d4a96b6555add2d58913ee7d0c2ed5" kind="function"><name>execute_core</name></member>
+    <member refid="execute__core_8hpp_1a29057bb1c1906be92d27b09e3ca66799" kind="function"><name>execute_core</name></member>
+    <member refid="execute__core__cycles_8hpp_1a879bea10a9e463d366dcf87492338178" kind="function"><name>execute_core_cycles</name></member>
+    <member refid="execute__core__cycles_8hpp_1a2964c9a5c69354ed72384e4734a337d0" kind="function"><name>execute_core_cycles</name></member>
+    <member refid="execute__core__slice_8hpp_1a5649c7d215537fed5f67b4d0485a076d" kind="function"><name>execute_core_slice</name></member>
+    <member refid="execute__core__slice_8hpp_1a7c391ec1cf82c1c80f538cacaeb78591" kind="function"><name>execute_core_slice</name></member>
+    <member refid="execute__cpu_8hpp_1a6171832640f230dc02503823ec2ccfad" kind="function"><name>execute_cpu</name></member>
+    <member refid="execute__cpu_8hpp_1a98da5a5614f1058b96f4982032d4a031" kind="function"><name>execute_cpu</name></member>
+    <member refid="execute__cpu__n__cycles_8hpp_1ad67686ad680d46d96fd993494728c2a2" kind="function"><name>execute_cpu_n_cycles</name></member>
+    <member refid="execute__cpu__n__cycles_8hpp_1a7a5171231f029f34c304d3d21590bce1" kind="function"><name>execute_cpu_n_cycles</name></member>
+    <member refid="execute__cpu__n__slices_8hpp_1acf2f441aa320ffd048371de38df7341e" kind="function"><name>execute_cpu_n_slices</name></member>
+    <member refid="execute__cpu__n__slices_8hpp_1ac59a134371fb23e155332ceb26129271" kind="function"><name>execute_cpu_n_slices</name></member>
+    <member refid="inst__indel__copy_8hpp_1a2c3cf845e7c36ccabbc4cb6eb2b844ad" kind="function"><name>inst_indel_copy</name></member>
+    <member refid="module__indel__copy_8hpp_1a86cc0cf743f0bf85a2c3681ca22b02ff" kind="function"><name>module_indel_copy</name></member>
+    <member refid="mutate__bits_8hpp_1ac7341d03f48a81e5400c34cacfd64eb3" kind="function"><name>mutate_bits</name></member>
+    <member refid="mutate__bits_8hpp_1a98bd5fa1e372779a0965cf1552164b69" kind="function"><name>mutate_bits</name></member>
+    <member refid="mutate__bytes_8hpp_1adf7243aef6c5f8c0f15f4bccad82fba9" kind="function"><name>mutate_bytes</name></member>
+    <member refid="mutate__bytes_8hpp_1a451c6a0b27a4421f6cb09728106ddb66" kind="function"><name>mutate_bytes</name></member>
+    <member refid="next_8hpp_1a7e67f0daabce48ba75808bcaec3e2f49" kind="function"><name>next</name></member>
+    <member refid="prev_8hpp_1ac6d92e7b2ba67a01c7e0389a95bf2e70" kind="function"><name>prev</name></member>
+    <member refid="slide__n_8hpp_1ae3c512df8447500ad04c58dfe80f2002" kind="function"><name>slide_n</name></member>
+    <member refid="slide__to_8hpp_1ac029328475e880c727cd8eb28756a81e" kind="function"><name>slide_to</name></member>
+    <member refid="sloppy__copy_8hpp_1ac3f4d931c267167a3d23d605cc1f12a6" kind="function"><name>sloppy_copy</name></member>
+    <member refid="sloppy__copy_8hpp_1af281926e5a127f0e86b5477f31448053" kind="function"><name>sloppy_copy</name></member>
+    <member refid="transpose__window_8hpp_1ac2cc5de5bc6ad277718cd2eb05fefb53" kind="function"><name>transpose_window</name></member>
+    <member refid="transpose__window_8hpp_1a4b5e121ade4ee5ea55bffa4a2322d296" kind="function"><name>transpose_window</name></member>
+    <member refid="count__cores__with__module__idx_8hpp_1a97fa6eaa86125e43103c4c341e054039" kind="function"><name>count_cores_with_module_idx</name></member>
+    <member refid="count__instructions_8hpp_1a8d88bf79287a906e1c09579ef2cf79a9" kind="function"><name>count_instructions</name></member>
+    <member refid="count__modules_8hpp_1a30bfbc948ab6d00136c75d148e312e91" kind="function"><name>count_modules</name></member>
+    <member refid="count__nop__instructions_8hpp_1ae850977fe1fb831b36ffb9dd283c63f1" kind="function"><name>count_nop_instructions</name></member>
+    <member refid="count__op__instructions_8hpp_1ad06f78c385116703e86c132f9ec42ac3" kind="function"><name>count_op_instructions</name></member>
+    <member refid="enumerate__module__ids_8hpp_1a16e1c41413d330c948b71ba0142f933d" kind="function"><name>enumerate_module_ids</name></member>
+    <member refid="get__cur__module__idx_8hpp_1ac4db6ab4bfca8a040e373673af389a12" kind="function"><name>get_cur_module_idx</name></member>
+    <member refid="get__module__length_8hpp_1ab79d26239e553325549b581061dfcc1a" kind="function"><name>get_module_length</name></member>
+    <member refid="get__module__pos_8hpp_1ad994bdc03d1f053795f526abcb12244c" kind="function"><name>get_module_pos</name></member>
+    <member refid="get__module__regulator_8hpp_1aa156eff50733f1437f3f4e8b855f7a80" kind="function"><name>get_module_regulator</name></member>
+    <member refid="get__module__tag_8hpp_1a7b78900eaeffac0090070c3b28de3484" kind="function"><name>get_module_tag</name></member>
+    <member refid="make__module__mask_8hpp_1a0624f819876398a0ef9ff14dfca6ddbb" kind="function"><name>make_module_mask</name></member>
+    <member refid="summarize__module__expression_8hpp_1afb9e271943383fe34f585ae416906f9f" kind="function"><name>summarize_module_expression</name></member>
+    <member refid="summarize__module__regulation_8hpp_1ae20d6a9a2fd2715024d10f27a6a4ccb1" kind="function"><name>summarize_module_regulation</name></member>
+    <member refid="nop__out__instruction__category_8hpp_1a4db689d2f6a4392f81e59ca211eea9a4" kind="function"><name>nop_out_instruction_category</name></member>
+    <member refid="nop__out__instructions_8hpp_1a3f999a4de584df91db3a9a6bd4bafe60" kind="function"><name>nop_out_instructions</name></member>
+    <member refid="nop__out__module_8hpp_1a6b1f93df217458448273d4afd8027ee9" kind="function"><name>nop_out_module</name></member>
+    <member refid="nop__out__modules_8hpp_1a302f3b33279a2e34d990588402297ff7" kind="function"><name>nop_out_modules</name></member>
+    <member refid="nop__out__nth__op_8hpp_1acdc0213a372115781dd1fe7f377de3ec" kind="function"><name>nop_out_nth_op</name></member>
+    <member refid="mutate__copy_8hpp_1aba7c189eb95608b649b2a272ced81435" kind="function"><name>mutate_copy</name></member>
+    <member refid="point__mutate_8hpp_1a39a961a22f13a24e051ec22df2da6061" kind="function"><name>point_mutate</name></member>
+    <member refid="sequence__mutate__copy_8hpp_1a3375598105d1c19b116d40dbf08f073b" kind="function"><name>sequence_mutate_copy</name></member>
+    <member refid="sequence__mutate__copy_8hpp_1aec767d674a480a99cb5a07c5053c9e06" kind="function"><name>sequence_mutate_copy</name></member>
+    <member refid="transpose__invert__mutate_8hpp_1aa6b1b87667c43a9bf123f91f3f62cad0" kind="function"><name>transpose_invert_mutate</name></member>
+    <member refid="Instruction_8hpp_1addd94974025cb6b997bd284f167fc3c5" kind="function"><name>operator&lt;&lt;</name></member>
+    <member refid="load__program_8hpp_1a189d78b19909100a75ce1383b03cb7ff" kind="function"><name>load_program</name></member>
+    <member refid="StarterConfig_8hpp_1aec025e10b394f959e1d0bd9b41d1b783" kind="function"><name>EMP_BUILD_CONFIG</name></member>
+    <member refid="count__operation__random__touches_8hpp_1a38394ede916d3d6aab6761c89b533004" kind="function"><name>count_operation_random_touches</name></member>
+    <member refid="count__thread__local__random__touches_8hpp_1aacb244a93c543f57d9250adf105ff5cc" kind="function"><name>count_thread_local_random_touches</name></member>
+    <member refid="do__random__walk__approximation_8hpp_1af8d637f6ba043e3bdbef70a91afc7605" kind="function"><name>do_random_walk_approximation</name></member>
+    <member refid="do__random__walk__exact_8hpp_1a95703074ebf17d9d3e0b612c03b709fe" kind="function"><name>do_random_walk_exact</name></member>
+    <member refid="do__random__walk__indexmap__approximation_8hpp_1ac424cfa67656d5ce59c72cff87b8088e" kind="function"><name>do_random_walk_indexmap_approximation</name></member>
+    <member refid="do__random__walk__normal__approximation_8hpp_1ac31f38f28163b531ba5cc4c1cdd5c706" kind="function"><name>do_random_walk_normal_approximation</name></member>
+    <member refid="random__between_8hpp_1a0ec075d3c86c4a667a556e38d1a6c649" kind="function"><name>random_between</name></member>
+    <member refid="random__sign_8hpp_1a3629d1d276cc9e035ef63ecbabe29d90" kind="function"><name>random_sign</name></member>
+  </compound>
+  <compound refid="namespacesgpl_1_1global" kind="namespace"><name>sgpl::global</name>
+  </compound>
+  <compound refid="namespacesgpl_1_1impl" kind="namespace"><name>sgpl::impl</name>
+    <member refid="transpose__window_8hpp_1af829c8f4283426483c089468d716aba9" kind="function"><name>transpose_window</name></member>
+  </compound>
+  <compound refid="namespacesgpl_1_1internal" kind="namespace"><name>sgpl::internal</name>
+  </compound>
+  <compound refid="namespacesgpl_1_1local" kind="namespace"><name>sgpl::local</name>
+  </compound>
+  <compound refid="namespacestd" kind="namespace"><name>std</name>
+  </compound>
+  <compound refid="namespacestd_1_1vector" kind="namespace"><name>std::vector</name>
+  </compound>
+  <compound refid="advance__core_8hpp" kind="file"><name>advance_core.hpp</name>
+    <member refid="advance__core_8hpp_1a8b120539a1dc3083a367a2c429385123" kind="define"><name>SGPL_ALGORITHM_ADVANCE_CORE_HPP_INCLUDE</name></member>
+    <member refid="advance__core_8hpp_1a99e11237daef8beb69813b869f0d02ff" kind="define"><name>SGPL_CASE_PAYLOAD</name></member>
+  </compound>
+  <compound refid="drag__to_8hpp" kind="file"><name>drag_to.hpp</name>
+    <member refid="drag__to_8hpp_1a092fa0b2cfadd2556405be95e1d59247" kind="define"><name>SGPL_ALGORITHM_DRAG_TO_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="execute__core_8hpp" kind="file"><name>execute_core.hpp</name>
+    <member refid="execute__core_8hpp_1a0d6d8b74c8a48982fd5f78c4a22ee94e" kind="define"><name>SGPL_ALGORITHM_EXECUTE_CORE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="execute__core__cycles_8hpp" kind="file"><name>execute_core_cycles.hpp</name>
+    <member refid="execute__core__cycles_8hpp_1a3aa7995998e5fd76208f5653f7a2c7c1" kind="define"><name>SGPL_ALGORITHM_EXECUTE_CORE_CYCLES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="execute__core__slice_8hpp" kind="file"><name>execute_core_slice.hpp</name>
+    <member refid="execute__core__slice_8hpp_1ab3a58334e39133dc51f3f74c74c58470" kind="define"><name>SGPL_ALGORITHM_EXECUTE_CORE_SLICE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="execute__cpu_8hpp" kind="file"><name>execute_cpu.hpp</name>
+    <member refid="execute__cpu_8hpp_1a41f1be73d2839b235951afcfb986f7b5" kind="define"><name>SGPL_ALGORITHM_EXECUTE_CPU_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="execute__cpu__n__cycles_8hpp" kind="file"><name>execute_cpu_n_cycles.hpp</name>
+    <member refid="execute__cpu__n__cycles_8hpp_1a5326698508ab8a70f08dc01724fcbbe2" kind="define"><name>SGPL_ALGORITHM_EXECUTE_CPU_N_CYCLES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="execute__cpu__n__slices_8hpp" kind="file"><name>execute_cpu_n_slices.hpp</name>
+    <member refid="execute__cpu__n__slices_8hpp_1aade11e58f36eb65c5141dbeb7792f848" kind="define"><name>SGPL_ALGORITHM_EXECUTE_CPU_N_SLICES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="inst__indel__copy_8hpp" kind="file"><name>inst_indel_copy.hpp</name>
+    <member refid="inst__indel__copy_8hpp_1a54e003709909f01a18d252cabf0c61b6" kind="define"><name>SGPL_ALGORITHM_INST_INDEL_COPY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="module__indel__copy_8hpp" kind="file"><name>module_indel_copy.hpp</name>
+    <member refid="module__indel__copy_8hpp_1ae0dd10aa77c5299188be443e51615d13" kind="define"><name>SGPL_ALGORITHM_MODULE_INDEL_COPY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="mutate__bits_8hpp" kind="file"><name>mutate_bits.hpp</name>
+    <member refid="mutate__bits_8hpp_1afb66816c93dfd93df17433db5fbeb58c" kind="define"><name>SGPL_ALGORITHM_MUTATE_BITS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="mutate__bytes_8hpp" kind="file"><name>mutate_bytes.hpp</name>
+    <member refid="mutate__bytes_8hpp_1ae0c39824b549dd57410f2a06503f6a58" kind="define"><name>SGPL_ALGORITHM_MUTATE_BYTES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="next_8hpp" kind="file"><name>next.hpp</name>
+    <member refid="next_8hpp_1a01f36244b8d2961a959d76248fb75a49" kind="define"><name>SGPL_ALGORITHM_NEXT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="prev_8hpp" kind="file"><name>prev.hpp</name>
+    <member refid="prev_8hpp_1a6b64dde902c2c35183953b9f1cea81df" kind="define"><name>SGPL_ALGORITHM_PREV_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="slide__n_8hpp" kind="file"><name>slide_n.hpp</name>
+    <member refid="slide__n_8hpp_1ac14f4dc6acd545311b30034402014eb9" kind="define"><name>SGPL_ALGORITHM_SLIDE_N_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="slide__to_8hpp" kind="file"><name>slide_to.hpp</name>
+    <member refid="slide__to_8hpp_1ae6923029a867ff61b33ee650a4bc0eaa" kind="define"><name>SGPL_ALGORITHM_SLIDE_TO_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="sloppy__copy_8hpp" kind="file"><name>sloppy_copy.hpp</name>
+    <member refid="sloppy__copy_8hpp_1a228f40f3f978b94034c3eb67bf5aba73" kind="define"><name>SGPL_ALGORITHM_SLOPPY_COPY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="transpose__window_8hpp" kind="file"><name>transpose_window.hpp</name>
+    <member refid="transpose__window_8hpp_1acbe34c79af524a1399393ac058bc503f" kind="define"><name>SGPL_ALGORITHM_TRANSPOSE_WINDOW_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="sgpl__always__assert_8hpp" kind="file"><name>sgpl_always_assert.hpp</name>
+    <member refid="sgpl__always__assert_8hpp_1a0fde86dc308fa6d17f0990ef30ff6be7" kind="define"><name>SGPL_DEBUG_SGPL_ALWAYS_ASSERT_HPP_INCLUDE</name></member>
+    <member refid="sgpl__always__assert_8hpp_1a1c05fc7b06398f6f349a86ed0436d8ea" kind="define"><name>SGPL_UITSL_NAMESPACE</name></member>
+    <member refid="sgpl__always__assert_8hpp_1ade8aa8324dd9267826007e44fc41249f" kind="define"><name>sgpl_always_assert</name></member>
+  </compound>
+  <compound refid="sgpl__always__error_8hpp" kind="file"><name>sgpl_always_error.hpp</name>
+    <member refid="sgpl__always__error_8hpp_1a0556ce0970282a8cb21ed029af6eba7d" kind="define"><name>SGPL_DEBUG_SGPL_ALWAYS_ERROR_HPP_INCLUDE</name></member>
+    <member refid="sgpl__always__error_8hpp_1afb632c021a8cf33d3248427a2ba1ced4" kind="define"><name>sgpl_always_error</name></member>
+  </compound>
+  <compound refid="sgpl__assert_8hpp" kind="file"><name>sgpl_assert.hpp</name>
+    <member refid="sgpl__assert_8hpp_1aa96fc13b550e01962822c83ce7b058f2" kind="define"><name>SGPL_DEBUG_SGPL_ASSERT_HPP_INCLUDE</name></member>
+    <member refid="sgpl__assert_8hpp_1a7a504576ecb7866c6a476d0cb0ed5ed9" kind="define"><name>sgpl_assert</name></member>
+  </compound>
+  <compound refid="sgpl__error_8hpp" kind="file"><name>sgpl_error.hpp</name>
+    <member refid="sgpl__error_8hpp_1afa37cac1a659229a07de5033f3fc05c0" kind="define"><name>SGPL_DEBUG_SGPL_ERROR_HPP_INCLUDE</name></member>
+    <member refid="sgpl__error_8hpp_1a76f2193ed3f79381ea611e2c3d82532f" kind="define"><name>sgpl_error</name></member>
+  </compound>
+  <compound refid="SGPL__STRINGIFY_8hpp" kind="file"><name>SGPL_STRINGIFY.hpp</name>
+    <member refid="SGPL__STRINGIFY_8hpp_1a25ae7b34ca2181f7598c5acc7fb8abc6" kind="define"><name>SGPL_DEBUG_SGPL_STRINGIFY_HPP_INCLUDE</name></member>
+    <member refid="SGPL__STRINGIFY_8hpp_1a3690d460de470e98ec407ff5cc3c6977" kind="define"><name>SGPL_STRINGIFY</name></member>
+  </compound>
+  <compound refid="Core_8hpp" kind="file"><name>Core.hpp</name>
+    <member refid="Core_8hpp_1ac7364aa20c38a233b968b58cd281c8a2" kind="define"><name>SGPL_HARDWARE_CORE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Cpu_8hpp" kind="file"><name>Cpu.hpp</name>
+    <member refid="Cpu_8hpp_1aa7180826c766b72acb101cfdceaabd87" kind="define"><name>SGPL_HARDWARE_CPU_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="JumpTable_8hpp" kind="file"><name>JumpTable.hpp</name>
+    <member refid="JumpTable_8hpp_1aed5ba0123b2d8abb53040e0b15be1c9d" kind="define"><name>SGPL_HARDWARE_JUMPTABLE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="count__cores__with__module__idx_8hpp" kind="file"><name>count_cores_with_module_idx.hpp</name>
+    <member refid="count__cores__with__module__idx_8hpp_1a3bcd1c2036c5b8d2c651fae84c85143c" kind="define"><name>SGPL_INTROSPECTION_COUNT_CORES_WITH_MODULE_IDX_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="count__instructions_8hpp" kind="file"><name>count_instructions.hpp</name>
+    <member refid="count__instructions_8hpp_1a6952fb04457bfe67ee4f1f9a36f4ed04" kind="define"><name>SGPL_INTROSPECTION_COUNT_INSTRUCTIONS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="count__modules_8hpp" kind="file"><name>count_modules.hpp</name>
+    <member refid="count__modules_8hpp_1ab61c1c4c91607c94d57dd829944a3fe9" kind="define"><name>SGPL_INTROSPECTION_COUNT_MODULES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="count__nop__instructions_8hpp" kind="file"><name>count_nop_instructions.hpp</name>
+    <member refid="count__nop__instructions_8hpp_1aa1f913b3dc562f7f1c7b62cbf0154e0d" kind="define"><name>SGPL_INTROSPECTION_COUNT_NOP_INSTRUCTIONS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="count__op__instructions_8hpp" kind="file"><name>count_op_instructions.hpp</name>
+    <member refid="count__op__instructions_8hpp_1ad641932324c661bcc7b8c0748cd7137b" kind="define"><name>SGPL_INTROSPECTION_COUNT_OP_INSTRUCTIONS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="enumerate__module__ids_8hpp" kind="file"><name>enumerate_module_ids.hpp</name>
+    <member refid="enumerate__module__ids_8hpp_1ab9e5ccc04d57cbcf2d4152d455c470ba" kind="define"><name>SGPL_INTROSPECTION_ENUMERATE_MODULE_IDS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="get__cur__module__idx_8hpp" kind="file"><name>get_cur_module_idx.hpp</name>
+    <member refid="get__cur__module__idx_8hpp_1a0de946f4f1040e4ed64f2d379ba7ca9e" kind="define"><name>SGPL_INTROSPECTION_GET_CUR_MODULE_IDX_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="get__module__length_8hpp" kind="file"><name>get_module_length.hpp</name>
+    <member refid="get__module__length_8hpp_1aca0027e803b203c7551b53b22eb9c7fe" kind="define"><name>SGPL_INTROSPECTION_GET_MODULE_LENGTH_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="get__module__pos_8hpp" kind="file"><name>get_module_pos.hpp</name>
+    <member refid="get__module__pos_8hpp_1a64e6459aeb64391432a34b1161d2587d" kind="define"><name>SGPL_INTROSPECTION_GET_MODULE_POS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="get__module__regulator_8hpp" kind="file"><name>get_module_regulator.hpp</name>
+    <member refid="get__module__regulator_8hpp_1a9bf8c32231f7735c24ad3e7c5cd100e4" kind="define"><name>SGPL_INTROSPECTION_GET_MODULE_REGULATOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="get__module__tag_8hpp" kind="file"><name>get_module_tag.hpp</name>
+    <member refid="get__module__tag_8hpp_1aee0c3ba913e456cc6c6f0ce3ce66ce4d" kind="define"><name>SGPL_INTROSPECTION_GET_MODULE_TAG_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="make__module__mask_8hpp" kind="file"><name>make_module_mask.hpp</name>
+    <member refid="make__module__mask_8hpp_1a8b53f7555b92f7837a6ee9873701ba9e" kind="define"><name>SGPL_INTROSPECTION_MAKE_MODULE_MASK_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="summarize__module__expression_8hpp" kind="file"><name>summarize_module_expression.hpp</name>
+    <member refid="summarize__module__expression_8hpp_1a78efa0195198811948ff463d7f47a77b" kind="define"><name>SGPL_INTROSPECTION_SUMMARIZE_MODULE_EXPRESSION_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="summarize__module__regulation_8hpp" kind="file"><name>summarize_module_regulation.hpp</name>
+    <member refid="summarize__module__regulation_8hpp_1a83f324320041089690aa4eeee5eb3160" kind="define"><name>SGPL_INTROSPECTION_SUMMARIZE_MODULE_REGULATION_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="OpLibrary_8hpp" kind="file"><name>OpLibrary.hpp</name>
+    <member refid="OpLibrary_8hpp_1a24c235b400fb1f7ed5afcebe19e2792a" kind="define"><name>SGPL_LIBRARY_OPLIBRARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="OpLibraryCoupler_8hpp" kind="file"><name>OpLibraryCoupler.hpp</name>
+    <member refid="OpLibraryCoupler_8hpp_1af5163c6a14e2513c95f1218005bbe35b" kind="define"><name>SGPL_LIBRARY_OPLIBRARYCOUPLER_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="OpLookup_8hpp" kind="file"><name>OpLookup.hpp</name>
+    <member refid="OpLookup_8hpp_1a5130b4f126c1aead6bfe1e0ae950aa0e" kind="define"><name>SGPL_LIBRARY_OPLOOKUP_HPP_INCLUDE</name></member>
+    <member refid="OpLookup_8hpp_1a99b941f08e88d801b84fb0f8d6ad5297" kind="define"><name>SGPL_OP_LOOKUP_PAYLOAD</name></member>
+    <member refid="OpLookup_8hpp_1aba6ed73b067f6da9f93baf51741fcd07" kind="define"><name>SGPL_OP_NAME_PAYLOAD</name></member>
+    <member refid="OpLookup_8hpp_1a259aa4ccfe8509e4f337d87d50e10f18" kind="define"><name>SGPL_OP_NUM_RNG_TOUCHES_PAYLOAD</name></member>
+    <member refid="OpLookup_8hpp_1a56f7373d8809bd4c21bedb2a646f5fa4" kind="define"><name>SGPL_NOP_OP_CODE_PAYLOAD</name></member>
+    <member refid="OpLookup_8hpp_1a57cf69d1cb29a30a776bc498deb501fd" kind="define"><name>SGPL_OP_PREVALENCE_PAYLOAD</name></member>
+    <member refid="OpLookup_8hpp_1a707aa25bfd71003d72e83612a7552c71" kind="define"><name>SGPL_OP_GET_DESCRIPTORS</name></member>
+    <member refid="OpLookup_8hpp_1a13f787cdfebeb6cb3c496194e687347f" kind="define"><name>SGPL_OP_GET_CATEGORIES</name></member>
+  </compound>
+  <compound refid="ArithmeticOpLibrary_8hpp" kind="file"><name>ArithmeticOpLibrary.hpp</name>
+    <member refid="ArithmeticOpLibrary_8hpp_1a6aaf888cf412539c90db3f73003de6cc" kind="define"><name>SGPL_LIBRARY_PREFAB_ARITHMETICOPLIBRARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="CompleteOpLibrary_8hpp" kind="file"><name>CompleteOpLibrary.hpp</name>
+    <member refid="CompleteOpLibrary_8hpp_1ae12b3241ba6dae0ad03a6e4f81f45a56" kind="define"><name>SGPL_LIBRARY_PREFAB_COMPLETEOPLIBRARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="ControlFlowOpLibrary_8hpp" kind="file"><name>ControlFlowOpLibrary.hpp</name>
+    <member refid="ControlFlowOpLibrary_8hpp_1a7b1613f4810d1cd8370dc4a14ca12610" kind="define"><name>SGPL_LIBRARY_PREFAB_CONTROLFLOWOPLIBRARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="NopOpLibrary_8hpp" kind="file"><name>NopOpLibrary.hpp</name>
+    <member refid="NopOpLibrary_8hpp_1a8c800439f0917990d2aa8f715c0edf34" kind="define"><name>SGPL_LIBRARY_PREFAB_NOPOPLIBRARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="prefab_8hpp" kind="file"><name>prefab.hpp</name>
+    <member refid="prefab_8hpp_1a08f611df5e6940ffcb10afd08f617d81" kind="define"><name>SGPL_LIBRARY_PREFAB_PREFAB_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="SansLocalRegulationOpLibrary_8hpp" kind="file"><name>SansLocalRegulationOpLibrary.hpp</name>
+    <member refid="SansLocalRegulationOpLibrary_8hpp_1a53afa668e3c21a75a13a012defda59c5" kind="define"><name>SGPL_LIBRARY_PREFAB_SANSLOCALREGULATIONOPLIBRARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="SansRegulationOpLibrary_8hpp" kind="file"><name>SansRegulationOpLibrary.hpp</name>
+    <member refid="SansRegulationOpLibrary_8hpp_1a903eb87e9653a6b5f67128af28455ab5" kind="define"><name>SGPL_LIBRARY_PREFAB_SANSREGULATIONOPLIBRARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="nop__out__instruction__category_8hpp" kind="file"><name>nop_out_instruction_category.hpp</name>
+    <member refid="nop__out__instruction__category_8hpp_1a7af877089aa274dcb1c39dffc559fd62" kind="define"><name>SGPL_MORPH_NOP_OUT_INSTRUCTION_CATEGORY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="nop__out__instructions_8hpp" kind="file"><name>nop_out_instructions.hpp</name>
+    <member refid="nop__out__instructions_8hpp_1ad46b21f0a6710b8af30e6cb56093b692" kind="define"><name>SGPL_MORPH_NOP_OUT_INSTRUCTIONS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="nop__out__module_8hpp" kind="file"><name>nop_out_module.hpp</name>
+    <member refid="nop__out__module_8hpp_1adfa00a377bee321be84264f361937b6f" kind="define"><name>SGPL_MORPH_NOP_OUT_MODULE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="nop__out__modules_8hpp" kind="file"><name>nop_out_modules.hpp</name>
+    <member refid="nop__out__modules_8hpp_1a3eb68b66d6e87b948aa4635db6db601c" kind="define"><name>SGPL_MORPH_NOP_OUT_MODULES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="nop__out__nth__op_8hpp" kind="file"><name>nop_out_nth_op.hpp</name>
+    <member refid="nop__out__nth__op_8hpp_1a555e879bdb327795d8466b7ea206fc37" kind="define"><name>SGPL_MORPH_NOP_OUT_NTH_OP_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="mutate__copy_8hpp" kind="file"><name>mutate_copy.hpp</name>
+    <member refid="mutate__copy_8hpp_1a78bf8bb4c8366f34a13561428013166c" kind="define"><name>SGPL_MUTATE_MUTATE_COPY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="point__mutate_8hpp" kind="file"><name>point_mutate.hpp</name>
+    <member refid="point__mutate_8hpp_1ac5b7326c18fb32a68e3fc5f794486e6b" kind="define"><name>SGPL_MUTATE_POINT_MUTATE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="sequence__mutate__copy_8hpp" kind="file"><name>sequence_mutate_copy.hpp</name>
+    <member refid="sequence__mutate__copy_8hpp_1a181f85fa57f3702db04839599c008177" kind="define"><name>SGPL_MUTATE_SEQUENCE_MUTATE_COPY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="transpose__invert__mutate_8hpp" kind="file"><name>transpose_invert_mutate.hpp</name>
+    <member refid="transpose__invert__mutate_8hpp_1ada2cd61836c99369433025ec26ef2558" kind="define"><name>SGPL_MUTATE_TRANSPOSE_INVERT_MUTATE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="actions_8hpp" kind="file"><name>actions.hpp</name>
+    <member refid="actions_8hpp_1a18a1931a89217c95ccd26410f6264097" kind="define"><name>SGPL_OPERATIONS_ACTIONS_ACTIONS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="ForkIf_8hpp" kind="file"><name>ForkIf.hpp</name>
+    <member refid="ForkIf_8hpp_1afdc4f10c8e938d5bec7925f72152c593" kind="define"><name>SGPL_OPERATIONS_ACTIONS_FORKIF_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Nop_8hpp" kind="file"><name>Nop.hpp</name>
+    <member refid="Nop_8hpp_1a67a2d6ec5e039923a93b56124dfffcf8" kind="define"><name>SGPL_OPERATIONS_ACTIONS_NOP_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="TerminateIf_8hpp" kind="file"><name>TerminateIf.hpp</name>
+    <member refid="TerminateIf_8hpp_1aaa25e5bb2bf1d1417ff62190a7ec94d1" kind="define"><name>SGPL_OPERATIONS_ACTIONS_TERMINATEIF_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Add_8hpp" kind="file"><name>Add.hpp</name>
+    <member refid="Add_8hpp_1acb2d5740305ae78e7bbe70ef64081631" kind="define"><name>SGPL_OPERATIONS_BINARY_ADD_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="binary_8hpp" kind="file"><name>binary.hpp</name>
+    <member refid="binary_8hpp_1af721587907867d657392b63d76b7fb4e" kind="define"><name>SGPL_OPERATIONS_BINARY_BINARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Divide_8hpp" kind="file"><name>Divide.hpp</name>
+    <member refid="Divide_8hpp_1ab807818232830c1b0018e757454e977e" kind="define"><name>SGPL_OPERATIONS_BINARY_DIVIDE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Modulo_8hpp" kind="file"><name>Modulo.hpp</name>
+    <member refid="Modulo_8hpp_1a0493c72c49582358ec5fc9640184768c" kind="define"><name>SGPL_OPERATIONS_BINARY_MODULO_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Multiply_8hpp" kind="file"><name>Multiply.hpp</name>
+    <member refid="Multiply_8hpp_1a9c79dc062f33755ea2e63b9ea72e6f1c" kind="define"><name>SGPL_OPERATIONS_BINARY_MULTIPLY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Subtract_8hpp" kind="file"><name>Subtract.hpp</name>
+    <member refid="Subtract_8hpp_1ab4018282f943363a766e28fcc3df90b8" kind="define"><name>SGPL_OPERATIONS_BINARY_SUBTRACT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="bitwise_8hpp" kind="file"><name>bitwise.hpp</name>
+    <member refid="bitwise_8hpp_1a914fb2856465c2bf3482888b0c328f11" kind="define"><name>SGPL_OPERATIONS_BITWISE_BITWISE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="BitwiseAnd_8hpp" kind="file"><name>BitwiseAnd.hpp</name>
+    <member refid="BitwiseAnd_8hpp_1ad12d1734985e1cee651f0f902b8d3b4c" kind="define"><name>SGPL_OPERATIONS_BITWISE_BITWISEAND_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="BitwiseNot_8hpp" kind="file"><name>BitwiseNot.hpp</name>
+    <member refid="BitwiseNot_8hpp_1aa72a7f790476e6c38adec99f538f8ca7" kind="define"><name>SGPL_OPERATIONS_BITWISE_BITWISENOT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="BitwiseOr_8hpp" kind="file"><name>BitwiseOr.hpp</name>
+    <member refid="BitwiseOr_8hpp_1a38b8776467cea731b998e613f0c23b87" kind="define"><name>SGPL_OPERATIONS_BITWISE_BITWISEOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="BitwiseShift_8hpp" kind="file"><name>BitwiseShift.hpp</name>
+    <member refid="BitwiseShift_8hpp_1a726e250e5fa25f42596121c2df8218cb" kind="define"><name>SGPL_OPERATIONS_BITWISE_BITWISESHIFT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="BitwiseXor_8hpp" kind="file"><name>BitwiseXor.hpp</name>
+    <member refid="BitwiseXor_8hpp_1a829556e25d47618457deb0a58c968c6e" kind="define"><name>SGPL_OPERATIONS_BITWISE_BITWISEXOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="CountOnes_8hpp" kind="file"><name>CountOnes.hpp</name>
+    <member refid="CountOnes_8hpp_1a2ab3c216011a5d7250507da9db785ede" kind="define"><name>SGPL_OPERATIONS_BITWISE_COUNTONES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="RandomFill_8hpp" kind="file"><name>RandomFill.hpp</name>
+    <member refid="RandomFill_8hpp_1ab5922200840015a319f0d3ece8ad4408" kind="define"><name>SGPL_OPERATIONS_BITWISE_RANDOMFILL_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="comparison_8hpp" kind="file"><name>comparison.hpp</name>
+    <member refid="comparison_8hpp_1a2106f686b0ba5fe74802430bc4bdbbc6" kind="define"><name>SGPL_OPERATIONS_COMPARISON_COMPARISON_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Equal_8hpp" kind="file"><name>Equal.hpp</name>
+    <member refid="Equal_8hpp_1a4694a84e582c637b1643e8de55749e18" kind="define"><name>SGPL_OPERATIONS_COMPARISON_EQUAL_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="GreaterThan_8hpp" kind="file"><name>GreaterThan.hpp</name>
+    <member refid="GreaterThan_8hpp_1aee09d7bf255aa63a1cb2955da5535b56" kind="define"><name>SGPL_OPERATIONS_COMPARISON_GREATERTHAN_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="LessThan_8hpp" kind="file"><name>LessThan.hpp</name>
+    <member refid="LessThan_8hpp_1af99fb6c0c3a8ecfcfd070b5a8cf213ed" kind="define"><name>SGPL_OPERATIONS_COMPARISON_LESSTHAN_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="LogicalAnd_8hpp" kind="file"><name>LogicalAnd.hpp</name>
+    <member refid="LogicalAnd_8hpp_1a86d3f7f7325e22a2b7bb7d1541c9f0be" kind="define"><name>SGPL_OPERATIONS_COMPARISON_LOGICALAND_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="LogicalOr_8hpp" kind="file"><name>LogicalOr.hpp</name>
+    <member refid="LogicalOr_8hpp_1aba4bedd1a85ebbba92f7d6cb3e0949aa" kind="define"><name>SGPL_OPERATIONS_COMPARISON_LOGICALOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="NotEqual_8hpp" kind="file"><name>NotEqual.hpp</name>
+    <member refid="NotEqual_8hpp_1ae0a9b4b7204f443e363262737986d37f" kind="define"><name>SGPL_OPERATIONS_COMPARISON_NOTEQUAL_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__global_2Anchor_8hpp" kind="file"><name>Anchor.hpp</name>
+    <member refid="flow__global_2Anchor_8hpp_1adc8c042e18a10b12d832d6834627ca8a" kind="define"><name>SGPL_OPERATIONS_FLOW_GLOBAL_ANCHOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__local_2Anchor_8hpp" kind="file"><name>Anchor.hpp</name>
+    <member refid="flow__local_2Anchor_8hpp_1a5c9bc3d5f247bd3f60ade1c8fab519e8" kind="define"><name>SGPL_OPERATIONS_FLOW_LOCAL_ANCHOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__global_8hpp" kind="file"><name>flow_global.hpp</name>
+    <member refid="flow__global_8hpp_1aaf84129130b1efdae4c45e01b1a2f2ca" kind="define"><name>SGPL_OPERATIONS_FLOW_GLOBAL_FLOW_GLOBAL_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__global_2JumpIf_8hpp" kind="file"><name>JumpIf.hpp</name>
+    <member refid="flow__global_2JumpIf_8hpp_1a23308f6cec833b124fd7b78207e4a06c" kind="define"><name>SGPL_OPERATIONS_FLOW_GLOBAL_JUMPIF_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__local_2JumpIf_8hpp" kind="file"><name>JumpIf.hpp</name>
+    <member refid="flow__local_2JumpIf_8hpp_1a68c1898e6a81f5cc456ae0af58f36276" kind="define"><name>SGPL_OPERATIONS_FLOW_LOCAL_JUMPIF_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__global_2JumpIfNot_8hpp" kind="file"><name>JumpIfNot.hpp</name>
+    <member refid="flow__global_2JumpIfNot_8hpp_1a10cd0dab051b2ba2f389109679791520" kind="define"><name>SGPL_OPERATIONS_FLOW_GLOBAL_JUMPIFNOT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__local_2JumpIfNot_8hpp" kind="file"><name>JumpIfNot.hpp</name>
+    <member refid="flow__local_2JumpIfNot_8hpp_1addd7eeb066bb86ea95d8546faf945641" kind="define"><name>SGPL_OPERATIONS_FLOW_LOCAL_JUMPIFNOT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__global_2RegulatorAdj_8hpp" kind="file"><name>RegulatorAdj.hpp</name>
+    <member refid="flow__global_2RegulatorAdj_8hpp_1a81180a6ca4da6ec3b80cdf69aa896ed5" kind="define"><name>SGPL_OPERATIONS_FLOW_GLOBAL_REGULATORADJ_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__local_2RegulatorAdj_8hpp" kind="file"><name>RegulatorAdj.hpp</name>
+    <member refid="flow__local_2RegulatorAdj_8hpp_1a0ab9d59c069e546a4ef287fa967b6a1f" kind="define"><name>SGPL_OPERATIONS_FLOW_LOCAL_REGULATORADJ_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__global_2RegulatorDecay_8hpp" kind="file"><name>RegulatorDecay.hpp</name>
+    <member refid="flow__global_2RegulatorDecay_8hpp_1a5f73e204c3e32cc0d9af56da999245ba" kind="define"><name>SGPL_OPERATIONS_FLOW_GLOBAL_REGULATORDECAY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__local_2RegulatorDecay_8hpp" kind="file"><name>RegulatorDecay.hpp</name>
+    <member refid="flow__local_2RegulatorDecay_8hpp_1ac3ad20abf434a8b1e0ce47cdecee2200" kind="define"><name>SGPL_OPERATIONS_FLOW_LOCAL_REGULATORDECAY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__global_2RegulatorGet_8hpp" kind="file"><name>RegulatorGet.hpp</name>
+    <member refid="flow__global_2RegulatorGet_8hpp_1a0e41bb36653c5274d0cc63ce96d06995" kind="define"><name>SGPL_OPERATIONS_FLOW_GLOBAL_REGULATORGET_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__local_2RegulatorGet_8hpp" kind="file"><name>RegulatorGet.hpp</name>
+    <member refid="flow__local_2RegulatorGet_8hpp_1addf326dd0ad4656cf42bc7114c13f0cd" kind="define"><name>SGPL_OPERATIONS_FLOW_LOCAL_REGULATORGET_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__global_2RegulatorSet_8hpp" kind="file"><name>RegulatorSet.hpp</name>
+    <member refid="flow__global_2RegulatorSet_8hpp_1a6bc911d27de72006c28b71034ec2ccd2" kind="define"><name>SGPL_OPERATIONS_FLOW_GLOBAL_REGULATORSET_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__local_2RegulatorSet_8hpp" kind="file"><name>RegulatorSet.hpp</name>
+    <member refid="flow__local_2RegulatorSet_8hpp_1a61006c4cb5df2a0e903c46c37af65042" kind="define"><name>SGPL_OPERATIONS_FLOW_LOCAL_REGULATORSET_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="flow__local_8hpp" kind="file"><name>flow_local.hpp</name>
+    <member refid="flow__local_8hpp_1a6ce5b05457dc48a65adb8839f72e0db9" kind="define"><name>SGPL_OPERATIONS_FLOW_LOCAL_FLOW_LOCAL_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="operations_8hpp" kind="file"><name>operations.hpp</name>
+    <member refid="operations_8hpp_1a6195aa81902a19d1f95d3f5f093cf196" kind="define"><name>SGPL_OPERATIONS_OPERATIONS_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Decrement_8hpp" kind="file"><name>Decrement.hpp</name>
+    <member refid="Decrement_8hpp_1abdb0933b4b8c97a9fb90dc21d82b5fd1" kind="define"><name>SGPL_OPERATIONS_UNARY_DECREMENT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Increment_8hpp" kind="file"><name>Increment.hpp</name>
+    <member refid="Increment_8hpp_1a88d7e7f4eb3915e0dcac169346a2aea4" kind="define"><name>SGPL_OPERATIONS_UNARY_INCREMENT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Negate_8hpp" kind="file"><name>Negate.hpp</name>
+    <member refid="Negate_8hpp_1a4b085b9c8eafa903f0cf58f258ae6f33" kind="define"><name>SGPL_OPERATIONS_UNARY_NEGATE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Not_8hpp" kind="file"><name>Not.hpp</name>
+    <member refid="Not_8hpp_1aa59d991ca732011e3fc223e198f34ca0" kind="define"><name>SGPL_OPERATIONS_UNARY_NOT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="RandomBool_8hpp" kind="file"><name>RandomBool.hpp</name>
+    <member refid="RandomBool_8hpp_1a12f7aff61585563ddd8d34eb174b680b" kind="define"><name>SGPL_OPERATIONS_UNARY_RANDOMBOOL_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="RandomDraw_8hpp" kind="file"><name>RandomDraw.hpp</name>
+    <member refid="RandomDraw_8hpp_1af545931307538bfa7126adee597bcb4d" kind="define"><name>SGPL_OPERATIONS_UNARY_RANDOMDRAW_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Terminal_8hpp" kind="file"><name>Terminal.hpp</name>
+    <member refid="Terminal_8hpp_1a298e622861705f001feb1f14773a745f" kind="define"><name>SGPL_OPERATIONS_UNARY_TERMINAL_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="unary_8hpp" kind="file"><name>unary.hpp</name>
+    <member refid="unary_8hpp_1ab07b3ec23ca12e9f276195d25cdd85da" kind="define"><name>SGPL_OPERATIONS_UNARY_UNARY_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="GlobalAnchorIterator_8hpp" kind="file"><name>GlobalAnchorIterator.hpp</name>
+    <member refid="GlobalAnchorIterator_8hpp_1abbf3590cb2fe97690fd70440845b66e0" kind="define"><name>SGPL_PROGRAM_GLOBALANCHORITERATOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Instruction_8hpp" kind="file"><name>Instruction.hpp</name>
+    <member refid="Instruction_8hpp_1a3997e031eeff7bfc8da7c8b455fff28e" kind="define"><name>SGPL_PROGRAM_INSTRUCTION_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="load__program_8hpp" kind="file"><name>load_program.hpp</name>
+    <member refid="load__program_8hpp_1ac8ce6b9d760a01d3b925d82075e49edb" kind="define"><name>SGPL_PROGRAM_LOAD_PROGRAM_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="OpCodeRectifier_8hpp" kind="file"><name>OpCodeRectifier.hpp</name>
+    <member refid="OpCodeRectifier_8hpp_1ab58d4d0add21e70c8457c3c105335004" kind="define"><name>SGPL_PROGRAM_OPCODERECTIFIER_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Program_8hpp" kind="file"><name>Program.hpp</name>
+    <member refid="Program_8hpp_1a4c6040a10a0dd59f9728fbb5e5f67cec" kind="define"><name>SGPL_PROGRAM_PROGRAM_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="InstRangeCopier__Default_8hpp" kind="file"><name>InstRangeCopier_Default.hpp</name>
+    <member refid="InstRangeCopier__Default_8hpp_1a53debe5271830706a1b1d553057f7404" kind="define"><name>SGPL_SPEC_INSTRANGECOPIER_DEFAULT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="InstRangeCopier__Indel_8hpp" kind="file"><name>InstRangeCopier_Indel.hpp</name>
+    <member refid="InstRangeCopier__Indel_8hpp_1aaf36d2db496156b208ebf2ad22d2dfe8" kind="define"><name>SGPL_SPEC_INSTRANGECOPIER_INDEL_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="InstRangeCopier__Perfect_8hpp" kind="file"><name>InstRangeCopier_Perfect.hpp</name>
+    <member refid="InstRangeCopier__Perfect_8hpp_1a25a141ae9d1ea18faefe7888aa30d07a" kind="define"><name>SGPL_SPEC_INSTRANGECOPIER_PERFECT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Spec_8hpp" kind="file"><name>Spec.hpp</name>
+    <member refid="Spec_8hpp_1af0d4ec29a9879c6576a251ad810e3997" kind="define"><name>SGPL_SPEC_SPEC_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="StarterConfig_8hpp" kind="file"><name>StarterConfig.hpp</name>
+    <member refid="StarterConfig_8hpp_1a2a4e873b5e1101e8d860c01e7eb655d0" kind="define"><name>SGPL_SPEC_STARTERCONFIG_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="TransposeWindowDisplacementGenerator__Default_8hpp" kind="file"><name>TransposeWindowDisplacementGenerator_Default.hpp</name>
+    <member refid="TransposeWindowDisplacementGenerator__Default_8hpp_1a4774455d9ef199593d98888c649225fb" kind="define"><name>SGPL_SPEC_TRANSPOSEWINDOWDISPLACEMENTGENERATOR_DEFAULT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="TransposeWindowDisplacementGenerator__Pareto_8hpp" kind="file"><name>TransposeWindowDisplacementGenerator_Pareto.hpp</name>
+    <member refid="TransposeWindowDisplacementGenerator__Pareto_8hpp_1a776e806943538c67b4f6e5f0edb77b46" kind="define"><name>SGPL_SPEC_TRANSPOSEWINDOWDISPLACEMENTGENERATOR_PARETO_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="TransposeWindowSizeGenerator__Default_8hpp" kind="file"><name>TransposeWindowSizeGenerator_Default.hpp</name>
+    <member refid="TransposeWindowSizeGenerator__Default_8hpp_1a2205ca5df087a4b8d3abb89d7e41f050" kind="define"><name>SGPL_SPEC_TRANSPOSEWINDOWSIZEGENERATOR_DEFAULT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="TransposeWindowSizeGenerator__Pareto_8hpp" kind="file"><name>TransposeWindowSizeGenerator_Pareto.hpp</name>
+    <member refid="TransposeWindowSizeGenerator__Pareto_8hpp_1ab794d052662932b154e3503f942dc2cb" kind="define"><name>SGPL_SPEC_TRANSPOSEWINDOWSIZEGENERATOR_PARETO_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="ByteEnumeration_8hpp" kind="file"><name>ByteEnumeration.hpp</name>
+    <member refid="ByteEnumeration_8hpp_1af8051a062902b0fff6abfd609d963ad5" kind="define"><name>SGPL_UTILITY_BYTEENUMERATION_HPP_INCLUDE</name></member>
+    <member refid="ByteEnumeration_8hpp_1aebd14a6ea3397a9b3160f82814eed14d" kind="define"><name>SGPL_BYTE_ENUMERATION</name></member>
+  </compound>
+  <compound refid="CappedOutputIterator_8hpp" kind="file"><name>CappedOutputIterator.hpp</name>
+    <member refid="CappedOutputIterator_8hpp_1a50a1582f65bd604b4b06b428948c1bb4" kind="define"><name>SGPL_UTILITY_CAPPEDOUTPUTITERATOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="CappedSet_8hpp" kind="file"><name>CappedSet.hpp</name>
+    <member refid="CappedSet_8hpp_1ad611f27cf56ff0961dff582d814fd4bb" kind="define"><name>SGPL_UTILITY_CAPPEDSET_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="count__operation__random__touches_8hpp" kind="file"><name>count_operation_random_touches.hpp</name>
+    <member refid="count__operation__random__touches_8hpp_1aeda0e791f7632ce5e32763eef735da30" kind="define"><name>SGPL_UTILITY_COUNT_OPERATION_RANDOM_TOUCHES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="count__thread__local__random__touches_8hpp" kind="file"><name>count_thread_local_random_touches.hpp</name>
+    <member refid="count__thread__local__random__touches_8hpp_1aff2ed8329b404208995307cc7a8bdf59" kind="define"><name>SGPL_UTILITY_COUNT_THREAD_LOCAL_RANDOM_TOUCHES_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="CountingIterator_8hpp" kind="file"><name>CountingIterator.hpp</name>
+    <member refid="CountingIterator_8hpp_1a5095dd362dcc2d8ee0d14ce6238792af" kind="define"><name>SGPL_UTILITY_COUNTINGITERATOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="do__random__walk__approximation_8hpp" kind="file"><name>do_random_walk_approximation.hpp</name>
+    <member refid="do__random__walk__approximation_8hpp_1a40fcb47f3ec2079c5b2fe67b623644d8" kind="define"><name>SGPL_UTILITY_DO_RANDOM_WALK_APPROXIMATION_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="do__random__walk__exact_8hpp" kind="file"><name>do_random_walk_exact.hpp</name>
+    <member refid="do__random__walk__exact_8hpp_1a0fa795a0b91476223fa6dcf2b9fe9e67" kind="define"><name>SGPL_UTILITY_DO_RANDOM_WALK_EXACT_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="do__random__walk__indexmap__approximation_8hpp" kind="file"><name>do_random_walk_indexmap_approximation.hpp</name>
+    <member refid="do__random__walk__indexmap__approximation_8hpp_1a30e6a11c1c709fc73cde3462fb14cfc8" kind="define"><name>SGPL_UTILITY_DO_RANDOM_WALK_INDEXMAP_APPROXIMATION_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="do__random__walk__normal__approximation_8hpp" kind="file"><name>do_random_walk_normal_approximation.hpp</name>
+    <member refid="do__random__walk__normal__approximation_8hpp_1ac354b2f7b1e754c58b8da4e641a9e21e" kind="define"><name>SGPL_UTILITY_DO_RANDOM_WALK_NORMAL_APPROXIMATION_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="EmptyType_8hpp" kind="file"><name>EmptyType.hpp</name>
+    <member refid="EmptyType_8hpp_1a8ae55fb08af35b751e2dbbd0e78ce583" kind="define"><name>SGPL_UTILITY_EMPTYTYPE_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="GarbledOutputIterator_8hpp" kind="file"><name>GarbledOutputIterator.hpp</name>
+    <member refid="GarbledOutputIterator_8hpp_1a2a45c45cfd90380d73f51fac809b5398" kind="define"><name>SGPL_UTILITY_GARBLEDOUTPUTITERATOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="MemoizeCtor_8hpp" kind="file"><name>MemoizeCtor.hpp</name>
+    <member refid="MemoizeCtor_8hpp_1a363a13e68981b37726fb9c4527110941" kind="define"><name>SGPL_UTILITY_MEMOIZECTOR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="random__between_8hpp" kind="file"><name>random_between.hpp</name>
+    <member refid="random__between_8hpp_1a0dd1f67d0b041d88fea48cd0de5ad76f" kind="define"><name>SGPL_UTILITY_RANDOM_BETWEEN_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="random__sign_8hpp" kind="file"><name>random_sign.hpp</name>
+    <member refid="random__sign_8hpp_1ae135e8ac7169d1a1db8152416aeb7702" kind="define"><name>SGPL_UTILITY_RANDOM_SIGN_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="RepeatingNegativeBinomialCountdown_8hpp" kind="file"><name>RepeatingNegativeBinomialCountdown.hpp</name>
+    <member refid="RepeatingNegativeBinomialCountdown_8hpp_1a53a34c3a761930f583b84c03f4ab5e16" kind="define"><name>SGPL_UTILITY_REPEATINGNEGATIVEBINOMIALCOUNTDOWN_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="Resevoir_8hpp" kind="file"><name>Resevoir.hpp</name>
+    <member refid="Resevoir_8hpp_1a334945b1c34406adcde5f0e1aac510d7" kind="define"><name>SGPL_UTILITY_RESEVOIR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="RingResevoir_8hpp" kind="file"><name>RingResevoir.hpp</name>
+    <member refid="RingResevoir_8hpp_1ad030fd6ed86d1f5e399d147f48adb1b9" kind="define"><name>SGPL_UTILITY_RINGRESEVOIR_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="ThreadLocalRandom_8hpp" kind="file"><name>ThreadLocalRandom.hpp</name>
+    <member refid="ThreadLocalRandom_8hpp_1a16ca82662e7e050a4362a9d241a01eac" kind="define"><name>SGPL_UTILITY_THREADLOCALRANDOM_HPP_INCLUDE</name></member>
+  </compound>
+  <compound refid="deprecated" kind="page"><name>deprecated</name>
+  </compound>
+  <compound refid="dir_047660c2d96f447a1732e7a39bcb9761" kind="dir"><name>include/sgpl/operations/actions</name>
+  </compound>
+  <compound refid="dir_faf9981f1b05bc7f8aa0ba364ec5a840" kind="dir"><name>include/sgpl/algorithm</name>
+  </compound>
+  <compound refid="dir_5492671547e737a457c0dc69c4deec68" kind="dir"><name>include/sgpl/operations/binary</name>
+  </compound>
+  <compound refid="dir_4005caefb3aed3d36bf4f97014c63d0a" kind="dir"><name>include/sgpl/operations/bitwise</name>
+  </compound>
+  <compound refid="dir_7ad01559986ee72e3522b46c51d05ca6" kind="dir"><name>include/sgpl/operations/comparison</name>
+  </compound>
+  <compound refid="dir_cf4b06bbe82c67721734c90521c90c84" kind="dir"><name>include/sgpl/debug</name>
+  </compound>
+  <compound refid="dir_25dadf778e11ac8e0dbb617b49937591" kind="dir"><name>include/sgpl/operations/flow_global</name>
+  </compound>
+  <compound refid="dir_2123091f93428fb4edf4c9697b21cdc2" kind="dir"><name>include/sgpl/operations/flow_local</name>
+  </compound>
+  <compound refid="dir_998aacb8af05563977b738cc5c10dcf2" kind="dir"><name>include/sgpl/hardware</name>
+  </compound>
+  <compound refid="dir_d44c64559bbebec7f509842c48db8b23" kind="dir"><name>include</name>
+  </compound>
+  <compound refid="dir_45ed79bdfa818e24dac0a34e8e7a9d87" kind="dir"><name>include/sgpl/introspection</name>
+  </compound>
+  <compound refid="dir_61ccaaa2f7061361512c50f2000b9c8c" kind="dir"><name>include/sgpl/library</name>
+  </compound>
+  <compound refid="dir_67119d72d6dd03f1fd0ace671a87a599" kind="dir"><name>include/sgpl/morph</name>
+  </compound>
+  <compound refid="dir_45461b400af6bb88bb5b5b57bf3691cd" kind="dir"><name>include/sgpl/mutate</name>
+  </compound>
+  <compound refid="dir_d159c49a3560d7aede5fdf89250cae93" kind="dir"><name>include/sgpl/operations</name>
+  </compound>
+  <compound refid="dir_83cfdfd71d896f937c7d3cadca800f44" kind="dir"><name>include/sgpl/library/prefab</name>
+  </compound>
+  <compound refid="dir_7a543fdfde9b12062692299500de6233" kind="dir"><name>include/sgpl/program</name>
+  </compound>
+  <compound refid="dir_c68dc2289db71397b3a14fa48c0471b2" kind="dir"><name>include/sgpl</name>
+  </compound>
+  <compound refid="dir_5a2dfa098bf6270c6b06142625e90066" kind="dir"><name>include/sgpl/spec</name>
+  </compound>
+  <compound refid="dir_952bdfc2b2043888c910061bed6926b2" kind="dir"><name>include/sgpl/operations/unary</name>
+  </compound>
+  <compound refid="dir_f984d8ca06d7fa1af0bc67ad4c3e0e76" kind="dir"><name>include/sgpl/utility</name>
+  </compound>
+</doxygenindex>

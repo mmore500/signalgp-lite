@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_45461b400af6bb88bb5b5b57bf3691cd" kind="dir">
+    <compoundname>include/sgpl/mutate</compoundname>
+    <innerfile refid="mutate__copy_8hpp">mutate_copy.hpp</innerfile>
+    <innerfile refid="point__mutate_8hpp">point_mutate.hpp</innerfile>
+    <innerfile refid="sequence__mutate__copy_8hpp">sequence_mutate_copy.hpp</innerfile>
+    <innerfile refid="transpose__invert__mutate_8hpp">transpose_invert_mutate.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/mutate/"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1Cpu_1_1impl__" kind="struct" language="C++" prot="private">
+    <compoundname>sgpl::Cpu::impl_</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structsgpl_1_1Cpu_1_1impl___1aec5c2ad568b37f3956a76184f1d562fd" prot="public" static="no" mutable="no">
+        <type><ref refid="classsgpl_1_1RingResevoir" kindref="compound">sgpl::RingResevoir</ref>&lt; core_t, <ref refid="structsgpl_1_1Spec_1a45bea2da222f259330e068fc8c5b10fe" kindref="member">Spec::num_cores</ref> &gt;</type>
+        <definition>sgpl::RingResevoir&lt;core_t, Spec::num_cores&gt; sgpl::Cpu&lt; Spec &gt;::impl_::scheduler</definition>
+        <argsstring></argsstring>
+        <name>scheduler</name>
+        <qualifiedname>sgpl::Cpu::impl_::scheduler</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Cpu.hpp" line="24" column="24" bodyfile="include/sgpl/hardware/Cpu.hpp" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1Cpu_1_1impl___1a9fde4237149bd687315b18043653e7bb" prot="public" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::Cpu&lt; Spec &gt;::impl_::active_core_idx</definition>
+        <argsstring></argsstring>
+        <name>active_core_idx</name>
+        <qualifiedname>sgpl::Cpu::impl_::active_core_idx</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Cpu.hpp" line="26" column="12" bodyfile="include/sgpl/hardware/Cpu.hpp" bodystart="26" bodyend="26"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1Cpu_1_1impl___1a59bd8b0bcba6854cdeb71a9ff1f41186" prot="public" static="no" mutable="no">
+        <type>std::array&lt; global_jump_table_t, Spec::num_global_jump_tables &gt;</type>
+        <definition>std::array&lt;global_jump_table_t, Spec::num_global_jump_tables&gt; sgpl::Cpu&lt; Spec &gt;::impl_::global_jump_tables</definition>
+        <argsstring></argsstring>
+        <name>global_jump_tables</name>
+        <qualifiedname>sgpl::Cpu::impl_::global_jump_tables</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Cpu.hpp" line="29" column="7" bodyfile="include/sgpl/hardware/Cpu.hpp" bodystart="29" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1Cpu_1_1impl___1a552149bf53500ed7f75e3459ad40bd16" prot="public" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::Cpu&lt; Spec &gt;::impl_::lifetime_cycle_clock</definition>
+        <argsstring></argsstring>
+        <name>lifetime_cycle_clock</name>
+        <qualifiedname>sgpl::Cpu::impl_::lifetime_cycle_clock</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/hardware/Cpu.hpp" line="32" column="12" bodyfile="include/sgpl/hardware/Cpu.hpp" bodystart="32" bodyend="32"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>sgpl::Cpu&lt; Spec &gt;::impl_</label>
+        <childnode refid="2" relation="usage">
+          <edgelabel>scheduler</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>sgpl::RingResevoir&lt; sgpl::Core, Spec::num_cores &gt;</label>
+        <link refid="classsgpl_1_1RingResevoir"/>
+      </node>
+    </collaborationgraph>
+    <location file="include/sgpl/hardware/Cpu.hpp" line="22" column="3" bodyfile="include/sgpl/hardware/Cpu.hpp" bodystart="22" bodyend="34"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1Cpu_1_1impl___1a9fde4237149bd687315b18043653e7bb" prot="public" virt="non-virtual"><scope>sgpl::Cpu::impl_</scope><name>active_core_idx</name></member>
+      <member refid="structsgpl_1_1Cpu_1_1impl___1a59bd8b0bcba6854cdeb71a9ff1f41186" prot="public" virt="non-virtual"><scope>sgpl::Cpu::impl_</scope><name>global_jump_tables</name></member>
+      <member refid="structsgpl_1_1Cpu_1_1impl___1a552149bf53500ed7f75e3459ad40bd16" prot="public" virt="non-virtual"><scope>sgpl::Cpu::impl_</scope><name>lifetime_cycle_clock</name></member>
+      <member refid="structsgpl_1_1Cpu_1_1impl___1aec5c2ad568b37f3956a76184f1d562fd" prot="public" virt="non-virtual"><scope>sgpl::Cpu::impl_</scope><name>scheduler</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

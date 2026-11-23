@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_5492671547e737a457c0dc69c4deec68" kind="dir">
+    <compoundname>include/sgpl/operations/binary</compoundname>
+    <innerfile refid="Add_8hpp">Add.hpp</innerfile>
+    <innerfile refid="binary_8hpp">binary.hpp</innerfile>
+    <innerfile refid="Divide_8hpp">Divide.hpp</innerfile>
+    <innerfile refid="Modulo_8hpp">Modulo.hpp</innerfile>
+    <innerfile refid="Multiply_8hpp">Multiply.hpp</innerfile>
+    <innerfile refid="Subtract_8hpp">Subtract.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/operations/binary/"/>
+  </compounddef>
+</doxygen>

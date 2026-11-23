@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typedef sgpl::ArithmeticOpLibrary &mdash; SignalGP Lite 0.2.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=938c9ccc"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Typedef sgpl::CompleteOpLibrary" href="typedef_CompleteOpLibrary_8hpp_1ae683df02b9f3dddffd93e75cbfdb16a7.html" />
+    <link rel="prev" title="Define SGPL_UTILITY_THREADLOCALRANDOM_HPP_INCLUDE" href="define_ThreadLocalRandom_8hpp_1a16ca82662e7e050a4362a9d241a01eac.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            SignalGP Lite
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../index.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../usage.html">Usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../citing.html">Citing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../publications.html">Publications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../publications.html#projects-using-signalgp-lite">Projects using SignalGP-Lite</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="library_root.html">Library API</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="library_root.html#page-hierarchy">Page Hierarchy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="library_root.html#class-hierarchy">Class Hierarchy</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="library_root.html#full-api">Full API</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#namespaces">Namespaces</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#classes-and-structs">Classes and Structs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#functions">Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#variables">Variables</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#defines">Defines</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="library_root.html#typedefs">Typedefs</a><ul class="current">
+<li class="toctree-l4 current"><a class="current reference internal" href="#">Typedef sgpl::ArithmeticOpLibrary</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_CompleteOpLibrary_8hpp_1ae683df02b9f3dddffd93e75cbfdb16a7.html">Typedef sgpl::CompleteOpLibrary</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_ControlFlowOpLibrary_8hpp_1a810548627246979390cc9d406605fcdf.html">Typedef sgpl::ControlFlowOpLibrary</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_InstRangeCopier__Default_8hpp_1aeebdde8f0daa9b0a01a322b28af95f54.html">Typedef sgpl::InstRangeCopier_Default</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_NopOpLibrary_8hpp_1a99c5b9e6638b7d1968b58d5d1a673f4e.html">Typedef sgpl::NopOpLibrary</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_SansLocalRegulationOpLibrary_8hpp_1ac72659362868b028ffa4bcac26772509.html">Typedef sgpl::SansLocalRegulationOpLibrary</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_SansRegulationOpLibrary_8hpp_1a9fdb483f857f863dc8c601310508c1be.html">Typedef sgpl::SansRegulationOpLibrary</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_TransposeWindowDisplacementGenerator__Default_8hpp_1ac9c1f0c5da394f95e7f6dd4f175046e7.html">Typedef sgpl::TransposeWindowDisplacementGenerator_Default</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_TransposeWindowSizeGenerator__Default_8hpp_1a1223345fdf9d981872764eed95f2d772.html">Typedef sgpl::TransposeWindowSizeGenerator_Default</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../code_of_conduct.html">Code of Conduct</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../authors.html">Credits</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">SignalGP Lite</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="library_root.html">Library API</a></li>
+      <li class="breadcrumb-item active">Typedef sgpl::ArithmeticOpLibrary</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/api/typedef_ArithmeticOpLibrary_8hpp_1a67e31f4035db724495a46558c44cac52.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="typedef-sgpl-arithmeticoplibrary">
+<span id="exhale-typedef-arithmeticoplibrary-8hpp-1a67e31f4035db724495a46558c44cac52"></span><h1>Typedef sgpl::ArithmeticOpLibrary<a class="headerlink" href="#typedef-sgpl-arithmeticoplibrary" title="Link to this heading"></a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file_include_sgpl_library_prefab_ArithmeticOpLibrary.hpp.html#file-include-sgpl-library-prefab-arithmeticoplibrary-hpp"><span class="std std-ref">File ArithmeticOpLibrary.hpp</span></a></p></li>
+</ul>
+<section id="typedef-documentation">
+<h2>Typedef Documentation<a class="headerlink" href="#typedef-documentation" title="Link to this heading"></a></h2>
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N4sgpl19ArithmeticOpLibraryE">
+<span id="_CPPv3N4sgpl19ArithmeticOpLibraryE"></span><span id="_CPPv2N4sgpl19ArithmeticOpLibraryE"></span><span class="target" id="ArithmeticOpLibrary_8hpp_1a67e31f4035db724495a46558c44cac52"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-prename descclassname"><span class="n"><span class="pre">sgpl</span></span><span class="p"><span class="pre">::</span></span></span><span class="sig-name descname"><span class="n"><span class="pre">ArithmeticOpLibrary</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">sgpl</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="structsgpl_1_1OpLibrary.html#_CPPv4IDpEN4sgpl9OpLibraryE" title="sgpl::OpLibrary"><span class="n"><span class="pre">OpLibrary</span></span></a><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">sgpl</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="structsgpl_1_1Add.html#_CPPv4N4sgpl3AddE" title="sgpl::Add"><span class="n"><span class="pre">Add</span></span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">sgpl</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="structsgpl_1_1Divide.html#_CPPv4N4sgpl6DivideE" title="sgpl::Divide"><span class="n"><span class="pre">Divide</span></span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">sgpl</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="structsgpl_1_1Multiply.html#_CPPv4N4sgpl8MultiplyE" title="sgpl::Multiply"><span class="n"><span class="pre">Multiply</span></span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">sgpl</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="structsgpl_1_1Subtract.html#_CPPv4N4sgpl8SubtractE" title="sgpl::Subtract"><span class="n"><span class="pre">Subtract</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N4sgpl19ArithmeticOpLibraryE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="define_ThreadLocalRandom_8hpp_1a16ca82662e7e050a4362a9d241a01eac.html" class="btn btn-neutral float-left" title="Define SGPL_UTILITY_THREADLOCALRANDOM_HPP_INCLUDE" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="typedef_CompleteOpLibrary_8hpp_1ae683df02b9f3dddffd93e75cbfdb16a7.html" class="btn btn-neutral float-right" title="Typedef sgpl::CompleteOpLibrary" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2020, Matthew Andres Moreno.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

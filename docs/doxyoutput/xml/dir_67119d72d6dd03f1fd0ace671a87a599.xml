@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_67119d72d6dd03f1fd0ace671a87a599" kind="dir">
+    <compoundname>include/sgpl/morph</compoundname>
+    <innerfile refid="nop__out__instruction__category_8hpp">nop_out_instruction_category.hpp</innerfile>
+    <innerfile refid="nop__out__instructions_8hpp">nop_out_instructions.hpp</innerfile>
+    <innerfile refid="nop__out__module_8hpp">nop_out_module.hpp</innerfile>
+    <innerfile refid="nop__out__modules_8hpp">nop_out_modules.hpp</innerfile>
+    <innerfile refid="nop__out__nth__op_8hpp">nop_out_nth_op.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/morph/"/>
+  </compounddef>
+</doxygen>

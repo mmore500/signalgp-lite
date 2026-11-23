@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1BitwiseShift" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::BitwiseShift</compoundname>
+    <includes refid="BitwiseShift_8hpp" local="no">BitwiseShift.hpp</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structsgpl_1_1BitwiseShift_1a0c4c4db7d1ba43f004c93b6c9600fddf" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void sgpl::BitwiseShift::run</definition>
+        <argsstring>(sgpl::Core&lt; Spec &gt; &amp;core, const sgpl::Instruction&lt; Spec &gt; &amp;inst, const sgpl::Program&lt; Spec &gt; &amp;, typename Spec::peripheral_t &amp;) noexcept</argsstring>
+        <name>run</name>
+        <qualifiedname>sgpl::BitwiseShift::run</qualifiedname>
+        <param>
+          <type><ref refid="classsgpl_1_1Core" kindref="compound">sgpl::Core</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>core</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <param>
+          <type>typename Spec::peripheral_t &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseShift.hpp" line="30" column="15" bodyfile="include/sgpl/operations/bitwise/BitwiseShift.hpp" bodystart="30" bodyend="55"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseShift_1a7592267d04669a412f8a39152f7deaf6" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::BitwiseShift::name</definition>
+        <argsstring>()</argsstring>
+        <name>name</name>
+        <qualifiedname>sgpl::BitwiseShift::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseShift.hpp" line="57" column="22" bodyfile="include/sgpl/operations/bitwise/BitwiseShift.hpp" bodystart="57" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseShift_1a354652f14ba170ef8092986b0cc1388a" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::BitwiseShift::prevalence</definition>
+        <argsstring>()</argsstring>
+        <name>prevalence</name>
+        <qualifiedname>sgpl::BitwiseShift::prevalence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseShift.hpp" line="59" column="17" bodyfile="include/sgpl/operations/bitwise/BitwiseShift.hpp" bodystart="59" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseShift_1ab01e7fac4f58a5194fda7af05d8b4e05" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::BitwiseShift::descriptors</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;inst)</argsstring>
+        <name>descriptors</name>
+        <qualifiedname>sgpl::BitwiseShift::descriptors</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseShift.hpp" line="62" column="15" bodyfile="include/sgpl/operations/bitwise/BitwiseShift.hpp" bodystart="62" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1BitwiseShift_1a14352ea02c64d56fb3f3e8bb41c3b6b8" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>std::set&lt; std::string &gt;</type>
+        <definition>static std::set&lt; std::string &gt; sgpl::BitwiseShift::categories</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;)</argsstring>
+        <name>categories</name>
+        <qualifiedname>sgpl::BitwiseShift::categories</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/BitwiseShift.hpp" line="73" column="19" bodyfile="include/sgpl/operations/bitwise/BitwiseShift.hpp" bodystart="73" bodyend="80"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Shifts the bits of <computeroutput>reg[arg_1]</computeroutput> by <computeroutput>reg[arg_2]</computeroutput> positions.</para>
+<para>(If <computeroutput>reg[arg_2]</computeroutput> is negative, this is a right shift. Otherwise it is a left shift.) Stores the result in <computeroutput>reg[arg_0]</computeroutput>. </para>
+    </detaileddescription>
+    <location file="include/sgpl/operations/bitwise/BitwiseShift.hpp" line="27" column="1" bodyfile="include/sgpl/operations/bitwise/BitwiseShift.hpp" bodystart="27" bodyend="82"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1BitwiseShift_1a14352ea02c64d56fb3f3e8bb41c3b6b8" prot="public" virt="non-virtual"><scope>sgpl::BitwiseShift</scope><name>categories</name></member>
+      <member refid="structsgpl_1_1BitwiseShift_1ab01e7fac4f58a5194fda7af05d8b4e05" prot="public" virt="non-virtual"><scope>sgpl::BitwiseShift</scope><name>descriptors</name></member>
+      <member refid="structsgpl_1_1BitwiseShift_1a7592267d04669a412f8a39152f7deaf6" prot="public" virt="non-virtual"><scope>sgpl::BitwiseShift</scope><name>name</name></member>
+      <member refid="structsgpl_1_1BitwiseShift_1a354652f14ba170ef8092986b0cc1388a" prot="public" virt="non-virtual"><scope>sgpl::BitwiseShift</scope><name>prevalence</name></member>
+      <member refid="structsgpl_1_1BitwiseShift_1a0c4c4db7d1ba43f004c93b6c9600fddf" prot="public" virt="non-virtual"><scope>sgpl::BitwiseShift</scope><name>run</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

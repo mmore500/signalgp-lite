@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1Spec" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::Spec</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename Library</type>
+        <defval>sgpl::CompleteOpLibrary</defval>
+      </param>
+      <param>
+        <type>typename Peripheral</type>
+        <defval><ref refid="classsgpl_1_1EmptyType" kindref="compound">sgpl::EmptyType</ref></defval>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="structsgpl_1_1Spec_1a58e05e7c414a4587b94e257dbd165fbd" prot="public" static="no">
+        <type>Library</type>
+        <definition>using sgpl::Spec&lt; Library, Peripheral &gt;::library_t = Library</definition>
+        <argsstring></argsstring>
+        <name>library_t</name>
+        <qualifiedname>sgpl::Spec::library_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="25" column="3" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structsgpl_1_1Spec_1ad25cb6349996a48f6b4da3c682875aa1" prot="public" static="no">
+        <type>Peripheral</type>
+        <definition>using sgpl::Spec&lt; Library, Peripheral &gt;::peripheral_t = Peripheral</definition>
+        <argsstring></argsstring>
+        <name>peripheral_t</name>
+        <qualifiedname>sgpl::Spec::peripheral_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="27" column="3" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structsgpl_1_1Spec_1a09fd4c86a6d79e4206e2c490195370c8" prot="public" static="no">
+        <type>uit_emp::MatchDepository&lt; unsigned short, uit_emp::OptimizedApproxDualStreakMetric&lt; 64 &gt;, uit_emp::statics::RankedSelector&lt; std::ratio&lt; 1, 5 &gt; &gt;, uit_emp::PlusCountdownRegulator&lt; std::deci, std::ratio&lt; 1, 4 &gt;, std::deci, 2 &gt;, true, 8 &gt;</type>
+        <definition>using sgpl::Spec&lt; Library, Peripheral &gt;::global_matching_t = uit_emp::MatchDepository&lt;
+   unsigned short, 
+   
+   uit_emp::OptimizedApproxDualStreakMetric&lt;64&gt;,
+   
+   uit_emp::statics::RankedSelector&lt;
+     std::ratio&lt;1, 5&gt; 
+   &gt;,
+   
+   uit_emp::PlusCountdownRegulator&lt;
+     std::deci, 
+     std::ratio&lt;1,4&gt;, 
+     std::deci, 
+     2 
+   &gt;,
+   true, 
+   8 
+ &gt;</definition>
+        <argsstring></argsstring>
+        <name>global_matching_t</name>
+        <qualifiedname>sgpl::Spec::global_matching_t</qualifiedname>
+        <briefdescription>
+<para>What matching implementation should we use for global jump tables? </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="32" column="3" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structsgpl_1_1Spec_1a90364a24277be0ba298d51370ada3633" prot="public" static="no">
+        <type>uit_emp::MatchDepository&lt; unsigned short, uit_emp::OptimizedApproxDualStreakMetric&lt; 64 &gt;, uit_emp::statics::RankedSelector&lt; std::ratio&lt; 1, 2 &gt; &gt;, uit_emp::PlusCountdownRegulator&lt; std::deci, std::ratio&lt; 1, 4 &gt;, std::deci, 2 &gt;, false, 0 &gt;</type>
+        <definition>using sgpl::Spec&lt; Library, Peripheral &gt;::local_matching_t = uit_emp::MatchDepository&lt;
+   unsigned short, 
+   
+   uit_emp::OptimizedApproxDualStreakMetric&lt;64&gt;,
+   
+   uit_emp::statics::RankedSelector&lt;
+     std::ratio&lt;1, 2&gt; 
+   &gt;,
+   
+   uit_emp::PlusCountdownRegulator&lt;
+     std::deci, 
+     std::ratio&lt;1,4&gt;, 
+     std::deci, 
+     2 
+   &gt;,
+   false, 
+   0 
+ &gt;</definition>
+        <argsstring></argsstring>
+        <name>local_matching_t</name>
+        <qualifiedname>sgpl::Spec::local_matching_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>What matching datastructure implementation should we use for local jump tables? </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="55" column="3" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structsgpl_1_1Spec_1ac40e8b91092bf0c3209800f7f971cf9a" prot="public" static="no">
+        <type>typename global_matching_t::tag_t</type>
+        <definition>using sgpl::Spec&lt; Library, Peripheral &gt;::tag_t = typename global_matching_t::tag_t</definition>
+        <argsstring></argsstring>
+        <name>tag_t</name>
+        <qualifiedname>sgpl::Spec::tag_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="74" column="3" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="74" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="structsgpl_1_1Spec_1a45bea2da222f259330e068fc8c5b10fe" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::Spec&lt; Library, Peripheral &gt;::num_cores</definition>
+        <argsstring></argsstring>
+        <name>num_cores</name>
+        <qualifiedname>sgpl::Spec::num_cores</qualifiedname>
+        <initializer>{ 16 }</initializer>
+        <briefdescription>
+<para>How many virtual cores should a virtual CPU be able to support? </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="81" column="34" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="81" bodyend="81"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1Spec_1aaf76e62fa71cc8ea5d2db2652477bc9b" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::Spec&lt; Library, Peripheral &gt;::num_fork_requests</definition>
+        <argsstring></argsstring>
+        <name>num_fork_requests</name>
+        <qualifiedname>sgpl::Spec::num_fork_requests</qualifiedname>
+        <initializer>{ 3 }</initializer>
+        <briefdescription>
+<para>How many fork requests can a virtual core make at most? </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="84" column="34" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="84" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1Spec_1a33ed65b7dfcea3d680eefa1bfb4c0050" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::Spec&lt; Library, Peripheral &gt;::num_registers</definition>
+        <argsstring></argsstring>
+        <name>num_registers</name>
+        <qualifiedname>sgpl::Spec::num_registers</qualifiedname>
+        <initializer>{ 8 }</initializer>
+        <briefdescription>
+<para>How many registers should each virtual core contain? </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="88" column="34" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="88" bodyend="88"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1Spec_1a815203e4e0190116d3207425adc60ff9" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::Spec&lt; Library, Peripheral &gt;::switch_steps</definition>
+        <argsstring></argsstring>
+        <name>switch_steps</name>
+        <qualifiedname>sgpl::Spec::switch_steps</qualifiedname>
+        <initializer>{ 8 }</initializer>
+        <briefdescription>
+<para>Maximum num steps executed on one core before next core is executed. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="91" column="34" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="91" bodyend="91"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1Spec_1a2fd78ec587d2ed22a34d5874c1ba0de8" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>std::array&lt; size_t, 2 &gt;</type>
+        <definition>std::array&lt;size_t, 2&gt; sgpl::Spec&lt; Library, Peripheral &gt;::global_jump_table_inclusion_mods</definition>
+        <argsstring></argsstring>
+        <name>global_jump_table_inclusion_mods</name>
+        <qualifiedname>sgpl::Spec::global_jump_table_inclusion_mods</qualifiedname>
+        <initializer>{ 1, 2 }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="94" column="5" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="94" bodyend="94"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1Spec_1a6bc1e24b6f5a0cce39b49d7f5ac11cf4" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::Spec&lt; Library, Peripheral &gt;::num_global_jump_tables</definition>
+        <argsstring></argsstring>
+        <name>num_global_jump_tables</name>
+        <qualifiedname>sgpl::Spec::num_global_jump_tables</qualifiedname>
+        <initializer>= global_jump_table_inclusion_mods.size()</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/Spec.hpp" line="96" column="34" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="97" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/spec/Spec.hpp" line="23" column="1" bodyfile="include/sgpl/spec/Spec.hpp" bodystart="23" bodyend="99"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1Spec_1a2fd78ec587d2ed22a34d5874c1ba0de8" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>global_jump_table_inclusion_mods</name></member>
+      <member refid="structsgpl_1_1Spec_1a09fd4c86a6d79e4206e2c490195370c8" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>global_matching_t</name></member>
+      <member refid="structsgpl_1_1Spec_1a58e05e7c414a4587b94e257dbd165fbd" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>library_t</name></member>
+      <member refid="structsgpl_1_1Spec_1a90364a24277be0ba298d51370ada3633" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>local_matching_t</name></member>
+      <member refid="structsgpl_1_1Spec_1a45bea2da222f259330e068fc8c5b10fe" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>num_cores</name></member>
+      <member refid="structsgpl_1_1Spec_1aaf76e62fa71cc8ea5d2db2652477bc9b" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>num_fork_requests</name></member>
+      <member refid="structsgpl_1_1Spec_1a6bc1e24b6f5a0cce39b49d7f5ac11cf4" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>num_global_jump_tables</name></member>
+      <member refid="structsgpl_1_1Spec_1a33ed65b7dfcea3d680eefa1bfb4c0050" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>num_registers</name></member>
+      <member refid="structsgpl_1_1Spec_1ad25cb6349996a48f6b4da3c682875aa1" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>peripheral_t</name></member>
+      <member refid="structsgpl_1_1Spec_1a815203e4e0190116d3207425adc60ff9" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>switch_steps</name></member>
+      <member refid="structsgpl_1_1Spec_1ac40e8b91092bf0c3209800f7f971cf9a" prot="public" virt="non-virtual"><scope>sgpl::Spec</scope><name>tag_t</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

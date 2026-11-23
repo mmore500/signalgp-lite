@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1Increment" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::Increment</compoundname>
+    <includes refid="Increment_8hpp" local="no">Increment.hpp</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structsgpl_1_1Increment_1a4acac872ec9b85fca62970212f938449" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void sgpl::Increment::run</definition>
+        <argsstring>(sgpl::Core&lt; Spec &gt; &amp;core, const sgpl::Instruction&lt; Spec &gt; &amp;inst, const sgpl::Program&lt; Spec &gt; &amp;, typename Spec::peripheral_t &amp;) noexcept</argsstring>
+        <name>run</name>
+        <qualifiedname>sgpl::Increment::run</qualifiedname>
+        <param>
+          <type><ref refid="classsgpl_1_1Core" kindref="compound">sgpl::Core</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>core</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <param>
+          <type>typename Spec::peripheral_t &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/Increment.hpp" line="24" column="15" bodyfile="include/sgpl/operations/unary/Increment.hpp" bodystart="24" bodyend="31"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1Increment_1aa974182c02ce1a0ef397deeae73b8f6d" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::Increment::name</definition>
+        <argsstring>()</argsstring>
+        <name>name</name>
+        <qualifiedname>sgpl::Increment::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/Increment.hpp" line="33" column="22" bodyfile="include/sgpl/operations/unary/Increment.hpp" bodystart="33" bodyend="33"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1Increment_1a35192195774db8fe052081b2995f61e6" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::Increment::prevalence</definition>
+        <argsstring>()</argsstring>
+        <name>prevalence</name>
+        <qualifiedname>sgpl::Increment::prevalence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/Increment.hpp" line="35" column="17" bodyfile="include/sgpl/operations/unary/Increment.hpp" bodystart="35" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1Increment_1a5a4bfb3ab999eb3b262f592545d528e3" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::Increment::descriptors</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;inst)</argsstring>
+        <name>descriptors</name>
+        <qualifiedname>sgpl::Increment::descriptors</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/Increment.hpp" line="38" column="15" bodyfile="include/sgpl/operations/unary/Increment.hpp" bodystart="38" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1Increment_1ac89c63ceadd7024dd5dcd7368bf997d1" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>std::set&lt; std::string &gt;</type>
+        <definition>static std::set&lt; std::string &gt; sgpl::Increment::categories</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;)</argsstring>
+        <name>categories</name>
+        <qualifiedname>sgpl::Increment::categories</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/Increment.hpp" line="47" column="19" bodyfile="include/sgpl/operations/unary/Increment.hpp" bodystart="47" bodyend="53"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Takes <computeroutput>reg[arg_0]</computeroutput>, increments it by one, and stores the result in <computeroutput>reg[arg_0]</computeroutput>. </para>
+    </detaileddescription>
+    <location file="include/sgpl/operations/unary/Increment.hpp" line="21" column="1" bodyfile="include/sgpl/operations/unary/Increment.hpp" bodystart="21" bodyend="55"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1Increment_1ac89c63ceadd7024dd5dcd7368bf997d1" prot="public" virt="non-virtual"><scope>sgpl::Increment</scope><name>categories</name></member>
+      <member refid="structsgpl_1_1Increment_1a5a4bfb3ab999eb3b262f592545d528e3" prot="public" virt="non-virtual"><scope>sgpl::Increment</scope><name>descriptors</name></member>
+      <member refid="structsgpl_1_1Increment_1aa974182c02ce1a0ef397deeae73b8f6d" prot="public" virt="non-virtual"><scope>sgpl::Increment</scope><name>name</name></member>
+      <member refid="structsgpl_1_1Increment_1a35192195774db8fe052081b2995f61e6" prot="public" virt="non-virtual"><scope>sgpl::Increment</scope><name>prevalence</name></member>
+      <member refid="structsgpl_1_1Increment_1a4acac872ec9b85fca62970212f938449" prot="public" virt="non-virtual"><scope>sgpl::Increment</scope><name>run</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

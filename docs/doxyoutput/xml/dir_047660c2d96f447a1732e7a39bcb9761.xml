@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_047660c2d96f447a1732e7a39bcb9761" kind="dir">
+    <compoundname>include/sgpl/operations/actions</compoundname>
+    <innerfile refid="actions_8hpp">actions.hpp</innerfile>
+    <innerfile refid="ForkIf_8hpp">ForkIf.hpp</innerfile>
+    <innerfile refid="Nop_8hpp">Nop.hpp</innerfile>
+    <innerfile refid="TerminateIf_8hpp">TerminateIf.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/operations/actions/"/>
+  </compounddef>
+</doxygen>

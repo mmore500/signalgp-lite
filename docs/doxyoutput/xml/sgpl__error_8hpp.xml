@@ -1,0 +1,967 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="sgpl__error_8hpp" kind="file" language="C++">
+    <compoundname>sgpl_error.hpp</compoundname>
+    <includes refid="sgpl__always__assert_8hpp" local="yes">sgpl_always_assert.hpp</includes>
+    <includedby refid="OpLookup_8hpp" local="yes">include/sgpl/library/OpLookup.hpp</includedby>
+    <includedby refid="Program_8hpp" local="yes">include/sgpl/program/Program.hpp</includedby>
+    <includedby refid="load__program_8hpp" local="yes">include/sgpl/program/load_program.hpp</includedby>
+    <incdepgraph>
+      <node id="5">
+        <label>../../../third-party/conduit/include/uitsl/meta/fwd_or_cast.hpp</label>
+      </node>
+      <node id="6">
+        <label>../../../third-party/conduit/include/uitsl/meta/is_streamable.hpp</label>
+      </node>
+      <node id="7">
+        <label>../../../third-party/conduit/include/uitsl/utility/SetSeparator.hpp</label>
+      </node>
+      <node id="8">
+        <label>SGPL_STRINGIFY.hpp</label>
+        <link refid="SGPL__STRINGIFY_8hpp_source"/>
+      </node>
+      <node id="2">
+        <label>sgpl_always_assert.hpp</label>
+        <link refid="sgpl__always__assert_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/debug/sgpl_error.hpp</label>
+        <link refid="sgpl__error_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>cstdlib</label>
+      </node>
+      <node id="4">
+        <label>iostream</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="17">
+        <label>include/sgpl/algorithm/advance_core.hpp</label>
+        <link refid="advance__core_8hpp_source"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>include/sgpl/algorithm/execute_core.hpp</label>
+        <link refid="execute__core_8hpp_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>include/sgpl/algorithm/execute_core_cycles.hpp</label>
+        <link refid="execute__core__cycles_8hpp_source"/>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>include/sgpl/algorithm/execute_core_slice.hpp</label>
+        <link refid="execute__core__slice_8hpp_source"/>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>include/sgpl/algorithm/execute_cpu.hpp</label>
+        <link refid="execute__cpu_8hpp_source"/>
+      </node>
+      <node id="9">
+        <label>include/sgpl/algorithm/execute_cpu_n_cycles.hpp</label>
+        <link refid="execute__cpu__n__cycles_8hpp_source"/>
+      </node>
+      <node id="10">
+        <label>include/sgpl/algorithm/execute_cpu_n_slices.hpp</label>
+        <link refid="execute__cpu__n__slices_8hpp_source"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>include/sgpl/algorithm/module_indel_copy.hpp</label>
+        <link refid="module__indel__copy_8hpp_source"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/debug/sgpl_error.hpp</label>
+        <link refid="sgpl__error_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="99" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>include/sgpl/hardware/Core.hpp</label>
+        <link refid="Core_8hpp_source"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="67" relation="include">
+        </childnode>
+        <childnode refid="69" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+        <childnode refid="73" relation="include">
+        </childnode>
+        <childnode refid="74" relation="include">
+        </childnode>
+        <childnode refid="75" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+        <childnode refid="78" relation="include">
+        </childnode>
+        <childnode refid="79" relation="include">
+        </childnode>
+        <childnode refid="80" relation="include">
+        </childnode>
+        <childnode refid="81" relation="include">
+        </childnode>
+        <childnode refid="82" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>include/sgpl/hardware/Cpu.hpp</label>
+        <link refid="Cpu_8hpp_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>include/sgpl/hardware/JumpTable.hpp</label>
+        <link refid="JumpTable_8hpp_source"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>include/sgpl/introspection/count_cores_with_module_idx.hpp</label>
+        <link refid="count__cores__with__module__idx_8hpp_source"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="83">
+        <label>include/sgpl/introspection/count_instructions.hpp</label>
+        <link refid="count__instructions_8hpp_source"/>
+        <childnode refid="84" relation="include">
+        </childnode>
+        <childnode refid="85" relation="include">
+        </childnode>
+      </node>
+      <node id="87">
+        <label>include/sgpl/introspection/count_modules.hpp</label>
+        <link refid="count__modules_8hpp_source"/>
+        <childnode refid="88" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="92" relation="include">
+        </childnode>
+        <childnode refid="91" relation="include">
+        </childnode>
+      </node>
+      <node id="84">
+        <label>include/sgpl/introspection/count_nop_instructions.hpp</label>
+        <link refid="count__nop__instructions_8hpp_source"/>
+      </node>
+      <node id="85">
+        <label>include/sgpl/introspection/count_op_instructions.hpp</label>
+        <link refid="count__op__instructions_8hpp_source"/>
+        <childnode refid="86" relation="include">
+        </childnode>
+      </node>
+      <node id="93">
+        <label>include/sgpl/introspection/enumerate_module_ids.hpp</label>
+        <link refid="enumerate__module__ids_8hpp_source"/>
+      </node>
+      <node id="32">
+        <label>include/sgpl/introspection/get_cur_module_idx.hpp</label>
+        <link refid="get__cur__module__idx_8hpp_source"/>
+        <childnode refid="27" relation="include">
+        </childnode>
+      </node>
+      <node id="89">
+        <label>include/sgpl/introspection/get_module_length.hpp</label>
+        <link refid="get__module__length_8hpp_source"/>
+        <childnode refid="90" relation="include">
+        </childnode>
+        <childnode refid="92" relation="include">
+        </childnode>
+      </node>
+      <node id="88">
+        <label>include/sgpl/introspection/get_module_pos.hpp</label>
+        <link refid="get__module__pos_8hpp_source"/>
+        <childnode refid="89" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="90" relation="include">
+        </childnode>
+        <childnode refid="92" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>include/sgpl/introspection/get_module_regulator.hpp</label>
+        <link refid="get__module__regulator_8hpp_source"/>
+        <childnode refid="30" relation="include">
+        </childnode>
+      </node>
+      <node id="94">
+        <label>include/sgpl/introspection/get_module_tag.hpp</label>
+        <link refid="get__module__tag_8hpp_source"/>
+      </node>
+      <node id="90">
+        <label>include/sgpl/introspection/make_module_mask.hpp</label>
+        <link refid="make__module__mask_8hpp_source"/>
+        <childnode refid="91" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>include/sgpl/introspection/summarize_module_expression.hpp</label>
+        <link refid="summarize__module__expression_8hpp_source"/>
+      </node>
+      <node id="30">
+        <label>include/sgpl/introspection/summarize_module_regulation.hpp</label>
+        <link refid="summarize__module__regulation_8hpp_source"/>
+      </node>
+      <node id="3">
+        <label>include/sgpl/library/OpLibrary.hpp</label>
+        <link refid="OpLibrary_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>include/sgpl/library/OpLibraryCoupler.hpp</label>
+        <link refid="OpLibraryCoupler_8hpp_source"/>
+      </node>
+      <node id="2">
+        <label>include/sgpl/library/OpLookup.hpp</label>
+        <link refid="OpLookup_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>include/sgpl/library/prefab/ArithmeticOpLibrary.hpp</label>
+        <link refid="ArithmeticOpLibrary_8hpp_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>include/sgpl/library/prefab/CompleteOpLibrary.hpp</label>
+        <link refid="CompleteOpLibrary_8hpp_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>include/sgpl/library/prefab/ControlFlowOpLibrary.hpp</label>
+        <link refid="ControlFlowOpLibrary_8hpp_source"/>
+      </node>
+      <node id="13">
+        <label>include/sgpl/library/prefab/NopOpLibrary.hpp</label>
+        <link refid="NopOpLibrary_8hpp_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>include/sgpl/library/prefab/SansLocalRegulationOpLibrary.hpp</label>
+        <link refid="SansLocalRegulationOpLibrary_8hpp_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>include/sgpl/library/prefab/SansRegulationOpLibrary.hpp</label>
+        <link refid="SansRegulationOpLibrary_8hpp_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>include/sgpl/library/prefab/prefab.hpp</label>
+        <link refid="prefab_8hpp_source"/>
+      </node>
+      <node id="95">
+        <label>include/sgpl/morph/nop_out_instruction_category.hpp</label>
+        <link refid="nop__out__instruction__category_8hpp_source"/>
+      </node>
+      <node id="96">
+        <label>include/sgpl/morph/nop_out_instructions.hpp</label>
+        <link refid="nop__out__instructions_8hpp_source"/>
+        <childnode refid="92" relation="include">
+        </childnode>
+        <childnode refid="91" relation="include">
+        </childnode>
+      </node>
+      <node id="92">
+        <label>include/sgpl/morph/nop_out_module.hpp</label>
+        <link refid="nop__out__module_8hpp_source"/>
+      </node>
+      <node id="91">
+        <label>include/sgpl/morph/nop_out_modules.hpp</label>
+        <link refid="nop__out__modules_8hpp_source"/>
+      </node>
+      <node id="86">
+        <label>include/sgpl/morph/nop_out_nth_op.hpp</label>
+        <link refid="nop__out__nth__op_8hpp_source"/>
+      </node>
+      <node id="23">
+        <label>include/sgpl/mutate/mutate_copy.hpp</label>
+        <link refid="mutate__copy_8hpp_source"/>
+      </node>
+      <node id="97">
+        <label>include/sgpl/mutate/point_mutate.hpp</label>
+        <link refid="point__mutate_8hpp_source"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>include/sgpl/mutate/sequence_mutate_copy.hpp</label>
+        <link refid="sequence__mutate__copy_8hpp_source"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="98">
+        <label>include/sgpl/mutate/transpose_invert_mutate.hpp</label>
+        <link refid="transpose__invert__mutate_8hpp_source"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>include/sgpl/operations/actions/ForkIf.hpp</label>
+        <link refid="ForkIf_8hpp_source"/>
+        <childnode refid="34" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>include/sgpl/operations/actions/Nop.hpp</label>
+        <link refid="Nop_8hpp_source"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>include/sgpl/operations/actions/TerminateIf.hpp</label>
+        <link refid="TerminateIf_8hpp_source"/>
+        <childnode refid="34" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>include/sgpl/operations/actions/actions.hpp</label>
+        <link refid="actions_8hpp_source"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>include/sgpl/operations/binary/Add.hpp</label>
+        <link refid="Add_8hpp_source"/>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>include/sgpl/operations/binary/Divide.hpp</label>
+        <link refid="Divide_8hpp_source"/>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>include/sgpl/operations/binary/Modulo.hpp</label>
+        <link refid="Modulo_8hpp_source"/>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>include/sgpl/operations/binary/Multiply.hpp</label>
+        <link refid="Multiply_8hpp_source"/>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>include/sgpl/operations/binary/Subtract.hpp</label>
+        <link refid="Subtract_8hpp_source"/>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>include/sgpl/operations/binary/binary.hpp</label>
+        <link refid="binary_8hpp_source"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>include/sgpl/operations/bitwise/BitwiseAnd.hpp</label>
+        <link refid="BitwiseAnd_8hpp_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>include/sgpl/operations/bitwise/BitwiseNot.hpp</label>
+        <link refid="BitwiseNot_8hpp_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>include/sgpl/operations/bitwise/BitwiseOr.hpp</label>
+        <link refid="BitwiseOr_8hpp_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>include/sgpl/operations/bitwise/BitwiseShift.hpp</label>
+        <link refid="BitwiseShift_8hpp_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>include/sgpl/operations/bitwise/BitwiseXor.hpp</label>
+        <link refid="BitwiseXor_8hpp_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>include/sgpl/operations/bitwise/CountOnes.hpp</label>
+        <link refid="CountOnes_8hpp_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>include/sgpl/operations/bitwise/RandomFill.hpp</label>
+        <link refid="RandomFill_8hpp_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>include/sgpl/operations/bitwise/bitwise.hpp</label>
+        <link refid="bitwise_8hpp_source"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>include/sgpl/operations/comparison/Equal.hpp</label>
+        <link refid="Equal_8hpp_source"/>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>include/sgpl/operations/comparison/GreaterThan.hpp</label>
+        <link refid="GreaterThan_8hpp_source"/>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>include/sgpl/operations/comparison/LessThan.hpp</label>
+        <link refid="LessThan_8hpp_source"/>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>include/sgpl/operations/comparison/LogicalAnd.hpp</label>
+        <link refid="LogicalAnd_8hpp_source"/>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>include/sgpl/operations/comparison/LogicalOr.hpp</label>
+        <link refid="LogicalOr_8hpp_source"/>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="58">
+        <label>include/sgpl/operations/comparison/NotEqual.hpp</label>
+        <link refid="NotEqual_8hpp_source"/>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>include/sgpl/operations/comparison/comparison.hpp</label>
+        <link refid="comparison_8hpp_source"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>include/sgpl/operations/flow_global/Anchor.hpp</label>
+        <link refid="flow__global_2Anchor_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="61">
+        <label>include/sgpl/operations/flow_global/JumpIf.hpp</label>
+        <link refid="flow__global_2JumpIf_8hpp_source"/>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="62">
+        <label>include/sgpl/operations/flow_global/JumpIfNot.hpp</label>
+        <link refid="flow__global_2JumpIfNot_8hpp_source"/>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="63">
+        <label>include/sgpl/operations/flow_global/RegulatorAdj.hpp</label>
+        <link refid="flow__global_2RegulatorAdj_8hpp_source"/>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="64">
+        <label>include/sgpl/operations/flow_global/RegulatorDecay.hpp</label>
+        <link refid="flow__global_2RegulatorDecay_8hpp_source"/>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="65">
+        <label>include/sgpl/operations/flow_global/RegulatorGet.hpp</label>
+        <link refid="flow__global_2RegulatorGet_8hpp_source"/>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="66">
+        <label>include/sgpl/operations/flow_global/RegulatorSet.hpp</label>
+        <link refid="flow__global_2RegulatorSet_8hpp_source"/>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="60">
+        <label>include/sgpl/operations/flow_global/flow_global.hpp</label>
+        <link refid="flow__global_8hpp_source"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="67">
+        <label>include/sgpl/operations/flow_local/Anchor.hpp</label>
+        <link refid="flow__local_2Anchor_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="68" relation="include">
+        </childnode>
+      </node>
+      <node id="69">
+        <label>include/sgpl/operations/flow_local/JumpIf.hpp</label>
+        <link refid="flow__local_2JumpIf_8hpp_source"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+      </node>
+      <node id="70">
+        <label>include/sgpl/operations/flow_local/JumpIfNot.hpp</label>
+        <link refid="flow__local_2JumpIfNot_8hpp_source"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+      </node>
+      <node id="71">
+        <label>include/sgpl/operations/flow_local/RegulatorAdj.hpp</label>
+        <link refid="flow__local_2RegulatorAdj_8hpp_source"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+      </node>
+      <node id="72">
+        <label>include/sgpl/operations/flow_local/RegulatorDecay.hpp</label>
+        <link refid="flow__local_2RegulatorDecay_8hpp_source"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+      </node>
+      <node id="73">
+        <label>include/sgpl/operations/flow_local/RegulatorGet.hpp</label>
+        <link refid="flow__local_2RegulatorGet_8hpp_source"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+      </node>
+      <node id="74">
+        <label>include/sgpl/operations/flow_local/RegulatorSet.hpp</label>
+        <link refid="flow__local_2RegulatorSet_8hpp_source"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+      </node>
+      <node id="68">
+        <label>include/sgpl/operations/flow_local/flow_local.hpp</label>
+        <link refid="flow__local_8hpp_source"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>include/sgpl/operations/operations.hpp</label>
+        <link refid="operations_8hpp_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="75">
+        <label>include/sgpl/operations/unary/Decrement.hpp</label>
+        <link refid="Decrement_8hpp_source"/>
+        <childnode refid="76" relation="include">
+        </childnode>
+      </node>
+      <node id="77">
+        <label>include/sgpl/operations/unary/Increment.hpp</label>
+        <link refid="Increment_8hpp_source"/>
+        <childnode refid="76" relation="include">
+        </childnode>
+      </node>
+      <node id="78">
+        <label>include/sgpl/operations/unary/Negate.hpp</label>
+        <link refid="Negate_8hpp_source"/>
+        <childnode refid="76" relation="include">
+        </childnode>
+      </node>
+      <node id="79">
+        <label>include/sgpl/operations/unary/Not.hpp</label>
+        <link refid="Not_8hpp_source"/>
+        <childnode refid="76" relation="include">
+        </childnode>
+      </node>
+      <node id="80">
+        <label>include/sgpl/operations/unary/RandomBool.hpp</label>
+        <link refid="RandomBool_8hpp_source"/>
+        <childnode refid="76" relation="include">
+        </childnode>
+      </node>
+      <node id="81">
+        <label>include/sgpl/operations/unary/RandomDraw.hpp</label>
+        <link refid="RandomDraw_8hpp_source"/>
+        <childnode refid="76" relation="include">
+        </childnode>
+      </node>
+      <node id="82">
+        <label>include/sgpl/operations/unary/Terminal.hpp</label>
+        <link refid="Terminal_8hpp_source"/>
+        <childnode refid="76" relation="include">
+        </childnode>
+      </node>
+      <node id="76">
+        <label>include/sgpl/operations/unary/unary.hpp</label>
+        <link refid="unary_8hpp_source"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>include/sgpl/program/Program.hpp</label>
+        <link refid="Program_8hpp_source"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="83" relation="include">
+        </childnode>
+        <childnode refid="87" relation="include">
+        </childnode>
+        <childnode refid="84" relation="include">
+        </childnode>
+        <childnode refid="85" relation="include">
+        </childnode>
+        <childnode refid="93" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="89" relation="include">
+        </childnode>
+        <childnode refid="88" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="94" relation="include">
+        </childnode>
+        <childnode refid="90" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="96" relation="include">
+        </childnode>
+        <childnode refid="92" relation="include">
+        </childnode>
+        <childnode refid="91" relation="include">
+        </childnode>
+        <childnode refid="86" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="97" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="98" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="67" relation="include">
+        </childnode>
+        <childnode refid="69" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+        <childnode refid="73" relation="include">
+        </childnode>
+        <childnode refid="74" relation="include">
+        </childnode>
+        <childnode refid="75" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+        <childnode refid="78" relation="include">
+        </childnode>
+        <childnode refid="79" relation="include">
+        </childnode>
+        <childnode refid="80" relation="include">
+        </childnode>
+        <childnode refid="81" relation="include">
+        </childnode>
+        <childnode refid="82" relation="include">
+        </childnode>
+        <childnode refid="99" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+      </node>
+      <node id="99">
+        <label>include/sgpl/program/load_program.hpp</label>
+        <link refid="load__program_8hpp_source"/>
+      </node>
+      <node id="8">
+        <label>include/sgpl/spec/Spec.hpp</label>
+        <link refid="Spec_8hpp_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>include/sgpl/utility/count_operation_random_touches.hpp</label>
+        <link refid="count__operation__random__touches_8hpp_source"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="sgpl__error_8hpp_1afa37cac1a659229a07de5033f3fc05c0" prot="public" static="no">
+        <name>SGPL_DEBUG_SGPL_ERROR_HPP_INCLUDE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/debug/sgpl_error.hpp" line="3" column="9" bodyfile="include/sgpl/debug/sgpl_error.hpp" bodystart="3" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="sgpl__error_8hpp_1a76f2193ed3f79381ea611e2c3d82532f" prot="public" static="no">
+        <name>sgpl_error</name>
+        <param><defname>...</defname></param>
+        <initializer>sgpl_always_assert(0 &amp;&amp; &quot;unreachable&quot;, __VA_ARGS__)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/debug/sgpl_error.hpp" line="8" column="9" bodyfile="include/sgpl/debug/sgpl_error.hpp" bodystart="8" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SGPL_DEBUG_SGPL_ERROR_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SGPL_DEBUG_SGPL_ERROR_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;sgpl_always_assert.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>NDEBUG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>sgpl_error(...)<sp/>sgpl_always_assert(0<sp/>&amp;&amp;<sp/>&quot;unreachable&quot;,<sp/>__VA_ARGS__)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>sgpl_error(...)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>NDEBUG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>SGPL_DEBUG_SGPL_ERROR_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="include/sgpl/debug/sgpl_error.hpp"/>
+  </compounddef>
+</doxygen>

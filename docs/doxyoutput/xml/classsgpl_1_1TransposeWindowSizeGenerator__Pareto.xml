@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1TransposeWindowSizeGenerator__Pareto" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::TransposeWindowSizeGenerator_Pareto</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1ad7012f0de1331dc0bb2cc763d7e39326" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float sgpl::TransposeWindowSizeGenerator_Pareto::pareto_shape</definition>
+        <argsstring></argsstring>
+        <name>pareto_shape</name>
+        <qualifiedname>sgpl::TransposeWindowSizeGenerator_Pareto::pareto_shape</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" line="15" column="9" bodyfile="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a6012a1d0a2236b9e0f700cad98675a50" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float sgpl::TransposeWindowSizeGenerator_Pareto::pareto_scale</definition>
+        <argsstring></argsstring>
+        <name>pareto_scale</name>
+        <qualifiedname>sgpl::TransposeWindowSizeGenerator_Pareto::pareto_scale</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" line="16" column="9" bodyfile="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" bodystart="16" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1aeacf8cca3674b121354eb580f156bb93" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::TransposeWindowSizeGenerator_Pareto::TransposeWindowSizeGenerator_Pareto</definition>
+        <argsstring>(const float pareto_shape_, const float pareto_scale_)</argsstring>
+        <name>TransposeWindowSizeGenerator_Pareto</name>
+        <qualifiedname>sgpl::TransposeWindowSizeGenerator_Pareto::TransposeWindowSizeGenerator_Pareto</qualifiedname>
+        <param>
+          <type>const float</type>
+          <declname>pareto_shape_</declname>
+        </param>
+        <param>
+          <type>const float</type>
+          <declname>pareto_scale_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" line="20" column="3" bodyfile="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" bodystart="20" bodyend="25"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a8789502e28987da77a96d2a0f3579d4d" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Config</type>
+            <defval>sgpl::StarterConfig</defval>
+          </param>
+        </templateparamlist>
+        <type></type>
+        <definition>sgpl::TransposeWindowSizeGenerator_Pareto::TransposeWindowSizeGenerator_Pareto</definition>
+        <argsstring>(const Config &amp;cfg={})</argsstring>
+        <name>TransposeWindowSizeGenerator_Pareto</name>
+        <qualifiedname>sgpl::TransposeWindowSizeGenerator_Pareto::TransposeWindowSizeGenerator_Pareto</qualifiedname>
+        <param>
+          <type>const Config &amp;</type>
+          <declname>cfg</declname>
+          <defval>{}</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" line="28" column="12" bodyfile="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" bodystart="28" bodyend="34"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a9ef1a021891216c5d57d8b4452545028" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::TransposeWindowSizeGenerator_Pareto::TransposeWindowSizeGenerator_Pareto</definition>
+        <argsstring>()</argsstring>
+        <name>TransposeWindowSizeGenerator_Pareto</name>
+        <qualifiedname>sgpl::TransposeWindowSizeGenerator_Pareto::TransposeWindowSizeGenerator_Pareto</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" line="36" column="3" bodyfile="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" bodystart="36" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1af3148657009577939ff0491f178da005" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int sgpl::TransposeWindowSizeGenerator_Pareto::operator()</definition>
+        <argsstring>(const size_t genome_length) const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>sgpl::TransposeWindowSizeGenerator_Pareto::operator()</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>genome_length</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" line="40" column="7" bodyfile="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" bodystart="40" bodyend="49"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" line="13" column="1" bodyfile="include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp" bodystart="13" bodyend="51"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1af3148657009577939ff0491f178da005" prot="public" virt="non-virtual"><scope>sgpl::TransposeWindowSizeGenerator_Pareto</scope><name>operator()</name></member>
+      <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a6012a1d0a2236b9e0f700cad98675a50" prot="private" virt="non-virtual"><scope>sgpl::TransposeWindowSizeGenerator_Pareto</scope><name>pareto_scale</name></member>
+      <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1ad7012f0de1331dc0bb2cc763d7e39326" prot="private" virt="non-virtual"><scope>sgpl::TransposeWindowSizeGenerator_Pareto</scope><name>pareto_shape</name></member>
+      <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1aeacf8cca3674b121354eb580f156bb93" prot="public" virt="non-virtual"><scope>sgpl::TransposeWindowSizeGenerator_Pareto</scope><name>TransposeWindowSizeGenerator_Pareto</name></member>
+      <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a8789502e28987da77a96d2a0f3579d4d" prot="public" virt="non-virtual"><scope>sgpl::TransposeWindowSizeGenerator_Pareto</scope><name>TransposeWindowSizeGenerator_Pareto</name></member>
+      <member refid="classsgpl_1_1TransposeWindowSizeGenerator__Pareto_1a9ef1a021891216c5d57d8b4452545028" prot="public" virt="non-virtual"><scope>sgpl::TransposeWindowSizeGenerator_Pareto</scope><name>TransposeWindowSizeGenerator_Pareto</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

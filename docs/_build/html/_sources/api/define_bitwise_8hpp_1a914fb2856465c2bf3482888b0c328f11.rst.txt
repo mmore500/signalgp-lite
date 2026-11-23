@@ -1,0 +1,14 @@
+.. _exhale_define_bitwise_8hpp_1a914fb2856465c2bf3482888b0c328f11:
+
+Define SGPL_OPERATIONS_BITWISE_BITWISE_HPP_INCLUDE
+==================================================
+
+- Defined in :ref:`file_include_sgpl_operations_bitwise_bitwise.hpp`
+
+
+Define Documentation
+--------------------
+
+
+.. doxygendefine:: SGPL_OPERATIONS_BITWISE_BITWISE_HPP_INCLUDE
+   :project: Matthew Andres Moreno

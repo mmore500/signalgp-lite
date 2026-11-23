@@ -1,0 +1,439 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="module__indel__copy_8hpp" kind="file" language="C++">
+    <compoundname>module_indel_copy.hpp</compoundname>
+    <includes local="no">cmath</includes>
+    <includes local="no">limits</includes>
+    <includes local="no">tuple</includes>
+    <includes local="no">utility</includes>
+    <includes refid="GlobalAnchorIterator_8hpp" local="yes">../program/GlobalAnchorIterator.hpp</includes>
+    <includes refid="Program_8hpp" local="yes">../program/Program.hpp</includes>
+    <includes refid="InstRangeCopier__Default_8hpp" local="yes">../spec/InstRangeCopier_Default.hpp</includes>
+    <includes refid="random__sign_8hpp" local="yes">../utility/random_sign.hpp</includes>
+    <includes refid="ThreadLocalRandom_8hpp" local="yes">../utility/ThreadLocalRandom.hpp</includes>
+    <includedby refid="sequence__mutate__copy_8hpp" local="yes">include/sgpl/mutate/sequence_mutate_copy.hpp</includedby>
+    <incdepgraph>
+      <node id="30">
+        <label>../../../third-party/cereal/include/cereal/archives/binary.hpp</label>
+      </node>
+      <node id="16">
+        <label>../../../third-party/cereal/include/cereal/archives/json.hpp</label>
+      </node>
+      <node id="17">
+        <label>../../../third-party/cereal/include/cereal/cereal.hpp</label>
+      </node>
+      <node id="18">
+        <label>../../../third-party/cereal/include/cereal/types/array.hpp</label>
+      </node>
+      <node id="19">
+        <label>../../../third-party/cereal/include/cereal/types/map.hpp</label>
+      </node>
+      <node id="20">
+        <label>../../../third-party/cereal/include/cereal/types/string.hpp</label>
+      </node>
+      <node id="31">
+        <label>../../../third-party/cereal/include/cereal/types/vector.hpp</label>
+      </node>
+      <node id="48">
+        <label>../../../third-party/conduit/include/uit_emp/config/config.hpp</label>
+      </node>
+      <node id="32">
+        <label>../../../third-party/conduit/include/uit_emp/datastructs/hash_utils.hpp</label>
+      </node>
+      <node id="22">
+        <label>../../../third-party/conduit/include/uit_emp/math/Random.hpp</label>
+      </node>
+      <node id="21">
+        <label>../../../third-party/conduit/include/uit_emp/math/math.hpp</label>
+      </node>
+      <node id="33">
+        <label>../../../third-party/conduit/include/uit_emp/polyfill/span.hpp</label>
+      </node>
+      <node id="50">
+        <label>../../../third-party/conduit/include/uit_emp/vendorization/pop_macros.hh</label>
+      </node>
+      <node id="49">
+        <label>../../../third-party/conduit/include/uit_emp/vendorization/push_macros.hh</label>
+      </node>
+      <node id="23">
+        <label>../../../third-party/conduit/include/uitsl/math/shift_mod.hpp</label>
+      </node>
+      <node id="41">
+        <label>../../../third-party/conduit/include/uitsl/meta/fwd_or_cast.hpp</label>
+      </node>
+      <node id="42">
+        <label>../../../third-party/conduit/include/uitsl/meta/is_streamable.hpp</label>
+      </node>
+      <node id="34">
+        <label>../../../third-party/conduit/include/uitsl/polyfill/filesystem.hpp</label>
+      </node>
+      <node id="43">
+        <label>../../../third-party/conduit/include/uitsl/utility/SetSeparator.hpp</label>
+      </node>
+      <node id="1">
+        <label>include/sgpl/algorithm/module_indel_copy.hpp</label>
+        <link refid="module__indel__copy_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>../algorithm/mutate_bits.hpp</label>
+        <link refid="mutate__bits_8hpp_source"/>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>SGPL_STRINGIFY.hpp</label>
+        <link refid="SGPL__STRINGIFY_8hpp_source"/>
+      </node>
+      <node id="38">
+        <label>sgpl_always_assert.hpp</label>
+        <link refid="sgpl__always__assert_8hpp_source"/>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>../debug/sgpl_error.hpp</label>
+        <link refid="sgpl__error_8hpp_source"/>
+        <childnode refid="38" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>../program/GlobalAnchorIterator.hpp</label>
+        <link refid="GlobalAnchorIterator_8hpp_source"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>Instruction.hpp</label>
+        <link refid="Instruction_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>OpCodeRectifier.hpp</label>
+        <link refid="OpCodeRectifier_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>../program/Program.hpp</label>
+        <link refid="Program_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>../spec/InstRangeCopier_Default.hpp</label>
+        <link refid="InstRangeCopier__Default_8hpp_source"/>
+        <childnode refid="46" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>InstRangeCopier_Perfect.hpp</label>
+        <link refid="InstRangeCopier__Perfect_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>StarterConfig.hpp</label>
+        <link refid="StarterConfig_8hpp_source"/>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>../utility/ThreadLocalRandom.hpp</label>
+        <link refid="ThreadLocalRandom_8hpp_source"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>../utility/random_sign.hpp</label>
+        <link refid="random__sign_8hpp_source"/>
+        <childnode refid="36" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>algorithm</label>
+      </node>
+      <node id="11">
+        <label>array</label>
+      </node>
+      <node id="25">
+        <label>cassert</label>
+      </node>
+      <node id="2">
+        <label>cmath</label>
+      </node>
+      <node id="12">
+        <label>cstddef</label>
+      </node>
+      <node id="39">
+        <label>cstdlib</label>
+      </node>
+      <node id="28">
+        <label>fstream</label>
+      </node>
+      <node id="40">
+        <label>iostream</label>
+      </node>
+      <node id="7">
+        <label>iterator</label>
+      </node>
+      <node id="3">
+        <label>limits</label>
+      </node>
+      <node id="13">
+        <label>map</label>
+      </node>
+      <node id="26">
+        <label>numeric</label>
+      </node>
+      <node id="14">
+        <label>set</label>
+      </node>
+      <node id="29">
+        <label>sstream</label>
+      </node>
+      <node id="15">
+        <label>string</label>
+      </node>
+      <node id="4">
+        <label>tuple</label>
+      </node>
+      <node id="5">
+        <label>utility</label>
+      </node>
+      <node id="8">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="1">
+        <label>include/sgpl/algorithm/module_indel_copy.hpp</label>
+        <link refid="module__indel__copy_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>include/sgpl/mutate/mutate_copy.hpp</label>
+        <link refid="mutate__copy_8hpp_source"/>
+      </node>
+      <node id="2">
+        <label>include/sgpl/mutate/sequence_mutate_copy.hpp</label>
+        <link refid="sequence__mutate__copy_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innernamespace refid="namespacesgpl">sgpl</innernamespace>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="module__indel__copy_8hpp_1ae0dd10aa77c5299188be443e51615d13" prot="public" static="no">
+        <name>SGPL_ALGORITHM_MODULE_INDEL_COPY_HPP_INCLUDE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/algorithm/module_indel_copy.hpp" line="3" column="9" bodyfile="include/sgpl/algorithm/module_indel_copy.hpp" bodystart="3" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SGPL_ALGORITHM_MODULE_INDEL_COPY_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SGPL_ALGORITHM_MODULE_INDEL_COPY_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cmath&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;limits&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;tuple&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;utility&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../program/GlobalAnchorIterator.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../program/Program.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../spec/InstRangeCopier_Default.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../utility/random_sign.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../utility/ThreadLocalRandom.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">sgpl<sp/>{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>@note<sp/>if<sp/>output<sp/>program<sp/>length<sp/>should<sp/>be<sp/>limited,</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>use<sp/>sgpl::CappedOutputIterator</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">template</highlight><highlight class="normal"><sp/>&lt;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>ModuleIt,</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>OutputIt,</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typename</highlight><highlight class="normal"><sp/>InstRangeCopier=sgpl::InstRangeCopier_Default</highlight></codeline>
+<codeline lineno="26"><highlight class="normal">&gt;</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>module_indel_copy(</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/>ModuleIt<sp/>program_begin,<sp/>ModuleIt<sp/>program_end,</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/>OutputIt<sp/>out_iter,</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>p_defect,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>p_defect_is_insertion=0.5f,</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>InstRangeCopier&amp;<sp/>range_copier=InstRangeCopier()</highlight></codeline>
+<codeline lineno="32"><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>cumulative_insertion_deletion{};</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>aft<sp/>(front)<sp/>and<sp/>stern<sp/>(back)<sp/>like<sp/>on<sp/>a<sp/>boat</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>stern_it<sp/>=<sp/>program_begin;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>aft_it<sp/>=<sp/>program_begin;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(program_begin<sp/>!=<sp/>program_end)<sp/></highlight><highlight class="keywordflow">do</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>stern_it<sp/>=<sp/>std::exchange(<sp/>aft_it,<sp/>std::next(aft_it)<sp/>);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cur_module_begin<sp/>=<sp/>stern_it.begin();</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cur_module_end<sp/>=<sp/>aft_it.begin();</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>cur_module_length<sp/>=<sp/>std::distance(</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>cur_module_begin,</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>cur_module_end</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>draw<sp/>number<sp/>of<sp/>module<sp/>copies<sp/>to<sp/>copy<sp/>into<sp/>result</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>do_indel<sp/>=<sp/>sgpl::tlrand.Get().P(<sp/>p_defect<sp/>);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>num_module_copies<sp/>=<sp/>(</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>1<sp/>+<sp/>do_indel<sp/>*<sp/>sgpl::random_sign(<sp/>p_defect_is_insertion<sp/>)</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(do_indel)<sp/>cumulative_insertion_deletion<sp/>+=<sp/>cur_module_length;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>copy<sp/>module<sp/>into<sp/>result<sp/>n<sp/>times</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>i{};<sp/>i<sp/>&lt;<sp/>num_module_copies;<sp/>++i)<sp/>{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>cumulative_insertion_deletion<sp/>+=<sp/>range_copier(</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>cur_module_begin,<sp/>cur_module_end,</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>out_iter</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal"><sp/>(<sp/>aft_it<sp/>!=<sp/>program_end<sp/>);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>cumulative_insertion_deletion;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>sgpl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>SGPL_ALGORITHM_MODULE_INDEL_COPY_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="include/sgpl/algorithm/module_indel_copy.hpp"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_998aacb8af05563977b738cc5c10dcf2" kind="dir">
+    <compoundname>include/sgpl/hardware</compoundname>
+    <innerfile refid="Core_8hpp">Core.hpp</innerfile>
+    <innerfile refid="Cpu_8hpp">Cpu.hpp</innerfile>
+    <innerfile refid="JumpTable_8hpp">JumpTable.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/hardware/"/>
+  </compounddef>
+</doxygen>

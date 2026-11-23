@@ -1,0 +1,289 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1CappedOutputIterator" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::CappedOutputIterator</compoundname>
+    <basecompoundref prot="protected" virt="non-virtual">OutputIterator</basecompoundref>
+    <templateparamlist>
+      <param>
+        <type>typename OutputIterator</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classsgpl_1_1CappedOutputIterator_1a155b88388a9e44f97992c516a7eca79a" prot="private" static="no">
+        <type>OutputIterator</type>
+        <definition>using sgpl::CappedOutputIterator&lt; OutputIterator &gt;::parent_t = OutputIterator</definition>
+        <argsstring></argsstring>
+        <name>parent_t</name>
+        <qualifiedname>sgpl::CappedOutputIterator::parent_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="13" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1CappedOutputIterator_1afd8fdae719ba9ed3b42ddce6176e8651" prot="private" static="no">
+        <type>typename parent_t::container_type::value_type</type>
+        <definition>using sgpl::CappedOutputIterator&lt; OutputIterator &gt;::container_value_type = typename parent_t::container_type::value_type</definition>
+        <argsstring></argsstring>
+        <name>container_value_type</name>
+        <qualifiedname>sgpl::CappedOutputIterator::container_value_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="14" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="14" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classsgpl_1_1CappedOutputIterator_1a91b7adcc10438fd08f566e0a66835e6f" prot="public" static="no">
+        <type>typename parent_t::container_type</type>
+        <definition>using sgpl::CappedOutputIterator&lt; OutputIterator &gt;::container_type = typename parent_t::container_type</definition>
+        <argsstring></argsstring>
+        <name>container_type</name>
+        <qualifiedname>sgpl::CappedOutputIterator::container_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="27" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1CappedOutputIterator_1aad40518f1ae44aa20834508c141a0f7a" prot="public" static="no">
+        <type>typename parent_t::value_type</type>
+        <definition>using sgpl::CappedOutputIterator&lt; OutputIterator &gt;::value_type = typename parent_t::value_type</definition>
+        <argsstring></argsstring>
+        <name>value_type</name>
+        <qualifiedname>sgpl::CappedOutputIterator::value_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="28" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1CappedOutputIterator_1a11467698673bb0d7554bd76d408e529d" prot="public" static="no">
+        <type>typename parent_t::pointer</type>
+        <definition>using sgpl::CappedOutputIterator&lt; OutputIterator &gt;::pointer = typename parent_t::pointer</definition>
+        <argsstring></argsstring>
+        <name>pointer</name>
+        <qualifiedname>sgpl::CappedOutputIterator::pointer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="29" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1CappedOutputIterator_1a378e5e0729ca769917067e7b9c7ba095" prot="public" static="no">
+        <type>typename parent_t::reference</type>
+        <definition>using sgpl::CappedOutputIterator&lt; OutputIterator &gt;::reference = typename parent_t::reference</definition>
+        <argsstring></argsstring>
+        <name>reference</name>
+        <qualifiedname>sgpl::CappedOutputIterator::reference</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="30" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1CappedOutputIterator_1a9fb8ad0fed6ad9737d25ca582da65ea8" prot="public" static="no">
+        <type>std::output_iterator_tag</type>
+        <definition>using sgpl::CappedOutputIterator&lt; OutputIterator &gt;::iterator_category = std::output_iterator_tag</definition>
+        <argsstring></argsstring>
+        <name>iterator_category</name>
+        <qualifiedname>sgpl::CappedOutputIterator::iterator_category</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="31" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1CappedOutputIterator_1a9459bd2ee5f496ff13dfb01aa0a8b085" prot="public" static="no">
+        <type>typename parent_t::difference_type</type>
+        <definition>using sgpl::CappedOutputIterator&lt; OutputIterator &gt;::difference_type = typename parent_t::difference_type</definition>
+        <argsstring></argsstring>
+        <name>difference_type</name>
+        <qualifiedname>sgpl::CappedOutputIterator::difference_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="32" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="32" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1CappedOutputIterator_1ad1377a60ddac85a2a48beeeb4f284207" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::CappedOutputIterator&lt; OutputIterator &gt;::remaining_capacity</definition>
+        <argsstring></argsstring>
+        <name>remaining_capacity</name>
+        <qualifiedname>sgpl::CappedOutputIterator::remaining_capacity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="16" column="10" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="16" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1CappedOutputIterator_1aa856350eb72c51ff9b491350e0ce8afe" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::CappedOutputIterator&lt; OutputIterator &gt;::CappedOutputIterator</definition>
+        <argsstring>(const OutputIterator &amp;out, const size_t cap)</argsstring>
+        <name>CappedOutputIterator</name>
+        <qualifiedname>sgpl::CappedOutputIterator::CappedOutputIterator</qualifiedname>
+        <param>
+          <type>const OutputIterator &amp;</type>
+          <declname>out</declname>
+        </param>
+        <param>
+          <type>const size_t</type>
+          <declname>cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="20" column="3" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="20" bodyend="25"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedOutputIterator_1a110e555857852d21640aae2cc278d74e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>CappedOutputIterator &amp;</type>
+        <definition>CappedOutputIterator &amp; sgpl::CappedOutputIterator&lt; OutputIterator &gt;::operator*</definition>
+        <argsstring>()</argsstring>
+        <name>operator*</name>
+        <qualifiedname>sgpl::CappedOutputIterator::operator*</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="34" column="24" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="34" bodyend="34"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedOutputIterator_1a327112e615cdec7f6f54c583ef10c829" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>CappedOutputIterator &amp;</type>
+        <definition>CappedOutputIterator &amp; sgpl::CappedOutputIterator&lt; OutputIterator &gt;::operator-&gt;</definition>
+        <argsstring>()</argsstring>
+        <name>operator-&gt;</name>
+        <qualifiedname>sgpl::CappedOutputIterator::operator-&gt;</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="36" column="24" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="36" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedOutputIterator_1a092fdde03bd5ca16427e3a65adbd8585" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>CappedOutputIterator &amp;</type>
+        <definition>CappedOutputIterator &amp; sgpl::CappedOutputIterator&lt; OutputIterator &gt;::operator++</definition>
+        <argsstring>()</argsstring>
+        <name>operator++</name>
+        <qualifiedname>sgpl::CappedOutputIterator::operator++</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="38" column="24" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="38" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedOutputIterator_1a7bfd84e6c6c021fb7997859372e7208d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>CappedOutputIterator &amp;</type>
+        <definition>CappedOutputIterator &amp; sgpl::CappedOutputIterator&lt; OutputIterator &gt;::operator++</definition>
+        <argsstring>(int)</argsstring>
+        <name>operator++</name>
+        <qualifiedname>sgpl::CappedOutputIterator::operator++</qualifiedname>
+        <param>
+          <type>int</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="40" column="24" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="40" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedOutputIterator_1a13589c5bfa3c393802c62b635b1c979e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>CappedOutputIterator &amp;</type>
+        <definition>CappedOutputIterator &amp; sgpl::CappedOutputIterator&lt; OutputIterator &gt;::operator=</definition>
+        <argsstring>(const container_value_type &amp;value)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>sgpl::CappedOutputIterator::operator=</qualifiedname>
+        <param>
+          <type>const container_value_type &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="42" column="24" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="42" bodyend="48"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>OutputIterator</label>
+      </node>
+      <node id="1">
+        <label>sgpl::CappedOutputIterator&lt; OutputIterator &gt;</label>
+        <link refid="classsgpl_1_1CappedOutputIterator"/>
+        <childnode refid="2" relation="protected-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>OutputIterator</label>
+      </node>
+      <node id="1">
+        <label>sgpl::CappedOutputIterator&lt; OutputIterator &gt;</label>
+        <link refid="classsgpl_1_1CappedOutputIterator"/>
+        <childnode refid="2" relation="protected-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="include/sgpl/utility/CappedOutputIterator.hpp" line="10" column="1" bodyfile="include/sgpl/utility/CappedOutputIterator.hpp" bodystart="11" bodyend="50"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1CappedOutputIterator_1aa856350eb72c51ff9b491350e0ce8afe" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>CappedOutputIterator</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a91b7adcc10438fd08f566e0a66835e6f" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>container_type</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1afd8fdae719ba9ed3b42ddce6176e8651" prot="private" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>container_value_type</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a9459bd2ee5f496ff13dfb01aa0a8b085" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>difference_type</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a9fb8ad0fed6ad9737d25ca582da65ea8" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>iterator_category</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a110e555857852d21640aae2cc278d74e" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>operator*</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a092fdde03bd5ca16427e3a65adbd8585" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>operator++</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a7bfd84e6c6c021fb7997859372e7208d" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>operator++</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a327112e615cdec7f6f54c583ef10c829" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>operator-&gt;</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a13589c5bfa3c393802c62b635b1c979e" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>operator=</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a155b88388a9e44f97992c516a7eca79a" prot="private" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>parent_t</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a11467698673bb0d7554bd76d408e529d" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>pointer</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1a378e5e0729ca769917067e7b9c7ba095" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>reference</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1ad1377a60ddac85a2a48beeeb4f284207" prot="private" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>remaining_capacity</name></member>
+      <member refid="classsgpl_1_1CappedOutputIterator_1aad40518f1ae44aa20834508c141a0f7a" prot="public" virt="non-virtual"><scope>sgpl::CappedOutputIterator</scope><name>value_type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

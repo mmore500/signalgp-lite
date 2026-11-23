@@ -1,0 +1,14 @@
+.. _exhale_define_Modulo_8hpp_1a0493c72c49582358ec5fc9640184768c:
+
+Define SGPL_OPERATIONS_BINARY_MODULO_HPP_INCLUDE
+================================================
+
+- Defined in :ref:`file_include_sgpl_operations_binary_Modulo.hpp`
+
+
+Define Documentation
+--------------------
+
+
+.. doxygendefine:: SGPL_OPERATIONS_BINARY_MODULO_HPP_INCLUDE
+   :project: Matthew Andres Moreno

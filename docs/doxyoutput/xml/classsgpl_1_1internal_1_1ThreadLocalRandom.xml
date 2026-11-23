@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1internal_1_1ThreadLocalRandom" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::internal::ThreadLocalRandom</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1a1abf08f518c7a2fefc4e8220f872c715" prot="private" static="no" mutable="no">
+        <type>uit_emp::Random</type>
+        <definition>uit_emp::Random sgpl::internal::ThreadLocalRandom::rand</definition>
+        <argsstring></argsstring>
+        <name>rand</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::rand</qualifiedname>
+        <initializer>{ 1 }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="16" column="19" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="16" bodyend="16"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1ab3a7d5e2b228523a7665c1c6e0c536e4" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t sgpl::internal::ThreadLocalRandom::cache</definition>
+        <argsstring></argsstring>
+        <name>cache</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::cache</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="18" column="12" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1a04f24d9b361997f4a7e4285130a87a74" prot="private" static="no" mutable="no">
+        <type>std::byte *</type>
+        <definition>std::byte* sgpl::internal::ThreadLocalRandom::cache_ptr</definition>
+        <argsstring></argsstring>
+        <name>cache_ptr</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::cache_ptr</qualifiedname>
+        <initializer>{
+    reinterpret_cast&lt;std::byte*&gt;( &amp;cache )
+  }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="20" column="13" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="20" bodyend="22"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1ac1d91949555c054bddf9ae8034eb4d58" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::internal::ThreadLocalRandom::cache_pos</definition>
+        <argsstring></argsstring>
+        <name>cache_pos</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::cache_pos</qualifiedname>
+        <initializer>{ sizeof(cache) }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="24" column="10" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="24" bodyend="24"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1a7b4dae476f26c39c0ecf4d265fedff82" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uit_emp::Random &amp;</type>
+        <definition>uit_emp::Random &amp; sgpl::internal::ThreadLocalRandom::Get</definition>
+        <argsstring>()</argsstring>
+        <name>Get</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::Get</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="28" column="19" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="28" bodyend="28"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1a807d6448445b4338f9c7b6fa637c710b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::byte</type>
+        <definition>std::byte sgpl::internal::ThreadLocalRandom::GetByte</definition>
+        <argsstring>()</argsstring>
+        <name>GetByte</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::GetByte</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="30" column="13" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="30" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1a3862896993fe16ee1553f0f0740f316b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::internal::ThreadLocalRandom::Reseed</definition>
+        <argsstring>(const int seed)</argsstring>
+        <name>Reseed</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::Reseed</qualifiedname>
+        <param>
+          <type>const int</type>
+          <declname>seed</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="43" column="8" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="43" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1a4cfd25902967af2dcf91af6cb5c3a1de" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::internal::ThreadLocalRandom::Initialize</definition>
+        <argsstring>(const int seed)</argsstring>
+        <name>Initialize</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::Initialize</qualifiedname>
+        <param>
+          <type>const int</type>
+          <declname>seed</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="54" column="8" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="54" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1internal_1_1ThreadLocalRandom_1add5e7ec9fbf3701319e28e4f6569721a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::internal::ThreadLocalRandom::SeedStochastically</definition>
+        <argsstring>()</argsstring>
+        <name>SeedStochastically</name>
+        <qualifiedname>sgpl::internal::ThreadLocalRandom::SeedStochastically</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="63" column="8" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="63" bodyend="63"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/utility/ThreadLocalRandom.hpp" line="14" column="1" bodyfile="include/sgpl/utility/ThreadLocalRandom.hpp" bodystart="14" bodyend="65"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1ab3a7d5e2b228523a7665c1c6e0c536e4" prot="private" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>cache</name></member>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1ac1d91949555c054bddf9ae8034eb4d58" prot="private" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>cache_pos</name></member>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a04f24d9b361997f4a7e4285130a87a74" prot="private" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>cache_ptr</name></member>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a7b4dae476f26c39c0ecf4d265fedff82" prot="public" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>Get</name></member>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a807d6448445b4338f9c7b6fa637c710b" prot="public" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>GetByte</name></member>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a4cfd25902967af2dcf91af6cb5c3a1de" prot="public" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>Initialize</name></member>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a1abf08f518c7a2fefc4e8220f872c715" prot="private" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>rand</name></member>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1a3862896993fe16ee1553f0f0740f316b" prot="public" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>Reseed</name></member>
+      <member refid="classsgpl_1_1internal_1_1ThreadLocalRandom_1add5e7ec9fbf3701319e28e4f6569721a" prot="public" virt="non-virtual"><scope>sgpl::internal::ThreadLocalRandom</scope><name>SeedStochastically</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

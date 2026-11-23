@@ -1,0 +1,415 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1GlobalAnchorIterator" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::GlobalAnchorIterator</compoundname>
+    <basecompoundref prot="protected" virt="non-virtual">std::vector::const_iterator</basecompoundref>
+    <templateparamlist>
+      <param>
+        <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1ac215cb2f2e60ba87f592c7c2ce6d9117" prot="private" static="no">
+        <type><ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt;</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::inst_t = sgpl::Instruction&lt;Spec&gt;</definition>
+        <argsstring></argsstring>
+        <name>inst_t</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::inst_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="16" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1a5ed9e0dd367afabf95dd5a9a3d81506c" prot="private" static="no">
+        <type>typename Spec::library_t</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::library_t = typename Spec::library_t</definition>
+        <argsstring></argsstring>
+        <name>library_t</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::library_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="17" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1a96759851927391d31f6e156a401852d4" prot="private" static="no">
+        <type>std::vector&lt; <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &gt;</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::container_t = std::vector&lt;sgpl::Instruction&lt;Spec&gt;&gt;</definition>
+        <argsstring></argsstring>
+        <name>container_t</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::container_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="18" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1acecd9c8cc8ad6beb2ea1d264b1d21249" prot="private" static="no">
+        <type>typename container_t::const_iterator</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::parent_t = typename container_t::const_iterator</definition>
+        <argsstring></argsstring>
+        <name>parent_t</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::parent_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="19" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="19" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1a4f0ce4e79c4b9a97076d9cf634e8bf39" prot="public" static="no">
+        <type>inst_t</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::value_type = inst_t</definition>
+        <argsstring></argsstring>
+        <name>value_type</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::value_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="47" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1a80ba622d1e32e92b74c1e6f47968efb4" prot="public" static="no">
+        <type>value_type *</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::pointer = value_type*</definition>
+        <argsstring></argsstring>
+        <name>pointer</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::pointer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="48" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1acd898c38ed6a01d3baef28f3de6fbb8d" prot="public" static="no">
+        <type>value_type &amp;</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::reference = value_type&amp;</definition>
+        <argsstring></argsstring>
+        <name>reference</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::reference</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="49" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1ab0c97985a43f8340e123ce7c25b9eba8" prot="public" static="no">
+        <type>std::forward_iterator_tag</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::iterator_category = std::forward_iterator_tag</definition>
+        <argsstring></argsstring>
+        <name>iterator_category</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::iterator_category</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="50" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GlobalAnchorIterator_1ab98c55f92e2340621f738f30937f4a59" prot="public" static="no">
+        <type>typename parent_t::difference_type</type>
+        <definition>using sgpl::GlobalAnchorIterator&lt; Spec &gt;::difference_type = typename parent_t::difference_type</definition>
+        <argsstring></argsstring>
+        <name>difference_type</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::difference_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="51" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="51" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1GlobalAnchorIterator_1af45da3c39e3c86cb1c7f87acf68cf175" prot="private" static="no" mutable="no">
+        <type>parent_t</type>
+        <definition>parent_t sgpl::GlobalAnchorIterator&lt; Spec &gt;::end_iter</definition>
+        <argsstring></argsstring>
+        <name>end_iter</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::end_iter</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="21" column="12" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="21" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1a11229faa962d3ed2d086b1c7266304c5" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::GlobalAnchorIterator&lt; Spec &gt;::GlobalAnchorIterator</definition>
+        <argsstring>(const parent_t &amp;init, const parent_t &amp;end_iter_)</argsstring>
+        <name>GlobalAnchorIterator</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::GlobalAnchorIterator</qualifiedname>
+        <param>
+          <type>const parent_t &amp;</type>
+          <declname>init</declname>
+        </param>
+        <param>
+          <type>const parent_t &amp;</type>
+          <declname>end_iter_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="23" column="3" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="23" bodyend="28"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1aa55bf4a9512c7ea3dafaa393bc709885" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GlobalAnchorIterator</type>
+        <definition>static GlobalAnchorIterator sgpl::GlobalAnchorIterator&lt; Spec &gt;::make_begin</definition>
+        <argsstring>(const container_t &amp;container)</argsstring>
+        <name>make_begin</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::make_begin</qualifiedname>
+        <param>
+          <type>const container_t &amp;</type>
+          <declname>container</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="33" column="31" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="33" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1ae902737fad4d9e78fa4d87a9e8d442f7" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GlobalAnchorIterator</type>
+        <definition>static GlobalAnchorIterator sgpl::GlobalAnchorIterator&lt; Spec &gt;::make_end</definition>
+        <argsstring>(const container_t &amp;container)</argsstring>
+        <name>make_end</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::make_end</qualifiedname>
+        <param>
+          <type>const container_t &amp;</type>
+          <declname>container</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="40" column="31" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="40" bodyend="45"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1a21dde96747a032d3950076aff37933c7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>const value_type &amp;</type>
+        <definition>const value_type &amp; sgpl::GlobalAnchorIterator&lt; Spec &gt;::operator*</definition>
+        <argsstring>()</argsstring>
+        <name>operator*</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::operator*</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="53" column="20" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="53" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1a5c5967a8c7080c3494a7b0b7ef6a7f53" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>const value_type *</type>
+        <definition>const value_type * sgpl::GlobalAnchorIterator&lt; Spec &gt;::operator-&gt;</definition>
+        <argsstring>()</argsstring>
+        <name>operator-&gt;</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::operator-&gt;</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="55" column="20" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="55" bodyend="55"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1ace1f6fd20b76690e1cc29d31956e5be5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>parent_t</type>
+        <definition>parent_t sgpl::GlobalAnchorIterator&lt; Spec &gt;::begin</definition>
+        <argsstring>() const</argsstring>
+        <name>begin</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="57" column="12" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="57" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1a63e8a12aec84b02cef8f887c5cd425ea" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>parent_t</type>
+        <definition>parent_t sgpl::GlobalAnchorIterator&lt; Spec &gt;::end</definition>
+        <argsstring>() const</argsstring>
+        <name>end</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::end</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="58" column="12" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="58" bodyend="58"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1a38e67a1662f084016e8fa692940fd93f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GlobalAnchorIterator &amp;</type>
+        <definition>GlobalAnchorIterator &amp; sgpl::GlobalAnchorIterator&lt; Spec &gt;::operator++</definition>
+        <argsstring>()</argsstring>
+        <name>operator++</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::operator++</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="60" column="24" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="60" bodyend="78"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1a566039c4d347e7f6a2c7f0335adf1b15" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GlobalAnchorIterator</type>
+        <definition>GlobalAnchorIterator sgpl::GlobalAnchorIterator&lt; Spec &gt;::operator++</definition>
+        <argsstring>(int)</argsstring>
+        <name>operator++</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::operator++</qualifiedname>
+        <param>
+          <type>int</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="80" column="24" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="80" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1a825681cf35f15c3edb71fad52f529f93" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::GlobalAnchorIterator&lt; Spec &gt;::operator==</definition>
+        <argsstring>(const GlobalAnchorIterator &amp;other) const</argsstring>
+        <name>operator==</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::operator==</qualifiedname>
+        <param>
+          <type>const GlobalAnchorIterator &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="86" column="8" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="86" bodyend="88"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1aff2c609e34bacefe8cf2b848f73b2243" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::GlobalAnchorIterator&lt; Spec &gt;::operator!=</definition>
+        <argsstring>(const GlobalAnchorIterator &amp;other) const</argsstring>
+        <name>operator!=</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::operator!=</qualifiedname>
+        <param>
+          <type>const GlobalAnchorIterator &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="90" column="8" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="90" bodyend="92"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GlobalAnchorIterator_1aad2ca67da824ae6cb4ecc1c3efbc9513" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t sgpl::GlobalAnchorIterator&lt; Spec &gt;::CalcDistance</definition>
+        <argsstring>(const parent_t &amp;from) const</argsstring>
+        <name>CalcDistance</name>
+        <qualifiedname>sgpl::GlobalAnchorIterator::CalcDistance</qualifiedname>
+        <param>
+          <type>const parent_t &amp;</type>
+          <declname>from</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="deprecated_1_deprecated000005"><xreftitle>Deprecated</xreftitle><xrefdescription></xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="95" column="10" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="95" bodyend="97"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>sgpl::GlobalAnchorIterator&lt; Spec &gt;</label>
+        <link refid="classsgpl_1_1GlobalAnchorIterator"/>
+        <childnode refid="2" relation="protected-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>std::vector&lt; sgpl::Instruction&lt; Spec &gt; &gt;::const_iterator</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>sgpl::GlobalAnchorIterator&lt; Spec &gt;</label>
+        <link refid="classsgpl_1_1GlobalAnchorIterator"/>
+        <childnode refid="2" relation="protected-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>std::vector&lt; sgpl::Instruction&lt; Spec &gt; &gt;::const_iterator</label>
+      </node>
+    </collaborationgraph>
+    <location file="include/sgpl/program/GlobalAnchorIterator.hpp" line="13" column="1" bodyfile="include/sgpl/program/GlobalAnchorIterator.hpp" bodystart="14" bodyend="100"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1ace1f6fd20b76690e1cc29d31956e5be5" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>begin</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1aad2ca67da824ae6cb4ecc1c3efbc9513" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>CalcDistance</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a96759851927391d31f6e156a401852d4" prot="private" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>container_t</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1ab98c55f92e2340621f738f30937f4a59" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>difference_type</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a63e8a12aec84b02cef8f887c5cd425ea" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>end</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1af45da3c39e3c86cb1c7f87acf68cf175" prot="private" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>end_iter</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a11229faa962d3ed2d086b1c7266304c5" prot="private" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>GlobalAnchorIterator</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1ac215cb2f2e60ba87f592c7c2ce6d9117" prot="private" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>inst_t</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1ab0c97985a43f8340e123ce7c25b9eba8" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>iterator_category</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a5ed9e0dd367afabf95dd5a9a3d81506c" prot="private" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>library_t</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1aa55bf4a9512c7ea3dafaa393bc709885" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>make_begin</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1ae902737fad4d9e78fa4d87a9e8d442f7" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>make_end</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1aff2c609e34bacefe8cf2b848f73b2243" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>operator!=</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a21dde96747a032d3950076aff37933c7" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>operator*</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a38e67a1662f084016e8fa692940fd93f" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>operator++</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a566039c4d347e7f6a2c7f0335adf1b15" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>operator++</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a5c5967a8c7080c3494a7b0b7ef6a7f53" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>operator-&gt;</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a825681cf35f15c3edb71fad52f529f93" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>operator==</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1acecd9c8cc8ad6beb2ea1d264b1d21249" prot="private" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>parent_t</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a80ba622d1e32e92b74c1e6f47968efb4" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>pointer</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1acd898c38ed6a01d3baef28f3de6fbb8d" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>reference</name></member>
+      <member refid="classsgpl_1_1GlobalAnchorIterator_1a4f0ce4e79c4b9a97076d9cf634e8bf39" prot="public" virt="non-virtual"><scope>sgpl::GlobalAnchorIterator</scope><name>value_type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,14 @@
+.. _exhale_function_StarterConfig_8hpp_1aec025e10b394f959e1d0bd9b41d1b783:
+
+Function sgpl::EMP_BUILD_CONFIG
+===============================
+
+- Defined in :ref:`file_include_sgpl_spec_StarterConfig.hpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: sgpl::EMP_BUILD_CONFIG(StarterConfig, GROUP(MUTATION, "MUTATION"), VALUE(SGPL_PROGRAM_SIZE_CAP, size_t, 4096, "What should the upper bound on program size be?"), VALUE(SGPL_POINTMUTATE_BITFLIP_RATE, float, 0.0002f, "What fraction of bits should be flipped?"), GROUP(INDEL_MUTATION, "INDEL MUTATION"), VALUE(SGPL_SEQMUTATE_INST_INDEL_RATE, float, 0.001f, "How often should instruction indel mutations occur?"), VALUE(SGPL_SEQMUTATE_INST_INDEL_FRAC_INSERTIONS, float, 0.5f, "What fraction of instruction indel mutations should be insertions?"), VALUE(SGPL_SEQMUTATE_INST_INDEL_GARBLE_RATE, float, 0.05f, "What fraction of instruction indel insertions should be garbled?"), VALUE(SGPL_SEQMUTATE_MODULE_INDEL_RATE, float, 0.005f, "How often should module indel mutations occur?"), VALUE(SGPL_SEQMUTATE_MODULE_INDEL_FRAC_INSERTIONS, float, 0.5f, "What fraction of module indel mutations should be insertions?"), GROUP(TRANSPOSITION_MUTATION, "TRANSPOSITION MUTATION"), VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_RATE, float, 0.0001f, "How often per instruction should transpose events arise?"), VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_INVERSION_RATE, float, 0.02f, "How often should transposed windows be inverted?"), VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_SIZE_PARETO_SHAPE_PARAM, float, 0.5f, "Shape parameter (\"alpha\") for distribution of transposed window sizes" " when drawn from pareto distribution. " "Constrained> 0."), VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_SIZE_PARETO_SCALE_PARAM, float, 2.0f, "Scale parameter (\"lambda\") for distribution of transposed window sizes" " when drawn from pareto distribution. " "Constrained> 0."), VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_DISP_PARETO_SHAPE_PARAM, float, 0.5f, "Scale param (\"alpha\") for distn of window transposition displacements" " when drawn from pareto distribution. " "Constrained> 0."), VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_DISP_PARETO_SCALE_PARAM, float, 2.0f, "Scale param (\"lambda\") for distn of window transposition displacements" " when drawn from pareto distribution. " "Constrained> 0."))
+   :project: Matthew Andres Moreno

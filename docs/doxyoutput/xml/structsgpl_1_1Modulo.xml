@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1Modulo" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::Modulo</compoundname>
+    <includes refid="Modulo_8hpp" local="no">Modulo.hpp</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structsgpl_1_1Modulo_1a582e0338797bc644df9f99758c3e8cee" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void sgpl::Modulo::run</definition>
+        <argsstring>(sgpl::Core&lt; Spec &gt; &amp;core, const sgpl::Instruction&lt; Spec &gt; &amp;inst, const sgpl::Program&lt; Spec &gt; &amp;, typename Spec::peripheral_t &amp;) noexcept</argsstring>
+        <name>run</name>
+        <qualifiedname>sgpl::Modulo::run</qualifiedname>
+        <param>
+          <type><ref refid="classsgpl_1_1Core" kindref="compound">sgpl::Core</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>core</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <param>
+          <type>typename Spec::peripheral_t &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/binary/Modulo.hpp" line="26" column="15" bodyfile="include/sgpl/operations/binary/Modulo.hpp" bodystart="26" bodyend="43"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1Modulo_1a3abceb1db5adfb5c7400740c0a438dca" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::Modulo::name</definition>
+        <argsstring>()</argsstring>
+        <name>name</name>
+        <qualifiedname>sgpl::Modulo::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/binary/Modulo.hpp" line="45" column="22" bodyfile="include/sgpl/operations/binary/Modulo.hpp" bodystart="45" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1Modulo_1ae0d4bd9f6a96de0748fc5bb1f9ee9edc" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::Modulo::prevalence</definition>
+        <argsstring>()</argsstring>
+        <name>prevalence</name>
+        <qualifiedname>sgpl::Modulo::prevalence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/binary/Modulo.hpp" line="47" column="17" bodyfile="include/sgpl/operations/binary/Modulo.hpp" bodystart="47" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1Modulo_1ae58c685a87c5c61fbdfae7d049007ba5" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::Modulo::descriptors</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;inst)</argsstring>
+        <name>descriptors</name>
+        <qualifiedname>sgpl::Modulo::descriptors</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/binary/Modulo.hpp" line="50" column="15" bodyfile="include/sgpl/operations/binary/Modulo.hpp" bodystart="50" bodyend="58"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1Modulo_1a6ed1141a2aece69d622e5bdbe47c339f" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>std::set&lt; std::string &gt;</type>
+        <definition>static std::set&lt; std::string &gt; sgpl::Modulo::categories</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;)</argsstring>
+        <name>categories</name>
+        <qualifiedname>sgpl::Modulo::categories</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/binary/Modulo.hpp" line="61" column="19" bodyfile="include/sgpl/operations/binary/Modulo.hpp" bodystart="61" bodyend="67"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Calculates the modulus of <computeroutput>reg[arg_1]</computeroutput> by <computeroutput>reg[arg_2]</computeroutput> and stores the result in <computeroutput>reg[arg_0]</computeroutput>.</para>
+<para>Mod by zero can result in a <computeroutput>NaN</computeroutput> value. </para>
+    </detaileddescription>
+    <location file="include/sgpl/operations/binary/Modulo.hpp" line="23" column="1" bodyfile="include/sgpl/operations/binary/Modulo.hpp" bodystart="23" bodyend="69"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1Modulo_1a6ed1141a2aece69d622e5bdbe47c339f" prot="public" virt="non-virtual"><scope>sgpl::Modulo</scope><name>categories</name></member>
+      <member refid="structsgpl_1_1Modulo_1ae58c685a87c5c61fbdfae7d049007ba5" prot="public" virt="non-virtual"><scope>sgpl::Modulo</scope><name>descriptors</name></member>
+      <member refid="structsgpl_1_1Modulo_1a3abceb1db5adfb5c7400740c0a438dca" prot="public" virt="non-virtual"><scope>sgpl::Modulo</scope><name>name</name></member>
+      <member refid="structsgpl_1_1Modulo_1ae0d4bd9f6a96de0748fc5bb1f9ee9edc" prot="public" virt="non-virtual"><scope>sgpl::Modulo</scope><name>prevalence</name></member>
+      <member refid="structsgpl_1_1Modulo_1a582e0338797bc644df9f99758c3e8cee" prot="public" virt="non-virtual"><scope>sgpl::Modulo</scope><name>run</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1OpCodeRectifier" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::OpCodeRectifier</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename Library</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structsgpl_1_1OpCodeRectifier_1ada2b7a52be4d17a3dadeb79715f2dc23" prot="public" static="no" mutable="no">
+        <type>std::array&lt; unsigned char, 256 &gt;</type>
+        <definition>std::array&lt; unsigned char, 256&gt; sgpl::OpCodeRectifier&lt; Library &gt;::mapper</definition>
+        <argsstring></argsstring>
+        <name>mapper</name>
+        <qualifiedname>sgpl::OpCodeRectifier::mapper</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/OpCodeRectifier.hpp" line="15" column="14" bodyfile="include/sgpl/program/OpCodeRectifier.hpp" bodystart="15" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structsgpl_1_1OpCodeRectifier_1af37a0e6d21d551abfe6ef5e087e3e585" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::OpCodeRectifier&lt; Library &gt;::OpCodeRectifier</definition>
+        <argsstring>()</argsstring>
+        <name>OpCodeRectifier</name>
+        <qualifiedname>sgpl::OpCodeRectifier::OpCodeRectifier</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/OpCodeRectifier.hpp" line="17" column="3" bodyfile="include/sgpl/program/OpCodeRectifier.hpp" bodystart="17" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpCodeRectifier_1a569e432632eb184e29101bcc62dc7225" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>unsigned char</type>
+        <definition>unsigned char sgpl::OpCodeRectifier&lt; Library &gt;::Rectify</definition>
+        <argsstring>(const unsigned char oc) const</argsstring>
+        <name>Rectify</name>
+        <qualifiedname>sgpl::OpCodeRectifier::Rectify</qualifiedname>
+        <param>
+          <type>const unsigned char</type>
+          <declname>oc</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/program/OpCodeRectifier.hpp" line="54" column="17" bodyfile="include/sgpl/program/OpCodeRectifier.hpp" bodystart="54" bodyend="54"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/program/OpCodeRectifier.hpp" line="13" column="1" bodyfile="include/sgpl/program/OpCodeRectifier.hpp" bodystart="13" bodyend="56"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1OpCodeRectifier_1ada2b7a52be4d17a3dadeb79715f2dc23" prot="public" virt="non-virtual"><scope>sgpl::OpCodeRectifier</scope><name>mapper</name></member>
+      <member refid="structsgpl_1_1OpCodeRectifier_1af37a0e6d21d551abfe6ef5e087e3e585" prot="public" virt="non-virtual"><scope>sgpl::OpCodeRectifier</scope><name>OpCodeRectifier</name></member>
+      <member refid="structsgpl_1_1OpCodeRectifier_1a569e432632eb184e29101bcc62dc7225" prot="public" virt="non-virtual"><scope>sgpl::OpCodeRectifier</scope><name>Rectify</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

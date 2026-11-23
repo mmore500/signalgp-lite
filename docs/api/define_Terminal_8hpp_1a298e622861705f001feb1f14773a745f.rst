@@ -1,0 +1,14 @@
+.. _exhale_define_Terminal_8hpp_1a298e622861705f001feb1f14773a745f:
+
+Define SGPL_OPERATIONS_UNARY_TERMINAL_HPP_INCLUDE
+=================================================
+
+- Defined in :ref:`file_include_sgpl_operations_unary_Terminal.hpp`
+
+
+Define Documentation
+--------------------
+
+
+.. doxygendefine:: SGPL_OPERATIONS_UNARY_TERMINAL_HPP_INCLUDE
+   :project: Matthew Andres Moreno

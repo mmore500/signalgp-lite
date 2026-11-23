@@ -1,0 +1,435 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1CappedSet" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::CappedSet</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+      </param>
+      <param>
+        <type>size_t</type>
+        <declname>N</declname>
+        <defname>N</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1CappedSet_1a9e6fea05752cd8afded1c90679f77839" prot="private" static="no" mutable="no">
+        <type>std::array&lt; T, N &gt;</type>
+        <definition>std::array&lt;T, N&gt; sgpl::CappedSet&lt; T, N &gt;::buffer</definition>
+        <argsstring></argsstring>
+        <name>buffer</name>
+        <qualifiedname>sgpl::CappedSet::buffer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="16" column="14" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1CappedSet_1abff43aa39022ef16b054616d938b8459" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::CappedSet&lt; T, N &gt;::size_</definition>
+        <argsstring></argsstring>
+        <name>size_</name>
+        <qualifiedname>sgpl::CappedSet::size_</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="18" column="10" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="18" bodyend="18"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a4bc07b7eb4d0ca1a2fbc939f65838a54" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>T &amp;</type>
+        <definition>T &amp; sgpl::CappedSet&lt; T, N &gt;::operator[]</definition>
+        <argsstring>(const size_t pos)</argsstring>
+        <name>operator[]</name>
+        <qualifiedname>sgpl::CappedSet::operator[]</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>pos</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="22" column="5" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="22" bodyend="22"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a28f30cf5ce683d4227ea883fbe75d0f8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const T &amp;</type>
+        <definition>const T &amp; sgpl::CappedSet&lt; T, N &gt;::operator[]</definition>
+        <argsstring>(const size_t pos) const</argsstring>
+        <name>operator[]</name>
+        <qualifiedname>sgpl::CappedSet::operator[]</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>pos</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="24" column="11" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="24" bodyend="24"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1acbe0766892f781e9129ea61ce2618aa1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::CappedSet&lt; T, N &gt;::try_push_back</definition>
+        <argsstring>(const T &amp;value)</argsstring>
+        <name>try_push_back</name>
+        <qualifiedname>sgpl::CappedSet::try_push_back</qualifiedname>
+        <param>
+          <type>const T &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="26" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="26" bodyend="31"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a35151dad4fc812621d3b41e3af5a2577" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::CappedSet&lt; T, N &gt;::try_push_back</definition>
+        <argsstring>(T &amp;&amp;value)</argsstring>
+        <name>try_push_back</name>
+        <qualifiedname>sgpl::CappedSet::try_push_back</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="33" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="33" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a3287e44d3fb33b9001d024d95ed860c1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::CappedSet&lt; T, N &gt;::push_back</definition>
+        <argsstring>(const T &amp;value)</argsstring>
+        <name>push_back</name>
+        <qualifiedname>sgpl::CappedSet::push_back</qualifiedname>
+        <param>
+          <type>const T &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="40" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="40" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1ade507c6d7437444a564589afdfdc56a9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::CappedSet&lt; T, N &gt;::push_back</definition>
+        <argsstring>(T &amp;&amp;value)</argsstring>
+        <name>push_back</name>
+        <qualifiedname>sgpl::CappedSet::push_back</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="42" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="42" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1ad8b22806df4e152661eaeb638670403d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::CappedSet&lt; T, N &gt;::push_back</definition>
+        <argsstring>()</argsstring>
+        <name>push_back</name>
+        <qualifiedname>sgpl::CappedSet::push_back</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="44" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="44" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a7bc9bf1d02211abf60df7c9af76055b6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::CappedSet&lt; T, N &gt;::clear</definition>
+        <argsstring>()</argsstring>
+        <name>clear</name>
+        <qualifiedname>sgpl::CappedSet::clear</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="46" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="46" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a597526822576b3a2f21723d547f97649" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t sgpl::CappedSet&lt; T, N &gt;::size</definition>
+        <argsstring>() const</argsstring>
+        <name>size</name>
+        <qualifiedname>sgpl::CappedSet::size</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="48" column="10" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="48" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a1f643b097f5c046d78644706430947e7" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t sgpl::CappedSet&lt; T, N &gt;::max_size</definition>
+        <argsstring>() const</argsstring>
+        <name>max_size</name>
+        <qualifiedname>sgpl::CappedSet::max_size</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="50" column="20" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="50" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a0164e2e097be60775421513129e555f8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::CappedSet&lt; T, N &gt;::empty</definition>
+        <argsstring>() const</argsstring>
+        <name>empty</name>
+        <qualifiedname>sgpl::CappedSet::empty</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="52" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="52" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1ad9c84f4ffd6b57900675f70951923d14" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::CappedSet&lt; T, N &gt;::full</definition>
+        <argsstring>() const</argsstring>
+        <name>full</name>
+        <qualifiedname>sgpl::CappedSet::full</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="54" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="54" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a455d85d7574d6064ba1963ad82e058b2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::CappedSet&lt; T, N &gt;::pop_back</definition>
+        <argsstring>()</argsstring>
+        <name>pop_back</name>
+        <qualifiedname>sgpl::CappedSet::pop_back</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="56" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="56" bodyend="56"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a6c0d3aa5d9723cdbca54fa62148aaf24" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>T &amp;</type>
+        <definition>T &amp; sgpl::CappedSet&lt; T, N &gt;::back</definition>
+        <argsstring>()</argsstring>
+        <name>back</name>
+        <qualifiedname>sgpl::CappedSet::back</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="58" column="5" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="58" bodyend="58"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a676e2699344336d91cc18f5cb59a976b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const T &amp;</type>
+        <definition>const T &amp; sgpl::CappedSet&lt; T, N &gt;::back</definition>
+        <argsstring>() const</argsstring>
+        <name>back</name>
+        <qualifiedname>sgpl::CappedSet::back</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="60" column="11" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="60" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1af01821849f6d8558ef0a57ca26fc706d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>T &amp;</type>
+        <definition>T &amp; sgpl::CappedSet&lt; T, N &gt;::front</definition>
+        <argsstring>()</argsstring>
+        <name>front</name>
+        <qualifiedname>sgpl::CappedSet::front</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="65" column="5" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="65" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1aca0e40ea385c01188198e283b2f21cb5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const T &amp;</type>
+        <definition>const T &amp; sgpl::CappedSet&lt; T, N &gt;::front</definition>
+        <argsstring>() const</argsstring>
+        <name>front</name>
+        <qualifiedname>sgpl::CappedSet::front</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="67" column="11" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="67" bodyend="67"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a1b59b156d7a8bfe29fa4eb5e9c9709ec" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::CappedSet&lt; T, N &gt;::erase</definition>
+        <argsstring>(const size_t pos)</argsstring>
+        <name>erase</name>
+        <qualifiedname>sgpl::CappedSet::erase</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>pos</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="69" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="69" bodyend="72"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1a7ef1a36a7dbe4436afbdeb66b267e1ca" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>T *</type>
+        <definition>T * sgpl::CappedSet&lt; T, N &gt;::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>sgpl::CappedSet::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="74" column="5" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="74" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1af020fafd7b77e362b5b2090dc642cdbd" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const T *</type>
+        <definition>const T * sgpl::CappedSet&lt; T, N &gt;::begin</definition>
+        <argsstring>() const</argsstring>
+        <name>begin</name>
+        <qualifiedname>sgpl::CappedSet::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="76" column="11" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="76" bodyend="76"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1af08f89c486babaf70178c2a1356236f6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>T *</type>
+        <definition>T * sgpl::CappedSet&lt; T, N &gt;::end</definition>
+        <argsstring>()</argsstring>
+        <name>end</name>
+        <qualifiedname>sgpl::CappedSet::end</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="78" column="5" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="78" bodyend="78"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1acde34fc215bbe1b97b134462b738a9a7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const T *</type>
+        <definition>const T * sgpl::CappedSet&lt; T, N &gt;::end</definition>
+        <argsstring>() const</argsstring>
+        <name>end</name>
+        <qualifiedname>sgpl::CappedSet::end</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="80" column="11" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="80" bodyend="80"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1CappedSet_1afcaf3163555090af04ddeffff4e3090b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::CappedSet&lt; T, N &gt;::operator==</definition>
+        <argsstring>(const CappedSet &amp;other) const</argsstring>
+        <name>operator==</name>
+        <qualifiedname>sgpl::CappedSet::operator==</qualifiedname>
+        <param>
+          <type>const <ref refid="classsgpl_1_1CappedSet" kindref="compound">CappedSet</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/CappedSet.hpp" line="82" column="8" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="82" bodyend="88"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/utility/CappedSet.hpp" line="14" column="1" bodyfile="include/sgpl/utility/CappedSet.hpp" bodystart="14" bodyend="90"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1CappedSet_1a6c0d3aa5d9723cdbca54fa62148aaf24" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>back</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a676e2699344336d91cc18f5cb59a976b" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>back</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a7ef1a36a7dbe4436afbdeb66b267e1ca" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>begin</name></member>
+      <member refid="classsgpl_1_1CappedSet_1af020fafd7b77e362b5b2090dc642cdbd" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>begin</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a9e6fea05752cd8afded1c90679f77839" prot="private" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>buffer</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a7bc9bf1d02211abf60df7c9af76055b6" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>clear</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a0164e2e097be60775421513129e555f8" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>empty</name></member>
+      <member refid="classsgpl_1_1CappedSet_1af08f89c486babaf70178c2a1356236f6" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>end</name></member>
+      <member refid="classsgpl_1_1CappedSet_1acde34fc215bbe1b97b134462b738a9a7" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>end</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a1b59b156d7a8bfe29fa4eb5e9c9709ec" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>erase</name></member>
+      <member refid="classsgpl_1_1CappedSet_1af01821849f6d8558ef0a57ca26fc706d" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>front</name></member>
+      <member refid="classsgpl_1_1CappedSet_1aca0e40ea385c01188198e283b2f21cb5" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>front</name></member>
+      <member refid="classsgpl_1_1CappedSet_1ad9c84f4ffd6b57900675f70951923d14" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>full</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a1f643b097f5c046d78644706430947e7" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>max_size</name></member>
+      <member refid="classsgpl_1_1CappedSet_1afcaf3163555090af04ddeffff4e3090b" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>operator==</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a4bc07b7eb4d0ca1a2fbc939f65838a54" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>operator[]</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a28f30cf5ce683d4227ea883fbe75d0f8" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>operator[]</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a455d85d7574d6064ba1963ad82e058b2" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>pop_back</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a3287e44d3fb33b9001d024d95ed860c1" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>push_back</name></member>
+      <member refid="classsgpl_1_1CappedSet_1ade507c6d7437444a564589afdfdc56a9" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>push_back</name></member>
+      <member refid="classsgpl_1_1CappedSet_1ad8b22806df4e152661eaeb638670403d" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>push_back</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a597526822576b3a2f21723d547f97649" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>size</name></member>
+      <member refid="classsgpl_1_1CappedSet_1abff43aa39022ef16b054616d938b8459" prot="private" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>size_</name></member>
+      <member refid="classsgpl_1_1CappedSet_1acbe0766892f781e9129ea61ce2618aa1" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>try_push_back</name></member>
+      <member refid="classsgpl_1_1CappedSet_1a35151dad4fc812621d3b41e3af5a2577" prot="public" virt="non-virtual"><scope>sgpl::CappedSet</scope><name>try_push_back</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

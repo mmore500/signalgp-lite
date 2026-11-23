@@ -1,0 +1,305 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1GarbledOutputIterator" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::GarbledOutputIterator</compoundname>
+    <basecompoundref prot="protected" virt="non-virtual">OutputIterator</basecompoundref>
+    <templateparamlist>
+      <param>
+        <type>typename OutputIterator</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classsgpl_1_1GarbledOutputIterator_1a69244bf00d00c5094decd1e2213201f4" prot="private" static="no">
+        <type>OutputIterator</type>
+        <definition>using sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::parent_t = OutputIterator</definition>
+        <argsstring></argsstring>
+        <name>parent_t</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::parent_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="20" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GarbledOutputIterator_1a54df08bb187fbda736892062b17df519" prot="private" static="no">
+        <type>typename parent_t::container_type::value_type</type>
+        <definition>using sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::container_value_type = typename parent_t::container_type::value_type</definition>
+        <argsstring></argsstring>
+        <name>container_value_type</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::container_value_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="21" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="21" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classsgpl_1_1GarbledOutputIterator_1ac4f038caafb5fc9f67a6e7c580bc391e" prot="public" static="no">
+        <type>typename parent_t::container_type</type>
+        <definition>using sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::container_type = typename parent_t::container_type</definition>
+        <argsstring></argsstring>
+        <name>container_type</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::container_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="38" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GarbledOutputIterator_1a26c0422711a913d5c638bceb62385c11" prot="public" static="no">
+        <type>typename parent_t::value_type</type>
+        <definition>using sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::value_type = typename parent_t::value_type</definition>
+        <argsstring></argsstring>
+        <name>value_type</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::value_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="39" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GarbledOutputIterator_1ac8aebbda1c025b122c769868c9d03fb5" prot="public" static="no">
+        <type>typename parent_t::pointer</type>
+        <definition>using sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::pointer = typename parent_t::pointer</definition>
+        <argsstring></argsstring>
+        <name>pointer</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::pointer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="40" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GarbledOutputIterator_1af0aef8677cc13216dded5f10b62a9524" prot="public" static="no">
+        <type>typename parent_t::reference</type>
+        <definition>using sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::reference = typename parent_t::reference</definition>
+        <argsstring></argsstring>
+        <name>reference</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::reference</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="41" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GarbledOutputIterator_1ad1e139c5d8dd66659e85b130009a8500" prot="public" static="no">
+        <type>std::output_iterator_tag</type>
+        <definition>using sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::iterator_category = std::output_iterator_tag</definition>
+        <argsstring></argsstring>
+        <name>iterator_category</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::iterator_category</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="42" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsgpl_1_1GarbledOutputIterator_1aa9ff12f6951848d9d27080560c96cf84" prot="public" static="no">
+        <type>typename parent_t::difference_type</type>
+        <definition>using sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::difference_type = typename parent_t::difference_type</definition>
+        <argsstring></argsstring>
+        <name>difference_type</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::difference_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="43" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="43" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1GarbledOutputIterator_1a8400e37af723ebe4ec9010090e03650d" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::remaining_garble</definition>
+        <argsstring></argsstring>
+        <name>remaining_garble</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::remaining_garble</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="23" column="7" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="23" bodyend="23"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1GarbledOutputIterator_1abb7dbcaf31230501673b4f8c0d3d6aff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::GarbledOutputIterator</definition>
+        <argsstring>(const OutputIterator &amp;out)</argsstring>
+        <name>GarbledOutputIterator</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::GarbledOutputIterator</qualifiedname>
+        <param>
+          <type>const OutputIterator &amp;</type>
+          <declname>out</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="27" column="3" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="27" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GarbledOutputIterator_1a4ea5b34b82bed7c8d8b83cee8a81e326" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::AddGarble</definition>
+        <argsstring>(int amount)</argsstring>
+        <name>AddGarble</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::AddGarble</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>amount</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="32" column="8" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="32" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GarbledOutputIterator_1a053e1086565a74b544a1710c565f4710" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GarbledOutputIterator &amp;</type>
+        <definition>GarbledOutputIterator &amp; sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::operator*</definition>
+        <argsstring>()</argsstring>
+        <name>operator*</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::operator*</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="45" column="25" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="45" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GarbledOutputIterator_1a30c1b99f7d0dea71e6fc2d887536beb2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GarbledOutputIterator &amp;</type>
+        <definition>GarbledOutputIterator &amp; sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::operator-&gt;</definition>
+        <argsstring>()</argsstring>
+        <name>operator-&gt;</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::operator-&gt;</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="47" column="25" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="47" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GarbledOutputIterator_1aadd192c1afd9bfcb64147eb390ef4ff5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GarbledOutputIterator &amp;</type>
+        <definition>GarbledOutputIterator &amp; sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::operator++</definition>
+        <argsstring>()</argsstring>
+        <name>operator++</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::operator++</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="49" column="25" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="49" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GarbledOutputIterator_1aa17546160663ba87f8b44cb9ff4de652" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GarbledOutputIterator &amp;</type>
+        <definition>GarbledOutputIterator &amp; sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::operator++</definition>
+        <argsstring>(int)</argsstring>
+        <name>operator++</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::operator++</qualifiedname>
+        <param>
+          <type>int</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="51" column="25" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="51" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1GarbledOutputIterator_1a19907f3b13e7a4c0a9823fda92210f3a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>GarbledOutputIterator &amp;</type>
+        <definition>GarbledOutputIterator &amp; sgpl::GarbledOutputIterator&lt; OutputIterator &gt;::operator=</definition>
+        <argsstring>(const container_value_type &amp;value)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>sgpl::GarbledOutputIterator::operator=</qualifiedname>
+        <param>
+          <type>const container_value_type &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="53" column="25" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="53" bodyend="65"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>OutputIterator</label>
+      </node>
+      <node id="1">
+        <label>sgpl::GarbledOutputIterator&lt; OutputIterator &gt;</label>
+        <link refid="classsgpl_1_1GarbledOutputIterator"/>
+        <childnode refid="2" relation="protected-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>OutputIterator</label>
+      </node>
+      <node id="1">
+        <label>sgpl::GarbledOutputIterator&lt; OutputIterator &gt;</label>
+        <link refid="classsgpl_1_1GarbledOutputIterator"/>
+        <childnode refid="2" relation="protected-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="include/sgpl/utility/GarbledOutputIterator.hpp" line="17" column="1" bodyfile="include/sgpl/utility/GarbledOutputIterator.hpp" bodystart="18" bodyend="67"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1a4ea5b34b82bed7c8d8b83cee8a81e326" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>AddGarble</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1ac4f038caafb5fc9f67a6e7c580bc391e" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>container_type</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1a54df08bb187fbda736892062b17df519" prot="private" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>container_value_type</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1aa9ff12f6951848d9d27080560c96cf84" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>difference_type</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1abb7dbcaf31230501673b4f8c0d3d6aff" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>GarbledOutputIterator</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1ad1e139c5d8dd66659e85b130009a8500" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>iterator_category</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1a053e1086565a74b544a1710c565f4710" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>operator*</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1aadd192c1afd9bfcb64147eb390ef4ff5" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>operator++</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1aa17546160663ba87f8b44cb9ff4de652" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>operator++</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1a30c1b99f7d0dea71e6fc2d887536beb2" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>operator-&gt;</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1a19907f3b13e7a4c0a9823fda92210f3a" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>operator=</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1a69244bf00d00c5094decd1e2213201f4" prot="private" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>parent_t</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1ac8aebbda1c025b122c769868c9d03fb5" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>pointer</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1af0aef8677cc13216dded5f10b62a9524" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>reference</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1a8400e37af723ebe4ec9010090e03650d" prot="private" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>remaining_garble</name></member>
+      <member refid="classsgpl_1_1GarbledOutputIterator_1a26c0422711a913d5c638bceb62385c11" prot="public" virt="non-virtual"><scope>sgpl::GarbledOutputIterator</scope><name>value_type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1internal_1_1LibraryInstantiator_3_01std_1_1tuple_3_01T_8_8_8_01_4_01_4" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::internal::LibraryInstantiator&lt; std::tuple&lt; T... &gt; &gt;</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename ...</type>
+        <declname>T</declname>
+        <defname>T</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="structsgpl_1_1internal_1_1LibraryInstantiator_3_01std_1_1tuple_3_01T_8_8_8_01_4_01_4_1a052e1be66edf31a2fd821a52566ed4fd" prot="public" static="no">
+        <type><ref refid="structsgpl_1_1OpLibrary" kindref="compound">sgpl::OpLibrary</ref>&lt; T... &gt;</type>
+        <definition>using sgpl::internal::LibraryInstantiator&lt; std::tuple&lt; T... &gt; &gt;::type = sgpl::OpLibrary&lt;T...&gt;</definition>
+        <argsstring></argsstring>
+        <name>type</name>
+        <qualifiedname>sgpl::internal::LibraryInstantiator&lt; std::tuple&lt; T... &gt; &gt;::type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibraryCoupler.hpp" line="19" column="3" bodyfile="include/sgpl/library/OpLibraryCoupler.hpp" bodystart="19" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/library/OpLibraryCoupler.hpp" line="18" column="1" bodyfile="include/sgpl/library/OpLibraryCoupler.hpp" bodystart="18" bodyend="20"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1internal_1_1LibraryInstantiator_3_01std_1_1tuple_3_01T_8_8_8_01_4_01_4_1a052e1be66edf31a2fd821a52566ed4fd" prot="public" virt="non-virtual"><scope>sgpl::internal::LibraryInstantiator&lt; std::tuple&lt; T... &gt; &gt;</scope><name>type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

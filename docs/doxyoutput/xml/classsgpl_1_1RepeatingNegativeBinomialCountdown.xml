@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1RepeatingNegativeBinomialCountdown" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::RepeatingNegativeBinomialCountdown</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a81c373838649afdc6faccaaa15cb45e3" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::RepeatingNegativeBinomialCountdown::remaining_count</definition>
+        <argsstring></argsstring>
+        <name>remaining_count</name>
+        <qualifiedname>sgpl::RepeatingNegativeBinomialCountdown::remaining_count</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" line="16" column="10" bodyfile="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" bodystart="16" bodyend="16"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1RepeatingNegativeBinomialCountdown_1af64b3b5e460aa581528ba165def8f6d0" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double sgpl::RepeatingNegativeBinomialCountdown::p</definition>
+        <argsstring></argsstring>
+        <name>p</name>
+        <qualifiedname>sgpl::RepeatingNegativeBinomialCountdown::p</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" line="18" column="10" bodyfile="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1RepeatingNegativeBinomialCountdown_1aa6d92a3e86438bc1ca673255d45b5c9c" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t sgpl::RepeatingNegativeBinomialCountdown::n</definition>
+        <argsstring></argsstring>
+        <name>n</name>
+        <qualifiedname>sgpl::RepeatingNegativeBinomialCountdown::n</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" line="19" column="10" bodyfile="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" bodystart="19" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a14a6c71cfdc974f4cc2e7ff65b15da0b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::RepeatingNegativeBinomialCountdown::RepeatingNegativeBinomialCountdown</definition>
+        <argsstring>(double p_, size_t n_=1)</argsstring>
+        <name>RepeatingNegativeBinomialCountdown</name>
+        <qualifiedname>sgpl::RepeatingNegativeBinomialCountdown::RepeatingNegativeBinomialCountdown</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>p_</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n_</declname>
+          <defval>1</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" line="23" column="3" bodyfile="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" bodystart="23" bodyend="28"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a049142b3f737cd0d801919d0463b14f2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool sgpl::RepeatingNegativeBinomialCountdown::TestAndStep</definition>
+        <argsstring>()</argsstring>
+        <name>TestAndStep</name>
+        <qualifiedname>sgpl::RepeatingNegativeBinomialCountdown::TestAndStep</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" line="30" column="8" bodyfile="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" bodystart="30" bodyend="42"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" line="14" column="1" bodyfile="include/sgpl/utility/RepeatingNegativeBinomialCountdown.hpp" bodystart="14" bodyend="44"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1aa6d92a3e86438bc1ca673255d45b5c9c" prot="private" virt="non-virtual"><scope>sgpl::RepeatingNegativeBinomialCountdown</scope><name>n</name></member>
+      <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1af64b3b5e460aa581528ba165def8f6d0" prot="private" virt="non-virtual"><scope>sgpl::RepeatingNegativeBinomialCountdown</scope><name>p</name></member>
+      <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a81c373838649afdc6faccaaa15cb45e3" prot="private" virt="non-virtual"><scope>sgpl::RepeatingNegativeBinomialCountdown</scope><name>remaining_count</name></member>
+      <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a14a6c71cfdc974f4cc2e7ff65b15da0b" prot="public" virt="non-virtual"><scope>sgpl::RepeatingNegativeBinomialCountdown</scope><name>RepeatingNegativeBinomialCountdown</name></member>
+      <member refid="classsgpl_1_1RepeatingNegativeBinomialCountdown_1a049142b3f737cd0d801919d0463b14f2" prot="public" virt="non-virtual"><scope>sgpl::RepeatingNegativeBinomialCountdown</scope><name>TestAndStep</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

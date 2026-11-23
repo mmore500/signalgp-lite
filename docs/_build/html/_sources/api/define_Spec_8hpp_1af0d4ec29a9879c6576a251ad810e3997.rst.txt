@@ -1,0 +1,14 @@
+.. _exhale_define_Spec_8hpp_1af0d4ec29a9879c6576a251ad810e3997:
+
+Define SGPL_SPEC_SPEC_HPP_INCLUDE
+=================================
+
+- Defined in :ref:`file_include_sgpl_spec_Spec.hpp`
+
+
+Define Documentation
+--------------------
+
+
+.. doxygendefine:: SGPL_SPEC_SPEC_HPP_INCLUDE
+   :project: Matthew Andres Moreno

@@ -1,0 +1,282 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="sgpl__assert_8hpp" kind="file" language="C++">
+    <compoundname>sgpl_assert.hpp</compoundname>
+    <includes refid="sgpl__always__assert_8hpp" local="yes">sgpl_always_assert.hpp</includes>
+    <includedby refid="advance__core_8hpp" local="yes">include/sgpl/algorithm/advance_core.hpp</includedby>
+    <includedby refid="execute__core__cycles_8hpp" local="yes">include/sgpl/algorithm/execute_core_cycles.hpp</includedby>
+    <includedby refid="OpLookup_8hpp" local="yes">include/sgpl/library/OpLookup.hpp</includedby>
+    <includedby refid="do__random__walk__approximation_8hpp" local="yes">include/sgpl/utility/do_random_walk_approximation.hpp</includedby>
+    <includedby refid="do__random__walk__exact_8hpp" local="yes">include/sgpl/utility/do_random_walk_exact.hpp</includedby>
+    <includedby refid="do__random__walk__indexmap__approximation_8hpp" local="yes">include/sgpl/utility/do_random_walk_indexmap_approximation.hpp</includedby>
+    <includedby refid="do__random__walk__normal__approximation_8hpp" local="yes">include/sgpl/utility/do_random_walk_normal_approximation.hpp</includedby>
+    <incdepgraph>
+      <node id="5">
+        <label>../../../third-party/conduit/include/uitsl/meta/fwd_or_cast.hpp</label>
+      </node>
+      <node id="6">
+        <label>../../../third-party/conduit/include/uitsl/meta/is_streamable.hpp</label>
+      </node>
+      <node id="7">
+        <label>../../../third-party/conduit/include/uitsl/utility/SetSeparator.hpp</label>
+      </node>
+      <node id="8">
+        <label>SGPL_STRINGIFY.hpp</label>
+        <link refid="SGPL__STRINGIFY_8hpp_source"/>
+      </node>
+      <node id="2">
+        <label>sgpl_always_assert.hpp</label>
+        <link refid="sgpl__always__assert_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/debug/sgpl_assert.hpp</label>
+        <link refid="sgpl__assert_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>cstdlib</label>
+      </node>
+      <node id="4">
+        <label>iostream</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>include/sgpl/algorithm/advance_core.hpp</label>
+        <link refid="advance__core_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>include/sgpl/algorithm/execute_core.hpp</label>
+        <link refid="execute__core_8hpp_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>include/sgpl/algorithm/execute_core_cycles.hpp</label>
+        <link refid="execute__core__cycles_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>include/sgpl/algorithm/execute_core_slice.hpp</label>
+        <link refid="execute__core__slice_8hpp_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>include/sgpl/algorithm/execute_cpu.hpp</label>
+        <link refid="execute__cpu_8hpp_source"/>
+      </node>
+      <node id="6">
+        <label>include/sgpl/algorithm/execute_cpu_n_cycles.hpp</label>
+        <link refid="execute__cpu__n__cycles_8hpp_source"/>
+      </node>
+      <node id="7">
+        <label>include/sgpl/algorithm/execute_cpu_n_slices.hpp</label>
+        <link refid="execute__cpu__n__slices_8hpp_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>include/sgpl/algorithm/inst_indel_copy.hpp</label>
+        <link refid="inst__indel__copy_8hpp_source"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/debug/sgpl_assert.hpp</label>
+        <link refid="sgpl__assert_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>include/sgpl/library/OpLibrary.hpp</label>
+        <link refid="OpLibrary_8hpp_source"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>include/sgpl/library/OpLibraryCoupler.hpp</label>
+        <link refid="OpLibraryCoupler_8hpp_source"/>
+      </node>
+      <node id="9">
+        <label>include/sgpl/library/OpLookup.hpp</label>
+        <link refid="OpLookup_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>include/sgpl/library/prefab/ArithmeticOpLibrary.hpp</label>
+        <link refid="ArithmeticOpLibrary_8hpp_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>include/sgpl/library/prefab/CompleteOpLibrary.hpp</label>
+        <link refid="CompleteOpLibrary_8hpp_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>include/sgpl/library/prefab/ControlFlowOpLibrary.hpp</label>
+        <link refid="ControlFlowOpLibrary_8hpp_source"/>
+      </node>
+      <node id="17">
+        <label>include/sgpl/library/prefab/NopOpLibrary.hpp</label>
+        <link refid="NopOpLibrary_8hpp_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>include/sgpl/library/prefab/SansLocalRegulationOpLibrary.hpp</label>
+        <link refid="SansLocalRegulationOpLibrary_8hpp_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>include/sgpl/library/prefab/SansRegulationOpLibrary.hpp</label>
+        <link refid="SansRegulationOpLibrary_8hpp_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>include/sgpl/library/prefab/prefab.hpp</label>
+        <link refid="prefab_8hpp_source"/>
+      </node>
+      <node id="27">
+        <label>include/sgpl/mutate/mutate_copy.hpp</label>
+        <link refid="mutate__copy_8hpp_source"/>
+      </node>
+      <node id="26">
+        <label>include/sgpl/mutate/sequence_mutate_copy.hpp</label>
+        <link refid="sequence__mutate__copy_8hpp_source"/>
+        <childnode refid="27" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>include/sgpl/spec/InstRangeCopier_Indel.hpp</label>
+        <link refid="InstRangeCopier__Indel_8hpp_source"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>include/sgpl/spec/Spec.hpp</label>
+        <link refid="Spec_8hpp_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>include/sgpl/utility/do_random_walk_approximation.hpp</label>
+        <link refid="do__random__walk__approximation_8hpp_source"/>
+      </node>
+      <node id="21">
+        <label>include/sgpl/utility/do_random_walk_exact.hpp</label>
+        <link refid="do__random__walk__exact_8hpp_source"/>
+      </node>
+      <node id="22">
+        <label>include/sgpl/utility/do_random_walk_indexmap_approximation.hpp</label>
+        <link refid="do__random__walk__indexmap__approximation_8hpp_source"/>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>include/sgpl/utility/do_random_walk_normal_approximation.hpp</label>
+        <link refid="do__random__walk__normal__approximation_8hpp_source"/>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="sgpl__assert_8hpp_1aa96fc13b550e01962822c83ce7b058f2" prot="public" static="no">
+        <name>SGPL_DEBUG_SGPL_ASSERT_HPP_INCLUDE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/debug/sgpl_assert.hpp" line="3" column="9" bodyfile="include/sgpl/debug/sgpl_assert.hpp" bodystart="3" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="sgpl__assert_8hpp_1a7a504576ecb7866c6a476d0cb0ed5ed9" prot="public" static="no">
+        <name>sgpl_assert</name>
+        <param><defname>expr</defname></param>
+        <param><defname>...</defname></param>
+        <initializer>sgpl_always_assert(expr, __VA_ARGS__)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/debug/sgpl_assert.hpp" line="8" column="9" bodyfile="include/sgpl/debug/sgpl_assert.hpp" bodystart="8" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SGPL_DEBUG_SGPL_ASSERT_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SGPL_DEBUG_SGPL_ASSERT_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;sgpl_always_assert.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>NDEBUG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>sgpl_assert(expr,<sp/>...)<sp/>sgpl_always_assert(expr,<sp/>__VA_ARGS__)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>sgpl_assert(expr,<sp/>...)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>NDEBUG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>SGPL_DEBUG_SGPL_ASSERT_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="include/sgpl/debug/sgpl_assert.hpp"/>
+  </compounddef>
+</doxygen>

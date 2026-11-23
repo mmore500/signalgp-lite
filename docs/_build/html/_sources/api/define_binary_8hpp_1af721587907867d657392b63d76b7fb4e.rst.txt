@@ -1,0 +1,14 @@
+.. _exhale_define_binary_8hpp_1af721587907867d657392b63d76b7fb4e:
+
+Define SGPL_OPERATIONS_BINARY_BINARY_HPP_INCLUDE
+================================================
+
+- Defined in :ref:`file_include_sgpl_operations_binary_binary.hpp`
+
+
+Define Documentation
+--------------------
+
+
+.. doxygendefine:: SGPL_OPERATIONS_BINARY_BINARY_HPP_INCLUDE
+   :project: Matthew Andres Moreno

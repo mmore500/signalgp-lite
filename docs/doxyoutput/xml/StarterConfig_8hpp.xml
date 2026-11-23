@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="StarterConfig_8hpp" kind="file" language="C++">
+    <compoundname>StarterConfig.hpp</compoundname>
+    <includes local="yes">../../../third-party/conduit/include/uit_emp/config/config.hpp</includes>
+    <includes local="yes">../../../third-party/conduit/include/uit_emp/vendorization/push_macros.hh</includes>
+    <includes local="yes">../../../third-party/conduit/include/uit_emp/vendorization/pop_macros.hh</includes>
+    <includedby refid="InstRangeCopier__Indel_8hpp" local="yes">include/sgpl/spec/InstRangeCopier_Indel.hpp</includedby>
+    <includedby refid="InstRangeCopier__Perfect_8hpp" local="yes">include/sgpl/spec/InstRangeCopier_Perfect.hpp</includedby>
+    <includedby refid="TransposeWindowDisplacementGenerator__Pareto_8hpp" local="yes">include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp</includedby>
+    <includedby refid="TransposeWindowSizeGenerator__Pareto_8hpp" local="yes">include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>../../../third-party/conduit/include/uit_emp/config/config.hpp</label>
+      </node>
+      <node id="4">
+        <label>../../../third-party/conduit/include/uit_emp/vendorization/pop_macros.hh</label>
+      </node>
+      <node id="3">
+        <label>../../../third-party/conduit/include/uit_emp/vendorization/push_macros.hh</label>
+      </node>
+      <node id="1">
+        <label>include/sgpl/spec/StarterConfig.hpp</label>
+        <link refid="StarterConfig_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="7">
+        <label>include/sgpl/algorithm/module_indel_copy.hpp</label>
+        <link refid="module__indel__copy_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>include/sgpl/algorithm/transpose_window.hpp</label>
+        <link refid="transpose__window_8hpp_source"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>include/sgpl/mutate/mutate_copy.hpp</label>
+        <link refid="mutate__copy_8hpp_source"/>
+      </node>
+      <node id="3">
+        <label>include/sgpl/mutate/sequence_mutate_copy.hpp</label>
+        <link refid="sequence__mutate__copy_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>include/sgpl/mutate/transpose_invert_mutate.hpp</label>
+        <link refid="transpose__invert__mutate_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>include/sgpl/spec/InstRangeCopier_Default.hpp</label>
+        <link refid="InstRangeCopier__Default_8hpp_source"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>include/sgpl/spec/InstRangeCopier_Indel.hpp</label>
+        <link refid="InstRangeCopier__Indel_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>include/sgpl/spec/InstRangeCopier_Perfect.hpp</label>
+        <link refid="InstRangeCopier__Perfect_8hpp_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/spec/StarterConfig.hpp</label>
+        <link refid="StarterConfig_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>include/sgpl/spec/TransposeWindowDisplacementGenerator_Default.hpp</label>
+        <link refid="TransposeWindowDisplacementGenerator__Default_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp</label>
+        <link refid="TransposeWindowDisplacementGenerator__Pareto_8hpp_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>include/sgpl/spec/TransposeWindowSizeGenerator_Default.hpp</label>
+        <link refid="TransposeWindowSizeGenerator__Default_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>include/sgpl/spec/TransposeWindowSizeGenerator_Pareto.hpp</label>
+        <link refid="TransposeWindowSizeGenerator__Pareto_8hpp_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innernamespace refid="namespacesgpl">sgpl</innernamespace>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="StarterConfig_8hpp_1a2a4e873b5e1101e8d860c01e7eb655d0" prot="public" static="no">
+        <name>SGPL_SPEC_STARTERCONFIG_HPP_INCLUDE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/StarterConfig.hpp" line="3" column="9" bodyfile="include/sgpl/spec/StarterConfig.hpp" bodystart="3" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SGPL_SPEC_STARTERCONFIG_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SGPL_SPEC_STARTERCONFIG_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../../../third-party/conduit/include/uit_emp/config/config.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">sgpl<sp/>{</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../../../third-party/conduit/include/uit_emp/vendorization/push_macros.hh&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal">EMP_BUILD_CONFIG(</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/>StarterConfig,</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/>GROUP(MUTATION,<sp/></highlight><highlight class="stringliteral">&quot;MUTATION&quot;</highlight><highlight class="normal">),</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/>VALUE(SGPL_PROGRAM_SIZE_CAP,</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal">,<sp/>4096,</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;What<sp/>should<sp/>the<sp/>upper<sp/>bound<sp/>on<sp/>program<sp/>size<sp/>be?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/>VALUE(SGPL_POINTMUTATE_BITFLIP_RATE,</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.0002f,</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;What<sp/>fraction<sp/>of<sp/>bits<sp/>should<sp/>be<sp/>flipped?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/>GROUP(INDEL_MUTATION,<sp/></highlight><highlight class="stringliteral">&quot;INDEL<sp/>MUTATION&quot;</highlight><highlight class="normal">),</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_INDEL_RATE,</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.001f,</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;How<sp/>often<sp/>should<sp/>instruction<sp/>indel<sp/>mutations<sp/>occur?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_INDEL_FRAC_INSERTIONS,</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.5f,</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;What<sp/>fraction<sp/>of<sp/>instruction<sp/>indel<sp/>mutations<sp/>should<sp/>be<sp/>insertions?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_INDEL_GARBLE_RATE,</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.05f,</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;What<sp/>fraction<sp/>of<sp/>instruction<sp/>indel<sp/>insertions<sp/>should<sp/>be<sp/>garbled?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_MODULE_INDEL_RATE,</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.005f,</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;How<sp/>often<sp/>should<sp/>module<sp/>indel<sp/>mutations<sp/>occur?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_MODULE_INDEL_FRAC_INSERTIONS,</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.5f,</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;What<sp/>fraction<sp/>of<sp/>module<sp/>indel<sp/>mutations<sp/>should<sp/>be<sp/>insertions?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/>GROUP(TRANSPOSITION_MUTATION,<sp/></highlight><highlight class="stringliteral">&quot;TRANSPOSITION<sp/>MUTATION&quot;</highlight><highlight class="normal">),</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_RATE,</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.0001f,</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;How<sp/>often<sp/>per<sp/>instruction<sp/>should<sp/>transpose<sp/>events<sp/>arise?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_INVERSION_RATE,</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.02f,</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;How<sp/>often<sp/>should<sp/>transposed<sp/>windows<sp/>be<sp/>inverted?&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_SIZE_PARETO_SHAPE_PARAM,</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.5f,</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;Shape<sp/>parameter<sp/>(\&quot;alpha\&quot;)<sp/>for<sp/>distribution<sp/>of<sp/>transposed<sp/>window<sp/>sizes&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;<sp/>when<sp/>drawn<sp/>from<sp/>pareto<sp/>distribution.<sp/>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;Constrained<sp/>&gt;<sp/>0.&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_SIZE_PARETO_SCALE_PARAM,</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>2.0f,</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;Scale<sp/>parameter<sp/>(\&quot;lambda\&quot;)<sp/>for<sp/>distribution<sp/>of<sp/>transposed<sp/>window<sp/>sizes&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;<sp/>when<sp/>drawn<sp/>from<sp/>pareto<sp/>distribution.<sp/>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;Constrained<sp/>&gt;<sp/>0.&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_DISP_PARETO_SHAPE_PARAM,</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>0.5f,</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;Scale<sp/>param<sp/>(\&quot;alpha\&quot;)<sp/>for<sp/>distn<sp/>of<sp/>window<sp/>transposition<sp/>displacements&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;<sp/>when<sp/>drawn<sp/>from<sp/>pareto<sp/>distribution.<sp/>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;Constrained<sp/>&gt;<sp/>0.&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/>VALUE(SGPL_SEQMUTATE_INST_TRANSPOSE_WINDOW_DISP_PARETO_SCALE_PARAM,</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">,<sp/>2.0f,</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;Scale<sp/>param<sp/>(\&quot;lambda\&quot;)<sp/>for<sp/>distn<sp/>of<sp/>window<sp/>transposition<sp/>displacements&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;<sp/>when<sp/>drawn<sp/>from<sp/>pareto<sp/>distribution.<sp/>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;Constrained<sp/>&gt;<sp/>0.&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/>),</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal">);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../../../third-party/conduit/include/uit_emp/vendorization/pop_macros.hh&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>sgpl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>SGPL_SPEC_STARTERCONFIG_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="include/sgpl/spec/StarterConfig.hpp"/>
+  </compounddef>
+</doxygen>

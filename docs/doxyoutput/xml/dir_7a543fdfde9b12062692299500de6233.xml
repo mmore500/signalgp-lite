@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_7a543fdfde9b12062692299500de6233" kind="dir">
+    <compoundname>include/sgpl/program</compoundname>
+    <innerfile refid="GlobalAnchorIterator_8hpp">GlobalAnchorIterator.hpp</innerfile>
+    <innerfile refid="Instruction_8hpp">Instruction.hpp</innerfile>
+    <innerfile refid="load__program_8hpp">load_program.hpp</innerfile>
+    <innerfile refid="OpCodeRectifier_8hpp">OpCodeRectifier.hpp</innerfile>
+    <innerfile refid="Program_8hpp">Program.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/program/"/>
+  </compounddef>
+</doxygen>

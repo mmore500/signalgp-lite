@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1InstRangeCopier__Indel" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::InstRangeCopier_Indel</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structsgpl_1_1InstRangeCopier__Indel_1a5acc198381fa0a4dd9a314510ec4a2e2" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float sgpl::InstRangeCopier_Indel::p_defect</definition>
+        <argsstring></argsstring>
+        <name>p_defect</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::p_defect</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="13" column="9" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1InstRangeCopier__Indel_1a5fb03fa137e808fa3a5e543809cc7477" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float sgpl::InstRangeCopier_Indel::p_defect_is_insertion</definition>
+        <argsstring></argsstring>
+        <name>p_defect_is_insertion</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::p_defect_is_insertion</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="14" column="9" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="14" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structsgpl_1_1InstRangeCopier__Indel_1a2a8a63ed4750955e477a63c9c964626b" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float sgpl::InstRangeCopier_Indel::p_garble</definition>
+        <argsstring></argsstring>
+        <name>p_garble</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::p_garble</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="15" column="9" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="15" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structsgpl_1_1InstRangeCopier__Indel_1a99105e7b7db7fb72763b4c6a873d5fa5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::InstRangeCopier_Indel::InstRangeCopier_Indel</definition>
+        <argsstring>(const float p_defect_, const float p_defect_is_insertion_=0.5f, const float p_garble_=0.f)</argsstring>
+        <name>InstRangeCopier_Indel</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::InstRangeCopier_Indel</qualifiedname>
+        <param>
+          <type>const float</type>
+          <declname>p_defect_</declname>
+        </param>
+        <param>
+          <type>const float</type>
+          <declname>p_defect_is_insertion_</declname>
+          <defval>0.5f</defval>
+        </param>
+        <param>
+          <type>const float</type>
+          <declname>p_garble_</declname>
+          <defval>0.f</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="17" column="3" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="17" bodyend="24"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1InstRangeCopier__Indel_1ad88793b07643c3a97db8e7dd775381a9" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Config</type>
+            <defval>sgpl::StarterConfig</defval>
+          </param>
+        </templateparamlist>
+        <type></type>
+        <definition>sgpl::InstRangeCopier_Indel::InstRangeCopier_Indel</definition>
+        <argsstring>(const Config &amp;cfg={})</argsstring>
+        <name>InstRangeCopier_Indel</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::InstRangeCopier_Indel</qualifiedname>
+        <param>
+          <type>const Config &amp;</type>
+          <declname>cfg</declname>
+          <defval>{}</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="27" column="12" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="27" bodyend="31"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1InstRangeCopier__Indel_1adb0876e52172fc604e63c6c9762649b6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename InputIt</type>
+          </param>
+          <param>
+            <type>typename OutputIt</type>
+          </param>
+        </templateparamlist>
+        <type>size_t</type>
+        <definition>size_t sgpl::InstRangeCopier_Indel::operator()</definition>
+        <argsstring>(InputIt first, InputIt last, OutputIt out) const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::operator()</qualifiedname>
+        <param>
+          <type>InputIt</type>
+          <declname>first</declname>
+        </param>
+        <param>
+          <type>InputIt</type>
+          <declname>last</declname>
+        </param>
+        <param>
+          <type>OutputIt</type>
+          <declname>out</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="35" column="10" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="35" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1InstRangeCopier__Indel_1a6429a0bfc4d6f544b7c8bd02e6ad207d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>InstRangeCopier_Indel &amp;</type>
+        <definition>InstRangeCopier_Indel &amp; sgpl::InstRangeCopier_Indel::SetPDefect</definition>
+        <argsstring>(const float v)</argsstring>
+        <name>SetPDefect</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::SetPDefect</qualifiedname>
+        <param>
+          <type>const float</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="39" column="25" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="39" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1InstRangeCopier__Indel_1a17096608095a9a8ce0fbb19444254a40" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>InstRangeCopier_Indel &amp;</type>
+        <definition>InstRangeCopier_Indel &amp; sgpl::InstRangeCopier_Indel::SetPDefectIsInsertion</definition>
+        <argsstring>(const float v)</argsstring>
+        <name>SetPDefectIsInsertion</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::SetPDefectIsInsertion</qualifiedname>
+        <param>
+          <type>const float</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="42" column="25" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="42" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1InstRangeCopier__Indel_1a9397ceb4d8b935ba8f0899d8c50ce253" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>InstRangeCopier_Indel &amp;</type>
+        <definition>InstRangeCopier_Indel &amp; sgpl::InstRangeCopier_Indel::SetPGarble</definition>
+        <argsstring>(const float v)</argsstring>
+        <name>SetPGarble</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::SetPGarble</qualifiedname>
+        <param>
+          <type>const float</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="45" column="25" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="45" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1InstRangeCopier__Indel_1a3dee46b311b086aa1173b219f17454b9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>InstRangeCopier_Indel &amp;</type>
+        <definition>InstRangeCopier_Indel &amp; sgpl::InstRangeCopier_Indel::KnockoutInsertionMutations</definition>
+        <argsstring>()</argsstring>
+        <name>KnockoutInsertionMutations</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::KnockoutInsertionMutations</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="49" column="25" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="49" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1InstRangeCopier__Indel_1aa3b0c60f631ea5c5c491e21d72938bda" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>InstRangeCopier_Indel &amp;</type>
+        <definition>InstRangeCopier_Indel &amp; sgpl::InstRangeCopier_Indel::KnockoutDeletionMutations</definition>
+        <argsstring>()</argsstring>
+        <name>KnockoutDeletionMutations</name>
+        <qualifiedname>sgpl::InstRangeCopier_Indel::KnockoutDeletionMutations</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="55" column="25" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="55" bodyend="60"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/spec/InstRangeCopier_Indel.hpp" line="11" column="1" bodyfile="include/sgpl/spec/InstRangeCopier_Indel.hpp" bodystart="11" bodyend="62"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1a99105e7b7db7fb72763b4c6a873d5fa5" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>InstRangeCopier_Indel</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1ad88793b07643c3a97db8e7dd775381a9" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>InstRangeCopier_Indel</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1aa3b0c60f631ea5c5c491e21d72938bda" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>KnockoutDeletionMutations</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1a3dee46b311b086aa1173b219f17454b9" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>KnockoutInsertionMutations</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1adb0876e52172fc604e63c6c9762649b6" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>operator()</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1a5acc198381fa0a4dd9a314510ec4a2e2" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>p_defect</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1a5fb03fa137e808fa3a5e543809cc7477" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>p_defect_is_insertion</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1a2a8a63ed4750955e477a63c9c964626b" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>p_garble</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1a6429a0bfc4d6f544b7c8bd02e6ad207d" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>SetPDefect</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1a17096608095a9a8ce0fbb19444254a40" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>SetPDefectIsInsertion</name></member>
+      <member refid="structsgpl_1_1InstRangeCopier__Indel_1a9397ceb4d8b935ba8f0899d8c50ce253" prot="public" virt="non-virtual"><scope>sgpl::InstRangeCopier_Indel</scope><name>SetPGarble</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

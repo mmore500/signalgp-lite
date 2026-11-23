@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="namespacesgpl_1_1local" kind="namespace" language="C++">
+    <compoundname>sgpl::local</compoundname>
+    <innerclass refid="structsgpl_1_1local_1_1Anchor" prot="public">sgpl::local::Anchor</innerclass>
+    <innerclass refid="structsgpl_1_1local_1_1JumpIf" prot="public">sgpl::local::JumpIf</innerclass>
+    <innerclass refid="structsgpl_1_1local_1_1JumpIfNot" prot="public">sgpl::local::JumpIfNot</innerclass>
+    <innerclass refid="structsgpl_1_1local_1_1RegulatorAdj" prot="public">sgpl::local::RegulatorAdj</innerclass>
+    <innerclass refid="structsgpl_1_1local_1_1RegulatorDecay" prot="public">sgpl::local::RegulatorDecay</innerclass>
+    <innerclass refid="structsgpl_1_1local_1_1RegulatorGet" prot="public">sgpl::local::RegulatorGet</innerclass>
+    <innerclass refid="structsgpl_1_1local_1_1RegulatorSet" prot="public">sgpl::local::RegulatorSet</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/operations/flow_local/Anchor.hpp" line="17" column="1"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1RandomDraw" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::RandomDraw</compoundname>
+    <includes refid="RandomDraw_8hpp" local="no">RandomDraw.hpp</includes>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1ae6051d3865244e45a6954c11b75b2555" prot="private" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>double</type>
+        <definition>static double sgpl::RandomDraw::map_between_plusminus_one</definition>
+        <argsstring>(const typename Spec::tag_t &amp;tag) noexcept</argsstring>
+        <name>map_between_plusminus_one</name>
+        <qualifiedname>sgpl::RandomDraw::map_between_plusminus_one</qualifiedname>
+        <param>
+          <type>const typename Spec::tag_t &amp;</type>
+          <declname>tag</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="25" column="17" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="25" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1a4082f008c5498af45a37356776e1252a" prot="private" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>bool</type>
+        <definition>static bool sgpl::RandomDraw::is_odd</definition>
+        <argsstring>(const typename Spec::tag_t &amp;tag) noexcept</argsstring>
+        <name>is_odd</name>
+        <qualifiedname>sgpl::RandomDraw::is_odd</qualifiedname>
+        <param>
+          <type>const typename Spec::tag_t &amp;</type>
+          <declname>tag</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="38" column="15" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="38" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1a3f3430b2a36f3bd64cfc1e710590a1c0" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>static double sgpl::RandomDraw::map_up</definition>
+        <argsstring>(const double plusminus_unit_val)</argsstring>
+        <name>map_up</name>
+        <qualifiedname>sgpl::RandomDraw::map_up</qualifiedname>
+        <param>
+          <type>const double</type>
+          <declname>plusminus_unit_val</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="42" column="17" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="42" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1a9193782b98937cd2d2f532b1964339d4" prot="private" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>float</type>
+        <definition>static float sgpl::RandomDraw::map_draw</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>map_draw</name>
+        <qualifiedname>sgpl::RandomDraw::map_draw</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="52" column="16" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="52" bodyend="58"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1a3e9989e03a8095c9990f4eb97a7859bf" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void sgpl::RandomDraw::run</definition>
+        <argsstring>(sgpl::Core&lt; Spec &gt; &amp;core, const sgpl::Instruction&lt; Spec &gt; &amp;inst, const sgpl::Program&lt; Spec &gt; &amp;, typename Spec::peripheral_t &amp;) noexcept</argsstring>
+        <name>run</name>
+        <qualifiedname>sgpl::RandomDraw::run</qualifiedname>
+        <param>
+          <type><ref refid="classsgpl_1_1Core" kindref="compound">sgpl::Core</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>core</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classsgpl_1_1Program" kindref="compound">sgpl::Program</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <param>
+          <type>typename Spec::peripheral_t &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="63" column="15" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="63" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1ac00c76ada0ad457a85d02ee37ce662a3" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::RandomDraw::name</definition>
+        <argsstring>()</argsstring>
+        <name>name</name>
+        <qualifiedname>sgpl::RandomDraw::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="72" column="22" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="72" bodyend="72"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1ab290644f6659f6468ebc186ace56c9a5" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::RandomDraw::prevalence</definition>
+        <argsstring>()</argsstring>
+        <name>prevalence</name>
+        <qualifiedname>sgpl::RandomDraw::prevalence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="74" column="17" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="74" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1abf57dc41f4831852826dbed740d71865" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::RandomDraw::descriptors</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;inst)</argsstring>
+        <name>descriptors</name>
+        <qualifiedname>sgpl::RandomDraw::descriptors</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+          <declname>inst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="77" column="15" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="77" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1RandomDraw_1a8066d183ee1c8ed7f97dd7f0541929e0" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>std::set&lt; std::string &gt;</type>
+        <definition>static std::set&lt; std::string &gt; sgpl::RandomDraw::categories</definition>
+        <argsstring>(const sgpl::Instruction&lt; Spec &gt; &amp;)</argsstring>
+        <name>categories</name>
+        <qualifiedname>sgpl::RandomDraw::categories</qualifiedname>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">sgpl::Instruction</ref>&lt; <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref> &gt; &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="86" column="19" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="86" bodyend="93"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Stores a randomly drawn float value to <computeroutput>reg[arg_0]</computeroutput>. </para>
+    </detaileddescription>
+    <location file="include/sgpl/operations/unary/RandomDraw.hpp" line="22" column="1" bodyfile="include/sgpl/operations/unary/RandomDraw.hpp" bodystart="22" bodyend="95"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1RandomDraw_1a8066d183ee1c8ed7f97dd7f0541929e0" prot="public" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>categories</name></member>
+      <member refid="classsgpl_1_1RandomDraw_1abf57dc41f4831852826dbed740d71865" prot="public" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>descriptors</name></member>
+      <member refid="classsgpl_1_1RandomDraw_1a4082f008c5498af45a37356776e1252a" prot="private" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>is_odd</name></member>
+      <member refid="classsgpl_1_1RandomDraw_1ae6051d3865244e45a6954c11b75b2555" prot="private" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>map_between_plusminus_one</name></member>
+      <member refid="classsgpl_1_1RandomDraw_1a9193782b98937cd2d2f532b1964339d4" prot="private" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>map_draw</name></member>
+      <member refid="classsgpl_1_1RandomDraw_1a3f3430b2a36f3bd64cfc1e710590a1c0" prot="private" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>map_up</name></member>
+      <member refid="classsgpl_1_1RandomDraw_1ac00c76ada0ad457a85d02ee37ce662a3" prot="public" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>name</name></member>
+      <member refid="classsgpl_1_1RandomDraw_1ab290644f6659f6468ebc186ace56c9a5" prot="public" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>prevalence</name></member>
+      <member refid="classsgpl_1_1RandomDraw_1a3e9989e03a8095c9990f4eb97a7859bf" prot="public" virt="non-virtual"><scope>sgpl::RandomDraw</scope><name>run</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

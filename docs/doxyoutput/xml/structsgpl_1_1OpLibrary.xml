@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structsgpl_1_1OpLibrary" kind="struct" language="C++" prot="public">
+    <compoundname>sgpl::OpLibrary</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">std::tuple&lt; Ops... &gt;</basecompoundref>
+    <templateparamlist>
+      <param>
+        <type>typename...</type>
+        <declname>Ops</declname>
+        <defname>Ops</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="structsgpl_1_1OpLibrary_1a3fecb314d0f0887225ea6c8dc49b2171" prot="public" static="no">
+        <type>std::tuple&lt; Ops... &gt;</type>
+        <definition>using sgpl::OpLibrary&lt; Ops &gt;::parent_t = std::tuple&lt;Ops...&gt;</definition>
+        <argsstring></argsstring>
+        <name>parent_t</name>
+        <qualifiedname>sgpl::OpLibrary::parent_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="21" column="3" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structsgpl_1_1OpLibrary_1ad153edc4b9e83b297cbbc1d41c2d6b49" prot="public" static="no">
+        <type><ref refid="structsgpl_1_1OpLibrary" kindref="compound">sgpl::OpLibrary</ref>&lt; Ops... &gt;</type>
+        <definition>using sgpl::OpLibrary&lt; Ops &gt;::this_t = sgpl::OpLibrary&lt;Ops...&gt;</definition>
+        <argsstring></argsstring>
+        <name>this_t</name>
+        <qualifiedname>sgpl::OpLibrary::this_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="23" column="3" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structsgpl_1_1OpLibrary_1a732b1d6bf1e6829ecc780240e6baec27" prot="public" static="no">
+        <templateparamlist>
+          <param>
+            <type>size_t</type>
+            <declname>I</declname>
+            <defname>I</defname>
+          </param>
+        </templateparamlist>
+        <type>typename std::tuple_element&lt; I, parent_t &gt;::type</type>
+        <definition>using sgpl::OpLibrary&lt; Ops &gt;::Operation = typename std::tuple_element&lt;I, parent_t&gt;::type</definition>
+        <argsstring></argsstring>
+        <name>Operation</name>
+        <qualifiedname>sgpl::OpLibrary::Operation</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="70" column="3" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="70" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="structsgpl_1_1OpLibrary_1a53a4c0f77b60fc3c4383e6bc69930690" prot="public" static="yes" mutable="no">
+        <type><ref refid="classsgpl_1_1OpLookup" kindref="compound">sgpl::OpLookup</ref>&lt; this_t &gt;</type>
+        <definition>sgpl::OpLookup&lt;this_t&gt; sgpl::OpLibrary&lt; Ops &gt;::lookup_table</definition>
+        <argsstring></argsstring>
+        <name>lookup_table</name>
+        <qualifiedname>sgpl::OpLibrary::lookup_table</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="25" column="32" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="25" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1af8a7317162f549f8d1671c09b4bb583b" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static constexpr bool sgpl::OpLibrary&lt; Ops &gt;::IsAnchorLocalOpCode</definition>
+        <argsstring>(const size_t op_code) noexcept</argsstring>
+        <name>IsAnchorLocalOpCode</name>
+        <qualifiedname>sgpl::OpLibrary::IsAnchorLocalOpCode</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="27" column="25" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="27" bodyend="39"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1a4ac53d756a82a91d0a724e774e016540" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static constexpr bool sgpl::OpLibrary&lt; Ops &gt;::IsAnchorGlobalOpCode</definition>
+        <argsstring>(const size_t op_code) noexcept</argsstring>
+        <name>IsAnchorGlobalOpCode</name>
+        <qualifiedname>sgpl::OpLibrary::IsAnchorGlobalOpCode</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="41" column="25" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="41" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1aef33a1a321c2c36c437db113911278cc" prot="public" static="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool sgpl::OpLibrary&lt; Ops &gt;::IsNopOpCode</definition>
+        <argsstring>(const size_t op_code) noexcept</argsstring>
+        <name>IsNopOpCode</name>
+        <qualifiedname>sgpl::OpLibrary::IsNopOpCode</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="55" column="15" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="55" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1ac960099f2529bf035bd824ac457cbef9" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static constexpr bool sgpl::OpLibrary&lt; Ops &gt;::IsAnchorOpCode</definition>
+        <argsstring>(const size_t op_code) noexcept</argsstring>
+        <name>IsAnchorOpCode</name>
+        <qualifiedname>sgpl::OpLibrary::IsAnchorOpCode</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="61" column="25" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="61" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1ac3ff7ee18b1e4da3758dd46105ed19a0" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static constexpr size_t sgpl::OpLibrary&lt; Ops &gt;::GetSize</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>GetSize</name>
+        <qualifiedname>sgpl::OpLibrary::GetSize</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="65" column="27" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="65" bodyend="67"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1acfa179c998219b9219c5d24c9b02388f" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>static std::string sgpl::OpLibrary&lt; Ops &gt;::GetOpName</definition>
+        <argsstring>(const size_t op_code)</argsstring>
+        <name>GetOpName</name>
+        <qualifiedname>sgpl::OpLibrary::GetOpName</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="72" column="22" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="72" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1a6abcb74a2c58e2ba13353a3a9afd0c32" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Spec" kindref="compound">Spec</ref></type>
+          </param>
+        </templateparamlist>
+        <type>size_t</type>
+        <definition>static size_t sgpl::OpLibrary&lt; Ops &gt;::GetOpNumRngTouches</definition>
+        <argsstring>(const size_t op_code)</argsstring>
+        <name>GetOpNumRngTouches</name>
+        <qualifiedname>sgpl::OpLibrary::GetOpNumRngTouches</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="77" column="17" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="77" bodyend="79"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1a17b958cc3176ccc42684ee1ac3a1c732" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>unsigned char</type>
+        <definition>static unsigned char sgpl::OpLibrary&lt; Ops &gt;::GetOpCode</definition>
+        <argsstring>(const std::string &amp;op_name)</argsstring>
+        <name>GetOpCode</name>
+        <qualifiedname>sgpl::OpLibrary::GetOpCode</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>op_name</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="81" column="24" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="81" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1a6d802f75a1d9f49ceca128800502135e" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>unsigned char</type>
+        <definition>static unsigned char sgpl::OpLibrary&lt; Ops &gt;::GetNopOpCode</definition>
+        <argsstring>(const size_t num_rng_touches=0)</argsstring>
+        <name>GetNopOpCode</name>
+        <qualifiedname>sgpl::OpLibrary::GetNopOpCode</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>num_rng_touches</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="85" column="24" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="85" bodyend="87"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1ae595345b0f3620fc82ed1bd3dc3a4b31" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>static size_t sgpl::OpLibrary&lt; Ops &gt;::GetOpPrevalence</definition>
+        <argsstring>(const size_t op_code)</argsstring>
+        <name>GetOpPrevalence</name>
+        <qualifiedname>sgpl::OpLibrary::GetOpPrevalence</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="89" column="17" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="89" bodyend="91"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1a9f14e86efa18a1867cf3a467643c9619" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Instruction" kindref="compound">Instruction</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::OpLibrary&lt; Ops &gt;::GetOpDescriptors</definition>
+        <argsstring>(const size_t op_code, const Instruction &amp;instruction)</argsstring>
+        <name>GetOpDescriptors</name>
+        <qualifiedname>sgpl::OpLibrary::GetOpDescriptors</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">Instruction</ref> &amp;</type>
+          <declname>instruction</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="94" column="15" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="94" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="function" id="structsgpl_1_1OpLibrary_1a07396032590b07be051e3db982ebf1b3" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename <ref refid="structsgpl_1_1Instruction" kindref="compound">Instruction</ref></type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static auto sgpl::OpLibrary&lt; Ops &gt;::GetOpCategories</definition>
+        <argsstring>(const size_t op_code, const Instruction &amp;instruction)</argsstring>
+        <name>GetOpCategories</name>
+        <qualifiedname>sgpl::OpLibrary::GetOpCategories</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>op_code</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structsgpl_1_1Instruction" kindref="compound">Instruction</ref> &amp;</type>
+          <declname>instruction</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/library/OpLibrary.hpp" line="103" column="15" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="103" bodyend="109"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>sgpl::OpLibrary&lt; Ops &gt;</label>
+        <link refid="structsgpl_1_1OpLibrary"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>std::tuple&lt; Ops... &gt;</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>sgpl::OpLibrary&lt; Ops &gt;</label>
+        <link refid="structsgpl_1_1OpLibrary"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>lookup_table</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>sgpl::OpLookup&lt; sgpl::OpLibrary&lt; Ops... &gt; &gt;</label>
+        <link refid="classsgpl_1_1OpLookup"/>
+      </node>
+      <node id="2">
+        <label>std::tuple&lt; Ops... &gt;</label>
+      </node>
+    </collaborationgraph>
+    <location file="include/sgpl/library/OpLibrary.hpp" line="19" column="1" bodyfile="include/sgpl/library/OpLibrary.hpp" bodystart="19" bodyend="111"/>
+    <listofallmembers>
+      <member refid="structsgpl_1_1OpLibrary_1a6d802f75a1d9f49ceca128800502135e" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>GetNopOpCode</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1a07396032590b07be051e3db982ebf1b3" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>GetOpCategories</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1a17b958cc3176ccc42684ee1ac3a1c732" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>GetOpCode</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1a9f14e86efa18a1867cf3a467643c9619" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>GetOpDescriptors</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1acfa179c998219b9219c5d24c9b02388f" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>GetOpName</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1a6abcb74a2c58e2ba13353a3a9afd0c32" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>GetOpNumRngTouches</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1ae595345b0f3620fc82ed1bd3dc3a4b31" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>GetOpPrevalence</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1ac3ff7ee18b1e4da3758dd46105ed19a0" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>GetSize</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1a4ac53d756a82a91d0a724e774e016540" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>IsAnchorGlobalOpCode</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1af8a7317162f549f8d1671c09b4bb583b" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>IsAnchorLocalOpCode</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1ac960099f2529bf035bd824ac457cbef9" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>IsAnchorOpCode</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1aef33a1a321c2c36c437db113911278cc" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>IsNopOpCode</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1a53a4c0f77b60fc3c4383e6bc69930690" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>lookup_table</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1a732b1d6bf1e6829ecc780240e6baec27" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>Operation</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1a3fecb314d0f0887225ea6c8dc49b2171" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>parent_t</name></member>
+      <member refid="structsgpl_1_1OpLibrary_1ad153edc4b9e83b297cbbc1d41c2d6b49" prot="public" virt="non-virtual"><scope>sgpl::OpLibrary</scope><name>this_t</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

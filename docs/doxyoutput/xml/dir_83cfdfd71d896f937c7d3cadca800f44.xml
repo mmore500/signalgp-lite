@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_83cfdfd71d896f937c7d3cadca800f44" kind="dir">
+    <compoundname>include/sgpl/library/prefab</compoundname>
+    <innerfile refid="ArithmeticOpLibrary_8hpp">ArithmeticOpLibrary.hpp</innerfile>
+    <innerfile refid="CompleteOpLibrary_8hpp">CompleteOpLibrary.hpp</innerfile>
+    <innerfile refid="ControlFlowOpLibrary_8hpp">ControlFlowOpLibrary.hpp</innerfile>
+    <innerfile refid="NopOpLibrary_8hpp">NopOpLibrary.hpp</innerfile>
+    <innerfile refid="prefab_8hpp">prefab.hpp</innerfile>
+    <innerfile refid="SansLocalRegulationOpLibrary_8hpp">SansLocalRegulationOpLibrary.hpp</innerfile>
+    <innerfile refid="SansRegulationOpLibrary_8hpp">SansRegulationOpLibrary.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/library/prefab/"/>
+  </compounddef>
+</doxygen>

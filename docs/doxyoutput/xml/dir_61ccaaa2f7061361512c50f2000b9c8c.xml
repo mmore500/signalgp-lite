@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_61ccaaa2f7061361512c50f2000b9c8c" kind="dir">
+    <compoundname>include/sgpl/library</compoundname>
+    <innerdir refid="dir_83cfdfd71d896f937c7d3cadca800f44">include/sgpl/library/prefab</innerdir>
+    <innerfile refid="OpLibrary_8hpp">OpLibrary.hpp</innerfile>
+    <innerfile refid="OpLibraryCoupler_8hpp">OpLibraryCoupler.hpp</innerfile>
+    <innerfile refid="OpLookup_8hpp">OpLookup.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/library/"/>
+  </compounddef>
+</doxygen>

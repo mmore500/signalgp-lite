@@ -1,0 +1,603 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="bitwise_8hpp" kind="file" language="C++">
+    <compoundname>bitwise.hpp</compoundname>
+    <includes refid="BitwiseAnd_8hpp" local="yes">BitwiseAnd.hpp</includes>
+    <includes refid="BitwiseNot_8hpp" local="yes">BitwiseNot.hpp</includes>
+    <includes refid="BitwiseOr_8hpp" local="yes">BitwiseOr.hpp</includes>
+    <includes refid="BitwiseShift_8hpp" local="yes">BitwiseShift.hpp</includes>
+    <includes refid="BitwiseXor_8hpp" local="yes">BitwiseXor.hpp</includes>
+    <includes refid="CountOnes_8hpp" local="yes">CountOnes.hpp</includes>
+    <includes refid="RandomFill_8hpp" local="yes">RandomFill.hpp</includes>
+    <includedby refid="operations_8hpp" local="yes">include/sgpl/operations/operations.hpp</includedby>
+    <incdepgraph>
+      <node id="8">
+        <label>../../../../third-party/conduit/include/uit_emp/tools/string_utils.hpp</label>
+      </node>
+      <node id="52">
+        <label>../../../../third-party/conduit/include/uitsl/algorithm/clamp_cast.hpp</label>
+      </node>
+      <node id="53">
+        <label>../../../../third-party/conduit/include/uitsl/polyfill/bit_cast.hpp</label>
+      </node>
+      <node id="22">
+        <label>../../../third-party/cereal/include/cereal/archives/binary.hpp</label>
+      </node>
+      <node id="23">
+        <label>../../../third-party/cereal/include/cereal/archives/json.hpp</label>
+      </node>
+      <node id="40">
+        <label>../../../third-party/cereal/include/cereal/cereal.hpp</label>
+      </node>
+      <node id="41">
+        <label>../../../third-party/cereal/include/cereal/types/array.hpp</label>
+      </node>
+      <node id="42">
+        <label>../../../third-party/cereal/include/cereal/types/map.hpp</label>
+      </node>
+      <node id="43">
+        <label>../../../third-party/cereal/include/cereal/types/string.hpp</label>
+      </node>
+      <node id="24">
+        <label>../../../third-party/cereal/include/cereal/types/vector.hpp</label>
+      </node>
+      <node id="25">
+        <label>../../../third-party/conduit/include/uit_emp/datastructs/hash_utils.hpp</label>
+      </node>
+      <node id="30">
+        <label>../../../third-party/conduit/include/uit_emp/math/Random.hpp</label>
+      </node>
+      <node id="44">
+        <label>../../../third-party/conduit/include/uit_emp/math/math.hpp</label>
+      </node>
+      <node id="26">
+        <label>../../../third-party/conduit/include/uit_emp/polyfill/span.hpp</label>
+      </node>
+      <node id="17">
+        <label>../../../third-party/conduit/include/uitsl/math/shift_mod.hpp</label>
+      </node>
+      <node id="35">
+        <label>../../../third-party/conduit/include/uitsl/meta/fwd_or_cast.hpp</label>
+      </node>
+      <node id="36">
+        <label>../../../third-party/conduit/include/uitsl/meta/is_streamable.hpp</label>
+      </node>
+      <node id="27">
+        <label>../../../third-party/conduit/include/uitsl/polyfill/filesystem.hpp</label>
+      </node>
+      <node id="37">
+        <label>../../../third-party/conduit/include/uitsl/utility/SetSeparator.hpp</label>
+      </node>
+      <node id="28">
+        <label>../algorithm/mutate_bits.hpp</label>
+        <link refid="mutate__bits_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>SGPL_STRINGIFY.hpp</label>
+        <link refid="SGPL__STRINGIFY_8hpp_source"/>
+      </node>
+      <node id="32">
+        <label>sgpl_always_assert.hpp</label>
+        <link refid="sgpl__always__assert_8hpp_source"/>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>../debug/sgpl_error.hpp</label>
+        <link refid="sgpl__error_8hpp_source"/>
+        <childnode refid="32" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>../../hardware/Core.hpp</label>
+        <link refid="Core_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>JumpTable.hpp</label>
+        <link refid="JumpTable_8hpp_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>BitwiseAnd.hpp</label>
+        <link refid="BitwiseAnd_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>BitwiseNot.hpp</label>
+        <link refid="BitwiseNot_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>BitwiseOr.hpp</label>
+        <link refid="BitwiseOr_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>BitwiseShift.hpp</label>
+        <link refid="BitwiseShift_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>BitwiseXor.hpp</label>
+        <link refid="BitwiseXor_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>CountOnes.hpp</label>
+        <link refid="CountOnes_8hpp_source"/>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>RandomFill.hpp</label>
+        <link refid="RandomFill_8hpp_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>include/sgpl/operations/bitwise/bitwise.hpp</label>
+        <link refid="bitwise_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>Instruction.hpp</label>
+        <link refid="Instruction_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>OpCodeRectifier.hpp</label>
+        <link refid="OpCodeRectifier_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>../program/Program.hpp</label>
+        <link refid="Program_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>../utility/CappedSet.hpp</label>
+        <link refid="CappedSet_8hpp_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>../utility/EmptyType.hpp</label>
+        <link refid="EmptyType_8hpp_source"/>
+      </node>
+      <node id="29">
+        <label>../utility/ThreadLocalRandom.hpp</label>
+        <link refid="ThreadLocalRandom_8hpp_source"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>algorithm</label>
+      </node>
+      <node id="10">
+        <label>array</label>
+      </node>
+      <node id="56">
+        <label>bitset</label>
+      </node>
+      <node id="11">
+        <label>cassert</label>
+      </node>
+      <node id="4">
+        <label>cstddef</label>
+      </node>
+      <node id="33">
+        <label>cstdlib</label>
+      </node>
+      <node id="51">
+        <label>cstring</label>
+      </node>
+      <node id="19">
+        <label>fstream</label>
+      </node>
+      <node id="34">
+        <label>iostream</label>
+      </node>
+      <node id="12">
+        <label>limits</label>
+      </node>
+      <node id="5">
+        <label>map</label>
+      </node>
+      <node id="46">
+        <label>numeric</label>
+      </node>
+      <node id="6">
+        <label>set</label>
+      </node>
+      <node id="20">
+        <label>sstream</label>
+      </node>
+      <node id="7">
+        <label>string</label>
+      </node>
+      <node id="13">
+        <label>tuple</label>
+      </node>
+      <node id="15">
+        <label>utility</label>
+      </node>
+      <node id="21">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="9">
+        <label>include/sgpl/algorithm/execute_cpu.hpp</label>
+        <link refid="execute__cpu_8hpp_source"/>
+      </node>
+      <node id="7">
+        <label>include/sgpl/algorithm/execute_cpu_n_cycles.hpp</label>
+        <link refid="execute__cpu__n__cycles_8hpp_source"/>
+      </node>
+      <node id="8">
+        <label>include/sgpl/algorithm/execute_cpu_n_slices.hpp</label>
+        <link refid="execute__cpu__n__slices_8hpp_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>include/sgpl/library/prefab/ArithmeticOpLibrary.hpp</label>
+        <link refid="ArithmeticOpLibrary_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>include/sgpl/library/prefab/CompleteOpLibrary.hpp</label>
+        <link refid="CompleteOpLibrary_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>include/sgpl/library/prefab/ControlFlowOpLibrary.hpp</label>
+        <link refid="ControlFlowOpLibrary_8hpp_source"/>
+      </node>
+      <node id="11">
+        <label>include/sgpl/library/prefab/NopOpLibrary.hpp</label>
+        <link refid="NopOpLibrary_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>include/sgpl/library/prefab/SansLocalRegulationOpLibrary.hpp</label>
+        <link refid="SansLocalRegulationOpLibrary_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>include/sgpl/library/prefab/SansRegulationOpLibrary.hpp</label>
+        <link refid="SansRegulationOpLibrary_8hpp_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>include/sgpl/library/prefab/prefab.hpp</label>
+        <link refid="prefab_8hpp_source"/>
+      </node>
+      <node id="1">
+        <label>include/sgpl/operations/bitwise/bitwise.hpp</label>
+        <link refid="bitwise_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>include/sgpl/operations/operations.hpp</label>
+        <link refid="operations_8hpp_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>include/sgpl/spec/Spec.hpp</label>
+        <link refid="Spec_8hpp_source"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="bitwise_8hpp_1a914fb2856465c2bf3482888b0c328f11" prot="public" static="no">
+        <name>SGPL_OPERATIONS_BITWISE_BITWISE_HPP_INCLUDE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/operations/bitwise/bitwise.hpp" line="3" column="9" bodyfile="include/sgpl/operations/bitwise/bitwise.hpp" bodystart="3" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SGPL_OPERATIONS_BITWISE_BITWISE_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SGPL_OPERATIONS_BITWISE_BITWISE_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;BitwiseAnd.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;BitwiseNot.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;BitwiseOr.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;BitwiseShift.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;BitwiseXor.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;CountOnes.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;RandomFill.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>#ifndef<sp/>SGPL_OPERATIONS_BITWISE_BITWISE_HPP_INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="include/sgpl/operations/bitwise/bitwise.hpp"/>
+  </compounddef>
+</doxygen>

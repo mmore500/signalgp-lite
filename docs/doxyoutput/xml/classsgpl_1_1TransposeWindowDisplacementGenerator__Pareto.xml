@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto" kind="class" language="C++" prot="public">
+    <compoundname>sgpl::TransposeWindowDisplacementGenerator_Pareto</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1ac8f1ca827f9edf168b55d0938c83fd3b" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float sgpl::TransposeWindowDisplacementGenerator_Pareto::pareto_shape</definition>
+        <argsstring></argsstring>
+        <name>pareto_shape</name>
+        <qualifiedname>sgpl::TransposeWindowDisplacementGenerator_Pareto::pareto_shape</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" line="15" column="9" bodyfile="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1aa63d3022e6884f5501b283a028c8d04d" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float sgpl::TransposeWindowDisplacementGenerator_Pareto::pareto_scale</definition>
+        <argsstring></argsstring>
+        <name>pareto_scale</name>
+        <qualifiedname>sgpl::TransposeWindowDisplacementGenerator_Pareto::pareto_scale</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" line="16" column="9" bodyfile="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" bodystart="16" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a08fb6507cfe5edcd6ba3458792f21f7a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::TransposeWindowDisplacementGenerator_Pareto::TransposeWindowDisplacementGenerator_Pareto</definition>
+        <argsstring>(const float pareto_shape_, const float pareto_scale_)</argsstring>
+        <name>TransposeWindowDisplacementGenerator_Pareto</name>
+        <qualifiedname>sgpl::TransposeWindowDisplacementGenerator_Pareto::TransposeWindowDisplacementGenerator_Pareto</qualifiedname>
+        <param>
+          <type>const float</type>
+          <declname>pareto_shape_</declname>
+        </param>
+        <param>
+          <type>const float</type>
+          <declname>pareto_scale_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" line="20" column="3" bodyfile="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" bodystart="20" bodyend="25"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a51f6e4721bec7747769749618db3ace3" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Config</type>
+            <defval>sgpl::StarterConfig</defval>
+          </param>
+        </templateparamlist>
+        <type></type>
+        <definition>sgpl::TransposeWindowDisplacementGenerator_Pareto::TransposeWindowDisplacementGenerator_Pareto</definition>
+        <argsstring>(const Config &amp;cfg)</argsstring>
+        <name>TransposeWindowDisplacementGenerator_Pareto</name>
+        <qualifiedname>sgpl::TransposeWindowDisplacementGenerator_Pareto::TransposeWindowDisplacementGenerator_Pareto</qualifiedname>
+        <param>
+          <type>const Config &amp;</type>
+          <declname>cfg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" line="28" column="12" bodyfile="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" bodystart="28" bodyend="34"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a4e4d5b5afee0103fa4587e2fe85674b3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>sgpl::TransposeWindowDisplacementGenerator_Pareto::TransposeWindowDisplacementGenerator_Pareto</definition>
+        <argsstring>()</argsstring>
+        <name>TransposeWindowDisplacementGenerator_Pareto</name>
+        <qualifiedname>sgpl::TransposeWindowDisplacementGenerator_Pareto::TransposeWindowDisplacementGenerator_Pareto</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" line="36" column="3" bodyfile="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" bodystart="36" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1abe2e1bacd2c5317016af39d8a2b63352" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int sgpl::TransposeWindowDisplacementGenerator_Pareto::operator()</definition>
+        <argsstring>(const size_t num_sites_before_window, const size_t num_sites_after_window) const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>sgpl::TransposeWindowDisplacementGenerator_Pareto::operator()</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>num_sites_before_window</declname>
+        </param>
+        <param>
+          <type>const size_t</type>
+          <declname>num_sites_after_window</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" line="40" column="7" bodyfile="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" bodystart="40" bodyend="53"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" line="13" column="1" bodyfile="include/sgpl/spec/TransposeWindowDisplacementGenerator_Pareto.hpp" bodystart="13" bodyend="55"/>
+    <listofallmembers>
+      <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1abe2e1bacd2c5317016af39d8a2b63352" prot="public" virt="non-virtual"><scope>sgpl::TransposeWindowDisplacementGenerator_Pareto</scope><name>operator()</name></member>
+      <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1aa63d3022e6884f5501b283a028c8d04d" prot="private" virt="non-virtual"><scope>sgpl::TransposeWindowDisplacementGenerator_Pareto</scope><name>pareto_scale</name></member>
+      <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1ac8f1ca827f9edf168b55d0938c83fd3b" prot="private" virt="non-virtual"><scope>sgpl::TransposeWindowDisplacementGenerator_Pareto</scope><name>pareto_shape</name></member>
+      <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a08fb6507cfe5edcd6ba3458792f21f7a" prot="public" virt="non-virtual"><scope>sgpl::TransposeWindowDisplacementGenerator_Pareto</scope><name>TransposeWindowDisplacementGenerator_Pareto</name></member>
+      <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a51f6e4721bec7747769749618db3ace3" prot="public" virt="non-virtual"><scope>sgpl::TransposeWindowDisplacementGenerator_Pareto</scope><name>TransposeWindowDisplacementGenerator_Pareto</name></member>
+      <member refid="classsgpl_1_1TransposeWindowDisplacementGenerator__Pareto_1a4e4d5b5afee0103fa4587e2fe85674b3" prot="public" virt="non-virtual"><scope>sgpl::TransposeWindowDisplacementGenerator_Pareto</scope><name>TransposeWindowDisplacementGenerator_Pareto</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
