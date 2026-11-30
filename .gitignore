@@ -21,7 +21,7 @@ a.out.js
 web/signalgp-lite.js
 
 build/
-doc/_build/
+docs/_build/
 
 .vscode
 
@@ -32,3 +32,4 @@ third-party/emsdk
 signalgp-lite
 
 .env/
+docs/_build/
