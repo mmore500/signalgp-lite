@@ -64,7 +64,6 @@ public:
     //  program_counter %= program_length;
     // }
     const bool has_terminated{ HasTerminated() };
-    // catch out-of-range jumps (e.g., JumpToIndex) before modulo hides them
     assert( has_terminated || program_counter < program_length );
     ++program_counter; // if has terminated, wraps around
     program_counter %= program_length;
