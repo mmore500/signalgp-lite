@@ -16,13 +16,13 @@ jobs:
         with:
           submodules: 'recursive'
 
-      - name: Instal Python packages
+      - name: Install Python packages
         run: |
           python3 -m pip install --user --timeout 60 --retries 100 --upgrade pip
           pip3 install --user --timeout 60 --retries 100 --ignore-installed -r docs/requirements.txt
           pip3 install --user --timeout 60 --retries 100 --ignore-installed -r third-party/requirements.txt
 
-      - name: Instal Editor Configs
+      - name: Install Editor Configs
         run: |
            pip3 install --user --timeout 60 --retries 100 editorconfig-checker==2.3.54
            ln -sf $HOME/.local/bin/ec $HOME/.local/bin/editorconfig-checker
@@ -34,7 +34,6 @@ jobs:
 
       - name: Documentation
         run: |
-          ./ci/test_tidy.sh
           python3 ci/test_readme_snippets.py
           make html -C docs/
 
@@ -204,6 +203,23 @@ jobs:
           cd microbenchmarks
           make
 
+  test-tidy:
+    name: Test Tidy
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          submodules: 'recursive'
+      - name: Install Python packages
+        run: |
+          python3 -m pip install --user --timeout 60 --retries 100 --upgrade pip
+          pip3 install --user --timeout 60 --retries 100 --ignore-installed -r docs/requirements.txt
+          pip3 install --user --timeout 60 --retries 100 --ignore-installed -r third-party/requirements.txt
+      - name: Run Test Tidy
+        run: |
+          ./ci/test_tidy.sh
+          python3 ci/test_readme_snippets.py
+
   source-clang:
     name: Source (clang)
     runs-on: ubuntu-24.04
@@ -267,6 +283,7 @@ jobs:
       - coverage
       - fuzzing
       - microbenchmarks
+      - test-tidy
       - source-clang
       - source-gcc
     env:
@@ -296,6 +313,7 @@ jobs:
       - coverage
       - fuzzing
       - microbenchmarks
+      - test-tidy
       - source-clang
       - source-gcc
     permissions:
