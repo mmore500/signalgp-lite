@@ -21,10 +21,18 @@ a.out.js
 web/signalgp-lite.js
 
 build/
-doc/_build/
+docs/_build/
+docs/api/
+docs/doxyoutput/
+web/documentation-coverage-badge.json
 
 .vscode
 
 package-lock.json
 node_modules/
 coverage_include/
+third-party/emsdk
+signalgp-lite
+
+.env/
+docs/_build/
