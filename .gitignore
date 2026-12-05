@@ -22,6 +22,8 @@ web/signalgp-lite.js
 
 build/
 docs/_build/
+docs/api/
+docs/doxyoutput/
 
 .vscode
 
