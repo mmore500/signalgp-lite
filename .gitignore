@@ -24,6 +24,7 @@ build/
 docs/_build/
 docs/api/
 docs/doxyoutput/
+web/documentation-coverage-badge.json
 
 .vscode
 
