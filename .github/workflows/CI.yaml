@@ -9,7 +9,7 @@ on:
 
 jobs:
   misc:
-    name: Docs, Miscellaneous
+    name: Docs
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
@@ -30,7 +30,7 @@ jobs:
       - name: Install APT packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --allow-downgrades --no-install-recommends rename libdwarf-dev doxygen
+          sudo apt-get install -y --allow-downgrades --no-install-recommends libdwarf-dev doxygen
 
       - name: Documentation
         run: |
@@ -49,7 +49,7 @@ jobs:
       - name: Install APT packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --allow-downgrades --no-install-recommends rename libdwarf-dev
+          sudo apt-get install -y --allow-downgrades --no-install-recommends libdwarf-dev
 
       - name: Run Clang Tests
         run: |
@@ -69,7 +69,7 @@ jobs:
       - name: Install APT packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --allow-downgrades --no-install-recommends rename libdwarf-dev
+          sudo apt-get install -y --allow-downgrades --no-install-recommends libdwarf-dev
 
       - name: Run GCC Tests
         run: |
@@ -89,7 +89,7 @@ jobs:
       - name: Install APT packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --allow-downgrades --no-install-recommends rename libdwarf-dev
+          sudo apt-get install -y --allow-downgrades --no-install-recommends libdwarf-dev
 
       - name: Unit Tests (opt mode)
         run: |
@@ -109,7 +109,7 @@ jobs:
       - name: Install APT packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --allow-downgrades --no-install-recommends rename libdwarf-dev
+          sudo apt-get install -y --allow-downgrades --no-install-recommends libdwarf-dev
 
       - name: Unit Tests (gcc, opt mode)
         run: |
@@ -129,7 +129,7 @@ jobs:
           version: 18
       - run: clang++ --version
       - run: sudo apt-get update -qq
-      - run: sudo apt-get install cmake build-essential python3-virtualenv python3-pip nodejs tar gzip clang llvm-dev libclang-dev rename libdwarf-dev
+      - run: sudo apt-get install cmake build-essential python3-virtualenv python3-pip nodejs tar gzip clang llvm-dev libclang-dev libdwarf-dev
       - uses: actions/checkout@v6
         with:
           submodules: 'recursive'
@@ -164,7 +164,7 @@ jobs:
       - name: Install APT packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --allow-downgrades --no-install-recommends rename libdwarf-dev gdb
+          sudo apt-get install -y --allow-downgrades --no-install-recommends libdwarf-dev gdb
 
       - name: Fuzzing
         run: |
@@ -186,7 +186,7 @@ jobs:
       - name: Install APT packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --allow-downgrades --no-install-recommends rename libdwarf-dev libbenchmark-dev
+          sudo apt-get install -y --allow-downgrades --no-install-recommends libdwarf-dev libbenchmark-dev
           npm install -g jsonlint@1.6.3
       - name: Install Python packages
         run: |
@@ -213,6 +213,12 @@ jobs:
           python3 -m pip install --user --timeout 60 --retries 100 --upgrade pip
           pip3 install --user --timeout 60 --retries 100 --ignore-installed -r docs/requirements.txt
           pip3 install --user --timeout 60 --retries 100 --ignore-installed -r third-party/requirements.txt
+          pip3 install --user --timeout 60 --retries 100 editorconfig-checker==2.3.54
+          ln -sf $HOME/.local/bin/ec $HOME/.local/bin/editorconfig-checker
+      - name: Install system tidy dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends rename
       - name: Run Test Tidy
         run: |
           ./ci/test_tidy.sh
@@ -233,10 +239,8 @@ jobs:
           pip3 install --user --timeout 60 --retries 100 --ignore-installed -r docs/requirements.txt
           pip3 install --user --timeout 60 --retries 100 --ignore-installed -r third-party/requirements.txt
 
-      - name: Install Editor Config Checker
+      - name: Install emsdk
         run: |
-           pip3 install --user --timeout 60 --retries 100 editorconfig-checker==2.3.54
-           ln -sf $HOME/.local/bin/ec $HOME/.local/bin/editorconfig-checker
            ./third-party/install_emsdk.sh
 
       - name: Run Tests
